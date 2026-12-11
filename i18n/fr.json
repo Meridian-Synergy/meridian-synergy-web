@@ -11,7 +11,7 @@
     "dossiers": "Dossiers",
     "services": "Services",
     "drones": "Drones",
-    "products": "Produits",
+    "products": "Nos SaaS",
     "fleet": "Flotte",
     "about": "À propos",
     "contact": "Contact",
@@ -520,7 +520,7 @@
     },
     "proof": {
       "title": "Jusqu'à la mise en œuvre",
-      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : Waypoint360 et Kom360, nos deux SaaS conçus, développés et opérés en interne, en sont la démonstration.",
+      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : nos SaaS Waypoint360 et Kom360, conçus, développés et opérés en interne, en sont la démonstration.",
       "link": "Découvrir Product Builder"
     },
     "cta": {
@@ -765,7 +765,7 @@
     "link": "Voir la fiche",
     "builder": {
       "title": "Votre produit est le prochain ?",
-      "desc": "Ces deux produits, nous les avons cadrés, construits et nous les exploitons. Nous pouvons faire de même avec le vôtre.",
+      "desc": "Nos SaaS, nous les avons cadrés, construits et nous les exploitons. Nous pouvons faire de même avec le vôtre.",
       "link": "Découvrir Product Builder"
     }
   },
@@ -881,14 +881,14 @@
   "productBuilderPage": {
     "meta": {
       "title": "Product Builder : construire votre SaaS",
-      "description": "Meridian Synergy conçoit, développe et exploite des produits SaaS, du cadrage à la production. Deux SaaS en ligne le prouvent : Waypoint360 et Kom360."
+      "description": "Meridian Synergy conçoit, développe et exploite des produits SaaS ouverts à l'IA (API, MCP), du cadrage à la production. Preuves : Waypoint360 et Kom360."
     },
     "hero": {
       "badge": "SaaS & Product Builder",
       "title": "De l'idée au SaaS en production",
       "desc": "Nous construisons votre produit comme nous avons construit les nôtres : cadré, livré en continu, exploité."
     },
-    "intro": "Un SaaS ne se résume pas à des écrans. Il faut des comptes et des droits, des données protégées, des versions publiées sans casse, des sauvegardes, une API. Nous avons fait ce chemin deux fois pour nos propres produits, et nous le refaisons pour le vôtre, avec la même équipe et les mêmes standards.",
+    "intro": "Un SaaS réussi, c'est ce que voient vos utilisateurs, et tout ce qu'ils ne voient pas : comptes et droits, données protégées, mises à jour sans interruption, sauvegardes. C'est aussi, désormais, un produit ouvert aux assistants IA : une API documentée et un serveur MCP, pour que Claude, ChatGPT ou les agents de vos clients s'y branchent. Nous construisons le vôtre avec les méthodes et les standards de nos propres SaaS en production.",
     "build": {
       "title": "Ce que nous construisons",
       "framing": {
@@ -904,8 +904,8 @@
         "desc": "Un design system partagé, des pages accessibles, plusieurs langues dès le départ."
       },
       "open": {
-        "title": "Un produit ouvert",
-        "desc": "Une API publique documentée et un serveur MCP, pour que les outils et les IA de vos clients s'y branchent."
+        "title": "Un produit ouvert à l'IA",
+        "desc": "Une API publique documentée et un serveur MCP : vos clients y branchent leurs outils, leurs automatisations (n8n, Make) et leurs assistants IA."
       },
       "delivery": {
         "title": "La livraison continue",
@@ -941,7 +941,7 @@
       "desc": "Nous développons avec des assistants de code IA : ils écrivent vite et beaucoup. Les décisions d'architecture, la relecture et les tests restent les nôtres, et rien n'est publié sans passer une batterie de tests automatisés. C'est ce qui permet d'aller vite sans livrer fragile."
     },
     "proof": {
-      "title": "Deux SaaS en production",
+      "title": "Nos derniers SaaS en production",
       "w360": "Opérations de drones. En production : conformité EASA, analyse SORA, gestion de flotte, marketplace et application de bureau, pour des opérateurs, des services publics et des pilotes de loisir.",
       "kom360": "Réseaux sociaux et IA. En ligne, avec une API publique et un serveur MCP, pour les petites entreprises, les marques multi-pays et les agences.",
       "asof": "Chiffres relevés sur nos dépôts de code au 11 décembre 2026.",
