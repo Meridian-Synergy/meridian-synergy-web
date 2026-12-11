@@ -1,5 +1,5 @@
 ---
-title: "DJI Agras T100 — Drone d'épandage agricole grand volume"
+title: "DJI Agras T100 : drone d'épandage agricole grand volume"
 description: "Le DJI Agras T100 est notre drone agricole pour l'épandage phytosanitaire et la fertilisation à grande échelle. Cuve 100 L, débit 30–40 L/min. Vignes et grandes cultures en Bourgogne."
 manufacturer: "DJI"
 model: "Agras T100"
@@ -19,7 +19,7 @@ Le **DJI Agras T100** est le drone agricole grand volume de référence dans l'i
 
 ## Pourquoi le T100 pour les grandes exploitations ?
 
-Le DJI Agras T100 n'est pas un drone de hobbyiste réadapté — c'est une machine industrielle conçue pour des milliers d'hectares par saison :
+Le DJI Agras T100 n'est pas un drone de hobbyiste réadapté : c'est une machine industrielle conçue pour des milliers d'hectares par saison :
 
 - **Cuve 100 litres** : le plus grand volume disponible sur le marché des drones agricoles
 - **Débit 30–40 L/min** selon la configuration des buses (2 ou 4 buses)
@@ -36,10 +36,10 @@ Les vignes en coteaux présentent des pentes et des espaces inter-rangs qui rend
 Pour les exploitations céréalières de la Nièvre, du Cher et de l'Yonne, le T100 intervient sur les traitements fongicides, herbicides et insecticides lorsque les parcelles sont détrempées ou que les cultures sont trop hautes pour un pulvérisateur terrestre.
 
 ### Épandage de biocontrôle
-Grâce à notre habilitation **certiBiocide**, nous intervenons avec des produits de biocontrôle (Bacillus thuringiensis, trichogrammes, phéromones de confusion sexuelle) — des solutions compatibles avec les cahiers des charges bio et HVE, épandues avec la même précision que les produits conventionnels.
+Grâce à notre habilitation **certiBiocide**, nous intervenons avec des produits de biocontrôle (Bacillus thuringiensis, trichogrammes, phéromones de confusion sexuelle), des solutions compatibles avec les cahiers des charges bio et HVE, épandues avec la même précision que les produits conventionnels.
 
 ### Fertilisation et semis
-Le T100 accepte également une trémie pour épandre des granulés d'engrais ou des semences de couverts végétaux — une solution rapide pour les interventions post-récolte sur de grandes surfaces.
+Le T100 accepte également une trémie pour épandre des granulés d'engrais ou des semences de couverts végétaux, une solution rapide pour les interventions post-récolte sur de grandes surfaces.
 
 ## Conditions d'intervention
 

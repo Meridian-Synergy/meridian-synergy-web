@@ -1,5 +1,5 @@
 ---
-title: "Drone Thermal Inspection — Infrared Aerial Surveys"
+title: "Drone Thermal Inspection: Infrared Aerial Surveys"
 translationKey: "thermal-inspection"
 description: "Drone thermal inspection in Burgundy: detect heat loss, moisture infiltration and faulty solar panels without scaffolding. Nièvre (58) and neighbouring departments."
 image: "/images/services/audit-thermique.jpg"
@@ -23,7 +23,7 @@ Using the infrared camera aboard our **DJI Matrice 4TD**, we detect in a matter 
 
 ## Why choose drone thermal inspection?
 
-Traditional thermal audits require scaffolding, aerial platforms or rope access — time-consuming, expensive and sometimes impossible on certain structures. Drones remove these constraints:
+Traditional thermal audits require scaffolding, aerial platforms or rope access, which is time-consuming, expensive and sometimes impossible on certain structures. Drones remove these constraints:
 
 - **Speed**: a 2,000 m² roof inspected in under one hour
 - **Safety**: no work at height for your teams or contractors
@@ -33,7 +33,7 @@ Traditional thermal audits require scaffolding, aerial platforms or rope access 
 ## Concrete applications
 
 ### Roofs and building envelopes
-Thermal bridges, insulation defects, moisture infiltration under waterproof membranes — infrared pinpoints heat loss zones that standard energy audits cannot localise precisely. Ideal before energy renovation works to target interventions efficiently.
+Thermal bridges, insulation defects, moisture infiltration under waterproof membranes: infrared pinpoints heat loss zones that standard energy audits cannot localise precisely. Ideal before energy renovation works to target interventions efficiently.
 
 ### Photovoltaic panels
 On ground-mounted or rooftop solar installations, we identify cell by cell any hot spots (failed cells, partial shading, delamination, faulty connections) that penalise your system's output.
@@ -42,11 +42,11 @@ On ground-mounted or rooftop solar installations, we identify cell by cell any h
 Farm buildings, greenhouses, warehouses: thermal inspection prioritises renovation works before winter and reduces energy bills. It also detects moisture infiltration in metal sheet roofing before it damages stored goods.
 
 ### Electrical networks and technical equipment
-Detection of hot spots on outdoor electrical cabinets, cables, connections and transformers — before overheating causes downtime or fire. The thermal camera operates at night without disrupting activity.
+Detection of hot spots on outdoor electrical cabinets, cables, connections and transformers, before overheating causes downtime or fire. The thermal camera operates at night without disrupting activity.
 
 ## Who is it for?
 
-- **Local authorities**: schools, town halls, sports halls, social housing — comply with mandatory energy audits
+- **Local authorities**: schools, town halls, sports halls, social housing, to comply with mandatory energy audits
 - **Farmers and livestock farmers**: farm buildings, greenhouses
 - **Solar farm operators**: performance monitoring, early fault detection
 - **Property managers and housing associations**: planned maintenance before renovation

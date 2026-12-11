@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Une annonce immobilière avec des photos aériennes se vend plus vite et à meilleur prix. C'est un fait documenté par les professionnels du secteur : les biens photographiés par drone bénéficient d'une mise en valeur incomparable — environnement, situation, luminosité, volumétrie — que les photos au sol ne peuvent pas offrir. Le drone permet de montrer ce que le bien est vraiment, et ce qui l'entoure.
+Une annonce immobilière avec des photos aériennes se vend plus vite et à meilleur prix. C'est un fait documenté par les professionnels du secteur : les biens photographiés par drone bénéficient d'une mise en valeur incomparable (environnement, situation, luminosité, volumétrie) que les photos au sol ne peuvent pas offrir. Le drone permet de montrer ce que le bien est vraiment, et ce qui l'entoure.
 
 ## Ce que la vue aérienne change pour un bien immobilier
 
@@ -29,19 +29,19 @@ La valeur d'un bien ne se résume pas à ses murs. La vue depuis le ciel montre 
 
 ### Valoriser les grandes propriétés et les terrains
 
-Pour les maisons avec terrain, les domaines ruraux, les châteaux ou les propriétés viticoles, la prise de vue sol ne permet pas de restituer l'étendue et l'organisation de la propriété. Une séquence drone survole le domaine dans sa totalité — bâtiments, dépendances, jardins, vignes — en quelques secondes. L'acheteur comprend immédiatement ce qu'il achète.
+Pour les maisons avec terrain, les domaines ruraux, les châteaux ou les propriétés viticoles, la prise de vue sol ne permet pas de restituer l'étendue et l'organisation de la propriété. Une séquence drone survole le domaine dans sa totalité (bâtiments, dépendances, jardins, vignes) en quelques secondes. L'acheteur comprend immédiatement ce qu'il achète.
 
-Pour les terrains à bâtir, la vue aérienne documente la topographie, l'orientation, les masques solaires potentiels et le contexte urbanistique — des informations essentielles que les plans cadastraux ne restituent pas.
+Pour les terrains à bâtir, la vue aérienne documente la topographie, l'orientation, les masques solaires potentiels et le contexte urbanistique, des informations essentielles que les plans cadastraux ne restituent pas.
 
 ### Accélérer la décision d'achat
 
-Les études menées par les grandes plateformes immobilières montrent que les annonces avec photos aériennes génèrent significativement plus de demandes de visite et réduisent le délai de vente. L'acheteur arrive à la visite avec une connaissance déjà solide du bien — ce qui concentre l'échange sur les aspects décisifs.
+Les études menées par les grandes plateformes immobilières montrent que les annonces avec photos aériennes génèrent significativement plus de demandes de visite et réduisent le délai de vente. L'acheteur arrive à la visite avec une connaissance déjà solide du bien, ce qui concentre l'échange sur les aspects décisifs.
 
 ## Types de prestations
 
 ### Photos aériennes haute résolution
 
-Idéales pour les annonces sur les portails immobiliers et les plaquettes de présentation. Le drone capture plusieurs vues — façades, toiture, jardin, environnement proche — dans des conditions de lumière optimales. Les fichiers sont livrés retouchés, prêts à l'emploi.
+Idéales pour les annonces sur les portails immobiliers et les plaquettes de présentation. Le drone capture plusieurs vues (façades, toiture, jardin, environnement proche) dans des conditions de lumière optimales. Les fichiers sont livrés retouchés, prêts à l'emploi.
 
 ### Vidéo de présentation
 
@@ -65,9 +65,9 @@ Nos pilotes sont titulaires des qualifications professionnelles requises (catég
 
 La qualité d'une photo aérienne immobilière tient largement aux conditions de prise de vue. Nous planifions chaque mission en tenant compte de :
 
-- **L'orientation de la propriété** — pour privilégier la lumière rasante du matin ou du soir selon la façade principale
-- **La saison** — certains biens sont plus beaux avec la végétation en pleine vigueur, d'autres avec la neige ou les couleurs d'automne
-- **La météo** — ciel partiellement voilé plutôt que soleil dur (ombres portées dures), heure dorée pour les lumières chaleureuses
+- **L'orientation de la propriété** : pour privilégier la lumière rasante du matin ou du soir selon la façade principale
+- **La saison** : certains biens sont plus beaux avec la végétation en pleine vigueur, d'autres avec la neige ou les couleurs d'automne
+- **La météo** : ciel partiellement voilé plutôt que soleil dur (ombres portées dures), heure dorée pour les lumières chaleureuses
 
 Nous proposons systématiquement une ou deux créneaux de reprise en cas de conditions météorologiques défavorables le jour prévu.
 

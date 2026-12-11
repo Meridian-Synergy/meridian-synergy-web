@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-France has nearly 200,000 public road bridges, of which a significant proportion show signs of ageing requiring regular monitoring. Traditional inspection relies on under-bridge inspection platforms, scaffolding, rope access or lane closures — expensive and disruptive approaches that limit inspection frequency. Drone inspection provides a rapid, non-invasive alternative that reaches zones inaccessible from the road surface.
+France has nearly 200,000 public road bridges, of which a significant proportion show signs of ageing requiring regular monitoring. Traditional inspection relies on under-bridge inspection platforms, scaffolding, rope access or lane closures, all expensive and disruptive approaches that limit inspection frequency. Drone inspection provides a rapid, non-invasive alternative that reaches zones inaccessible from the road surface.
 
 ## What bridge inspection by drone covers
 
@@ -41,7 +41,7 @@ Parapet condition has direct safety implications. The drone documents corrosion 
 
 ## Photogrammetric survey option
 
-In addition to close-up visual inspection, we can produce a **photogrammetric 3D model** of the entire structure — a precise mesh that enables:
+In addition to close-up visual inspection, we can produce a **photogrammetric 3D model** of the entire structure, a precise mesh that enables:
 
 - Measurement of crack widths and lengths from the office
 - Comparison between inspection campaigns to quantify deformation or spalling progression

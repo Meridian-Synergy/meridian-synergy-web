@@ -1,5 +1,5 @@
 ---
-title: "Drone Topography & Mapping — Orthophotos and 3D Models"
+title: "Drone Topography & Mapping: Orthophotos and 3D Models"
 translationKey: "topography-mapping"
 description: "Topographic surveys, HD orthophotos and 3D models by drone in Burgundy. Volume calculations, land planning. Nièvre, Côte-d'Or, Yonne, Saône-et-Loire."
 image: "/images/services/topographie-cartographie.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-The **DJI Matrice 4TD** and its 48-megapixel wide-angle sensor produce orthophotos and point clouds with centimetric precision when combined with ground control points. In a few hours of flight, we cover surfaces that would take a surveyor several days to map on foot — with outputs directly importable into your GIS software (QGIS, ArcGIS, AutoCAD Civil 3D).
+The **DJI Matrice 4TD** and its 48-megapixel wide-angle sensor produce orthophotos and point clouds with centimetric precision when combined with ground control points. In a few hours of flight, we cover surfaces that would take a surveyor several days to map on foot, with outputs directly importable into your GIS software (QGIS, ArcGIS, AutoCAD Civil 3D).
 
 ## Why choose drone topography?
 

@@ -6,7 +6,7 @@
     "decline": "Decline all"
   },
   "nav": {
-    "home": "Meridian Synergy — Home",
+    "home": "Meridian Synergy, home",
     "conseil": "Consulting & Architecture",
     "dossiers": "Insights",
     "services": "Services",
@@ -19,7 +19,11 @@
     "useCases": "Use cases",
     "pricing": "Pricing",
     "terms": "Terms of Use",
-    "termsSale": "Terms of Sale"
+    "termsSale": "Terms of Sale",
+    "waypoint360": "Waypoint360",
+    "kom360": "Kom360",
+    "productBuilder": "Product Builder",
+    "enterpriseContext": "Enterprise context for AI"
   },
   "dossiersPage": {
     "about": {
@@ -28,7 +32,7 @@
     },
     "method": {
       "title": "How are these analyses written?",
-      "body1": "Every figure quoted points to a primary source I have read — a report, a research publication, an agency document — never to a second-hand summary. Every source is listed at the end of the piece and dated, so you can judge how fresh it is rather than take my word for it.",
+      "body1": "Every figure quoted points to a primary source I have read (a report, a research publication, an agency document), never to a second-hand summary. Every source is listed at the end of the piece and dated, so you can judge how fresh it is rather than take my word for it.",
       "body2": "The second rule is the expensive one: a figure I could not trace back to its original source does not go online, even when it circulates everywhere, and even when it supports my argument. The third is to show the counter-evidence. An analysis that only presents what suits it helps nobody decide, and on these subjects a badly informed decision is paid for over years."
     },
     "author": {
@@ -36,13 +40,13 @@
       "body": "Denis Gosset, enterprise architect and publication director of Meridian Synergy. I work from audit through to delivery, by way of architecture and project direction, either transversally or on one specific domain. The trade-offs described here are ones I hold on production systems, including Waypoint360, a SaaS platform I designed, built and operate."
     },
     "meta": {
-      "title": "Insights — technical debt and AI",
+      "title": "Insights: technical debt and AI",
       "description": "Sourced, quantified analyses on technical debt, AI and information system modernisation."
     },
     "hero": {
       "badge": "Consulting & Architecture",
       "title": "Insights",
-      "desc": "In-depth analyses of the decisions that commit an information system — quantified, sourced, dated."
+      "desc": "In-depth analyses of the decisions that commit an information system: quantified, sourced, dated."
     },
     "intro": "I publish here the analyses I rely on during engagements. Every figure points to its source and every source is dated: on subjects where approximation travels fast, that is the minimum owed to a decision-maker committing a budget.",
     "badge": "Insight",
@@ -85,7 +89,7 @@
   },
   "home": {
     "meta": {
-      "title": "Meridian Synergy — Consulting, enterprise architecture & drone",
+      "title": "Meridian Synergy: Consulting, enterprise architecture & drone",
       "description": "Meridian Synergy: consulting and enterprise architecture, DGAC-certified drone operator and publisher of the Waypoint360 SaaS platform. From framing to delivery."
     }
   },
@@ -99,10 +103,10 @@
   },
   "pillars": {
     "title": "Three trades, one standard",
-    "desc": "Each pillar answers a need of its own — and together they prove a capacity to think, then deliver.",
+    "desc": "Each pillar answers a need of its own, and together they prove a capacity to think, then deliver.",
     "conseil": {
       "title": "Consulting & Architecture",
-      "desc": "Enterprise architecture, project direction and delivery, interim management — cross-functional or on a specific domain.",
+      "desc": "Enterprise architecture, project direction and delivery, interim management, whether cross-functional or on a specific domain.",
       "cta": "Explore consulting"
     },
     "drones": {
@@ -112,7 +116,7 @@
     },
     "produits": {
       "title": "Products",
-      "desc": "Waypoint360, our SaaS platform for drone operators — designed, developed and operated in-house.",
+      "desc": "Waypoint360 and Kom360, our SaaS products designed, developed and operated in-house. And yours, with Product Builder.",
       "cta": "Discover our products"
     }
   },
@@ -120,7 +124,7 @@
     "tag": "Certified drone operators",
     "titleLine1": "Drone expertise",
     "titleLine2": "for every mission.",
-    "desc": "DGAC-certified drone pilots, we handle your thermal inspections, agricultural surveys, site surveillance and aerial video — with the latest professional equipment.",
+    "desc": "DGAC-certified drone pilots, we handle your thermal inspections, agricultural surveys, site surveillance and aerial video, with the latest professional equipment.",
     "ctaPrimary": "Our services",
     "ctaSecondary": "Learn more",
     "proof1Title": "DGAC Certified",
@@ -163,7 +167,7 @@
   "marketplace": {
     "badge": "Waypoint360",
     "title": "Find the right drone expert for your project",
-    "desc": "Meridian Synergy is listed on Waypoint360, the marketplace connecting clients with certified professional drone operators. Compare profiles, specialties and coverage areas — across France.",
+    "desc": "Meridian Synergy is listed on Waypoint360, the marketplace connecting clients with certified professional drone operators. Compare profiles, specialties and coverage areas across France.",
     "feature1": "DGAC-certified experts with professional liability insurance",
     "feature2": "All specialties: inspection, agriculture, video, mapping",
     "feature3": "Online quotes, no middleman",
@@ -172,7 +176,7 @@
   "saas": {
     "badge": "Live",
     "title": "Manage your drone business with Waypoint360",
-    "desc": "Mission planning, DGAC compliance, fleet management and intervention reports — all in one place.",
+    "desc": "Mission planning, DGAC compliance, fleet management and intervention reports, all in one place.",
     "feature1": "Regulated flight planning",
     "feature2": "DGAC compliance tracking",
     "feature3": "Automated intervention reports",
@@ -186,15 +190,15 @@
       "link": "Read the insights"
     },
     "meta": {
-      "title": "Consulting & Enterprise Architecture — Meridian Synergy",
+      "title": "Consulting & Enterprise Architecture",
       "description": "Enterprise architecture, project direction and delivery, interim management. An architect engaged from framing to implementation, cross-functional or on a specific domain."
     },
     "hero": {
       "badge": "Consulting & Architecture",
       "title": "From audit to delivery",
-      "desc": "An enterprise architect engaged end to end — cross-functional or on a specific domain, up to interim management."
+      "desc": "An enterprise architect engaged end to end, whether cross-functional or on a specific domain, up to interim management."
     },
-    "intro": "Designing a coherent information system is only worth it if it translates into practice. Consulting and architecture I carry personally: you have a single point of contact, responsible from framing to trajectory. When delivery comes, I assemble and lead a team of qualified freelancers — the same standard, with the capacity to ship.",
+    "intro": "Designing a coherent information system is only worth it if it translates into practice. Consulting and architecture I carry personally: you have a single point of contact, responsible from framing to trajectory. When delivery comes, I assemble and lead a team of qualified freelancers: the same standard, with the capacity to ship.",
     "modes": {
       "title": "Two ways to intervene",
       "transverse": {
@@ -203,7 +207,7 @@
       },
       "domaine": {
         "title": "On a specific domain",
-        "desc": "I intervene on a defined scope — an application overhaul, an urbanisation building block, a structuring choice. A short, framed contribution, without mobilising an entire transformation."
+        "desc": "I intervene on a defined scope: an application overhaul, an urbanisation building block, a structuring choice. A short, framed contribution, without mobilising an entire transformation."
       }
     },
     "transition": {
@@ -232,26 +236,31 @@
     },
     "proof": {
       "title": "All the way to implementation",
-      "desc": "Most consulting engagements stop at the master plan. We go all the way to a product in production: Waypoint360, our SaaS platform designed, developed and operated in-house, is the demonstration.",
-      "link": "See Waypoint360"
+      "desc": "Most consulting engagements stop at the master plan. We go all the way to a product in production: Waypoint360 and Kom360, our two SaaS products designed, developed and operated in-house, are the demonstration.",
+      "link": "Discover Product Builder"
     },
     "cta": {
       "title": "Let's talk about your context",
-      "desc": "A mission to frame, an architecture to lay down, a project to lead or deliver? Describe your context — I'll reply quickly.",
+      "desc": "A mission to frame, an architecture to lay down, a project to lead or deliver? Describe your context and I'll reply quickly.",
       "btn": "Contact us"
+    },
+    "aiContext": {
+      "title": "Enterprise context for AI",
+      "desc": "Your AI agents only act right if they know your rules and your decisions. I design and govern that context as an architecture building block.",
+      "link": "Discover the approach"
     }
   },
   "productsPage": {
     "meta": {
-      "title": "Products — Waypoint360 | Meridian Synergy",
-      "description": "Waypoint360, the SaaS platform for professional drone operators published by Meridian Synergy: mission planning, DGAC compliance, fleet management and intervention reports."
+      "title": "Products: Waypoint360 and Kom360",
+      "description": "The SaaS products published by Meridian Synergy: Waypoint360 for drone operators, Kom360 to hand your social media to the AI of your choice."
     },
     "hero": {
-      "badge": "Waypoint360",
+      "badge": "Products",
       "title": "Our SaaS products",
-      "desc": "Meridian Synergy designs and operates its own products. The first, Waypoint360, addresses professional drone operators."
+      "desc": "Meridian Synergy designs, develops and operates its own products: Waypoint360 for drone operators, Kom360 for community management with AI."
     },
-    "intro": "Waypoint360 is our SaaS platform for professional drone operators. We designed it, developed it and operate it in-house — the concrete demonstration of our ability to deliver a product, from framing all the way to production.",
+    "intro": "Waypoint360 is our SaaS platform for professional drone operators. We designed it, developed it and operate it in-house: the concrete demonstration of our ability to deliver a product, from framing all the way to production.",
     "highlights": {
       "h1": {
         "title": "Built in-house",
@@ -292,7 +301,7 @@
   },
   "fleetPage": {
     "meta": {
-      "title": "Our drone fleet — Meridian Synergy",
+      "title": "Our drone fleet",
       "description": "Discover Meridian Synergy's DJI drones: DJI Agras T100 for agriculture and DJI Matrice 4TD for thermal inspection and surveillance in Burgundy."
     },
     "hero": {
@@ -308,7 +317,7 @@
   },
   "dronesPage": {
     "meta": {
-      "title": "Drone operations — DGAC-certified operator | Meridian Synergy",
+      "title": "Drone operations: DGAC-certified operator",
       "description": "Meridian Synergy, DGAC-certified drone operator: thermal inspection, agriculture, topography, infrastructure inspection and aerial footage in Burgundy."
     },
     "hero": {
@@ -346,7 +355,7 @@
   },
   "useCasesPage": {
     "meta": {
-      "title": "Use cases — Real-world drone applications | Meridian Synergy",
+      "title": "Use cases: real-world drone applications",
       "description": "Discover real-world applications of professional drones: cover crop seeding, inspection, surveillance and more."
     },
     "hero": {
@@ -379,7 +388,7 @@
   "useCases": {
     "couverts": {
       "title": "Cover crop seeding",
-      "desc": "Establish cover crops between rows or before harvest — with no compaction and no waiting for the harvest to end."
+      "desc": "Establish cover crops between rows or before harvest, with no compaction and no waiting for the harvest to end."
     },
     "panneauxSolaires": {
       "title": "Solar panel inspection",
@@ -435,7 +444,7 @@
     },
     "surveillanceSites": {
       "title": "Industrial site surveillance",
-      "desc": "Aerial thermal and visual surveillance of industrial sites and Seveso zones by drone — intrusion detection."
+      "desc": "Aerial thermal and visual surveillance of industrial sites and Seveso zones by drone, for intrusion detection."
     },
     "couvertureEvenementielle": {
       "title": "Event aerial coverage",
@@ -444,13 +453,13 @@
   },
   "servicesPage": {
     "meta": {
-      "title": "Our drone services — Meridian Synergy",
+      "title": "Our drone services",
       "description": "Thermal inspection, agriculture, video, security, topography, infrastructure: our certified drone pilots operate across all demanding sectors."
     },
     "hero": {
       "badge": "Drone expertise",
       "title": "Our services",
-      "desc": "Certified pilots, state-of-the-art equipment and impeccable regulatory compliance — for every industry."
+      "desc": "Certified pilots, state-of-the-art equipment and impeccable regulatory compliance, for every industry."
     },
     "contact": {
       "title": "Got a drone project?",
@@ -460,20 +469,20 @@
   },
   "legalPage": {
     "meta": {
-      "title": "Legal notice — Meridian Synergy",
+      "title": "Legal notice",
       "description": "Legal notice for meridian-synergy.com: publisher, hosting, intellectual property and personal data."
     },
     "title": "Legal notice"
   },
   "contactPage": {
     "meta": {
-      "title": "Contact — Meridian Synergy",
+      "title": "Contact",
       "description": "Contact Meridian Synergy to plan a drone mission, get a quote or ask a technical question. Reply within 24 hours."
     },
     "hero": {
       "badge": "Let's talk",
       "title": "Contact us",
-      "subtitle": "A consulting engagement to frame, a drone mission to plan, a question about Waypoint360? Get in touch — we usually reply within 24 hours."
+      "subtitle": "A consulting engagement to frame, a drone mission to plan, a question about Waypoint360? Get in touch. We usually reply within 24 hours."
     },
     "direct": {
       "title": "Get in touch",
@@ -493,7 +502,7 @@
   },
   "about": {
     "meta": {
-      "title": "About — Meridian Synergy",
+      "title": "About",
       "description": "Meridian Synergy: consulting and enterprise architecture, DGAC-certified drone operator and publisher of the Waypoint360 SaaS platform. Based near Cosne-sur-Loire (Nièvre)."
     },
     "hero": {
@@ -503,7 +512,7 @@
     },
     "story": {
       "title": "Who are we?",
-      "p1": "Meridian Synergy brings together three complementary trades around one conviction: thinking and delivering should not be separated. Consulting and enterprise architecture are its core — supporting organisations from framing to implementation, cross-functional or on a specific domain, up to interim management.",
+      "p1": "Meridian Synergy brings together three complementary trades around one conviction: thinking and delivering should not be separated. Consulting and enterprise architecture are its core: supporting organisations from framing to implementation, cross-functional or on a specific domain, up to interim management.",
       "p2": "To this expertise we add operational activity as a DGAC-certified drone operator and the publishing of our own SaaS products, starting with Waypoint360. Based near Cosne-sur-Loire, in Nièvre, we combine local roots with technical rigour serving local authorities, industrial companies and businesses."
     },
     "values": {
@@ -518,24 +527,24 @@
       },
       "v3": {
         "title": "Cutting-edge technology",
-        "desc": "Latest-generation DJI fleet — Matrice 4TD and Agras T100 — for the best performance in thermal inspection, mapping and crop spraying."
+        "desc": "Latest-generation DJI fleet (Matrice 4TD and Agras T100) for the best performance in thermal inspection, mapping and crop spraying."
       },
       "v4": {
         "title": "Regulatory compliance",
-        "desc": "Certified A1/A2/A3, CATS (DGAC Specific category), certiphyto and certiBiocide — all our operations comply with the applicable European and French framework."
+        "desc": "Certified A1/A2/A3, CATS (DGAC Specific category), certiphyto and certiBiocide: all our operations comply with the applicable European and French framework."
       }
     },
     "certs": {
-      "title": "Certifications — drone operations",
+      "title": "Certifications: drone operations",
       "intro": "These certifications govern our drone-operator activity (DGAC and European regulations). Consulting, architecture and our SaaS products fall under distinct expertise."
     },
     "zone": {
-      "title": "Operating area — drone operations",
+      "title": "Operating area: drone operations",
       "intro": "Our drone-operator activity covers the following 7 departments. Consulting, architecture and our SaaS products, however, serve clients with no geographical limit."
     },
     "contact": {
       "title": "Let's talk about your project",
-      "desc": "A mission to plan, a technical question, a quote? Contact us directly — we usually reply within 24 hours.",
+      "desc": "A mission to plan, a technical question, a quote? Contact us directly. We usually reply within 24 hours.",
       "whatsapp": "Message on WhatsApp",
       "email": "Send an email"
     }
@@ -553,7 +562,7 @@
   },
   "tarifsPage": {
     "meta": {
-      "title": "Pricing — Meridian Synergy",
+      "title": "Pricing",
       "description": "Discover Meridian Synergy's transparent pricing: 3-month free trial, then €10/month per company + €5/month per active user."
     },
     "hero": {
@@ -562,7 +571,7 @@
       "desc": "A flat rate per company and a per-seat fee, no commitment. Try it free for 3 months."
     },
     "trial": {
-      "badge": "Free trial — 3 months",
+      "badge": "Free trial: 3 months",
       "desc": "Full access to all features for 3 months, no credit card required."
     },
     "plans": {
@@ -571,7 +580,7 @@
       "essential": {
         "name": "Essential",
         "desc": "The base plan, per company, regardless of size.",
-        "note": "Flat fee — independent of the number of users",
+        "note": "Flat fee, independent of the number of users",
         "f1": "Drone fleet management",
         "f2": "Mission planning",
         "f3": "DGAC regulatory document management",
@@ -588,7 +597,7 @@
       }
     },
     "example": {
-      "title": "Example — company with 3 active users",
+      "title": "Example: company with 3 active users",
       "base": "Essential plan",
       "seats": "3 seats × €5",
       "total": "Total excl. VAT",
@@ -621,7 +630,7 @@
   },
   "cguPage": {
     "meta": {
-      "title": "Terms of Use — Meridian Synergy",
+      "title": "Terms of Use",
       "description": "Terms of Use for the Meridian Synergy SaaS platform for drone pilots and operating companies."
     },
     "title": "Terms of Use",
@@ -655,7 +664,7 @@
     },
     "s5": {
       "title": "Personal data (GDPR)",
-      "p1": "The Publisher processes Users' personal data as data controller, in accordance with the General Data Protection Regulation (GDPR — EU 2016/679) and the French Data Protection Act.",
+      "p1": "The Publisher processes Users' personal data as data controller, in accordance with the General Data Protection Regulation (GDPR, EU 2016/679) and the French Data Protection Act.",
       "p2": "Data collected (name, professional email address, flight data, drone information) is hosted within the European Union via Supabase (AWS eu-west-3, Paris). It is not transferred to third parties for commercial purposes.",
       "p3": "In accordance with the GDPR, Users have the right to access, rectify, erase, port and object to the processing of their data, exercisable by contacting legal{'@'}meridian-synergy.com."
     },
@@ -686,20 +695,20 @@
   },
   "cgvPage": {
     "meta": {
-      "title": "Terms of Sale — Meridian Synergy",
+      "title": "Terms of Sale",
       "description": "Terms of Sale for the Meridian Synergy SaaS subscription: pricing, free trial, billing, cancellation and governing law."
     },
     "title": "Terms of Sale",
     "s1": {
       "title": "Purpose",
-      "p1": "These Terms of Sale (ToS) govern the conditions under which Meridian Synergy SAS (SIREN 101 847 895, 2 rue des Cages, 58200 Saint-Père, France) sells access to its SaaS platform accessible at app.meridian-synergy.com (hereinafter 'the Service').",
+      "p1": "These Terms of Sale (ToS) govern the conditions under which Meridian Synergy SAS (SIREN 101 847 895, 2 rue des Caves, 58200 Saint-Père, France) sells access to its SaaS platform accessible at app.meridian-synergy.com (hereinafter 'the Service').",
       "p2": "Any subscription to the Service implies full and unreserved acceptance of these ToS. They take precedence over any contrary conditions of the purchaser unless agreed in writing in advance."
     },
     "s2": {
       "title": "Pricing",
       "p1": "Access to the Service is billed on the basis of two cumulative components, expressed excluding VAT:",
-      "item1": "Essential plan: €10 excl. VAT / month / company — covers basic access to the platform, regardless of the number of users",
-      "item2": "Per seat: €5 excl. VAT / month / active user — a user is considered active if they have performed at least one action in the calendar month",
+      "item1": "Essential plan: €10 excl. VAT / month / company (covers basic access to the platform, regardless of the number of users)",
+      "item2": "Per seat: €5 excl. VAT / month / active user (a user is considered active if they have performed at least one action in the calendar month)",
       "p2": "Prices may change. Any pricing change is communicated to clients by email with a minimum notice of 30 days before taking effect."
     },
     "s3": {
@@ -741,5 +750,287 @@
       "p1": "For any questions relating to billing or these ToS, contact our team at: "
     },
     "updatedAt": "Last updated: May 2026"
+  },
+  "productsHub": {
+    "w360": {
+      "tag": "Drone operations",
+      "desc": "The platform for drone pilots: EASA compliance, operations manual and SORA, fleet, team, missions and logbook. Clients find a professional pilot there.",
+      "status": "In production"
+    },
+    "kom360": {
+      "tag": "Social media and AI",
+      "desc": "The memory of your community management, open to the AI of your choice: targets, per-account rules and a log of every action, checked by the server.",
+      "status": "Paid beta"
+    },
+    "link": "See the product",
+    "builder": {
+      "title": "Is your product next?",
+      "desc": "We framed, built and operate both of these products. We can do the same with yours.",
+      "link": "Discover Product Builder"
+    }
+  },
+  "waypoint360Page": {
+    "meta": {
+      "title": "Waypoint360, the drone pilot platform",
+      "description": "Waypoint360, published by Meridian Synergy: EASA compliance, operations manual, SORA, fleet management, missions and logbook for professional drone pilots."
+    },
+    "hero": {
+      "badge": "Waypoint360",
+      "title": "The 360 platform for drone pilots",
+      "desc": "Find a pilot, manage your fleet, declare your flights. Designed, developed and operated by Meridian Synergy."
+    },
+    "intro": "Waypoint360 is our SaaS platform for drone operators. We designed it, developed it and operate it in-house: the concrete demonstration of our ability to deliver a product, from framing all the way to production.",
+    "audiences": {
+      "title": "Who it is for",
+      "pros": {
+        "title": "Professional operators",
+        "desc": "Compliance, fleet, team and missions in one place, from the operations manual to the SORA analysis."
+      },
+      "public": {
+        "title": "Public services",
+        "desc": "Fire, police and civil protection services: operational checklists, fleet and batteries, a central logbook. Free, once the account is validated."
+      },
+      "clients": {
+        "title": "Clients",
+        "desc": "Find a professional drone pilot for a mission, free and with no commitment."
+      },
+      "hobby": {
+        "title": "Hobby pilots",
+        "desc": "A logbook kept automatically from DJI flight logs. Free."
+      }
+    },
+    "features": {
+      "title": "What the platform does",
+      "f1": "Operations manual on the EASA model and SORA 2.5 analysis",
+      "f2": "Flight preparation: airspace, weather, AlphaTango connection",
+      "f3": "Fleet, battery and team management",
+      "f4": "Mission tracking and regulatory documents",
+      "f5": "Flight plans to DJI Pilot 2 and live video",
+      "f6": "Marketplace: clients find operators",
+      "f7": "Free tools with no account: \"Can I fly my drone here?\", mission planner",
+      "f8": "Waypoint360 Sync for Windows, macOS and Linux"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "desc": "From €5 excl. VAT per active user per month, then optional modules (operations manual, SORA, marketplace). Free for clients, public services and hobby pilots. 3-month trial, no credit card.",
+      "link": "See the price list on waypoint360.eu"
+    },
+    "ctaTrial": "Create an account",
+    "ctaSite": "Visit the Waypoint360 website"
+  },
+  "kom360Page": {
+    "meta": {
+      "title": "Kom360, community management memory",
+      "description": "Kom360, published by Meridian Synergy: targets, per-account rules and a log of every action, so you can hand your social media to the AI of your choice, under control."
+    },
+    "hero": {
+      "badge": "Kom360",
+      "title": "The memory of your community management, open to the AI of your choice",
+      "desc": "Kom360 keeps your targets, your per-account rules and the log of every action. The day you switch AI, you lose nothing."
+    },
+    "intro": "Handing your social media to an AI saves time, as long as you stay in control. Kom360 keeps the memory and the rules outside the AI: your AI connects over MCP or the API, asks permission before each action, then reports what it did.",
+    "pillars": {
+      "title": "Three pillars",
+      "memory": {
+        "title": "Memory",
+        "desc": "Your targets, exclusions, per-account rules and the history of every action, in one place, whatever the AI."
+      },
+      "recommendation": {
+        "title": "Recommendation",
+        "desc": "Before each action, the server checks your caps, your time windows and your exclusions."
+      },
+      "measure": {
+        "title": "Measure",
+        "desc": "A log that cannot be rewritten, statistics per account and per post, actions matched with followers gained."
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "s1": {
+        "title": "You set the rules",
+        "desc": "Targets, exclusions, caps, time windows and approval, account by account."
+      },
+      "s2": {
+        "title": "Your AI asks",
+        "desc": "Before acting, it reserves the action with Kom360."
+      },
+      "s3": {
+        "title": "The server checks",
+        "desc": "The action meets your rules, or it is refused. Posts wait for your approval."
+      },
+      "s4": {
+        "title": "The log remembers",
+        "desc": "Every action is recorded, append-only. An emergency stop is one click away."
+      }
+    },
+    "not": {
+      "title": "What Kom360 does not do",
+      "n1": "It stores no social network credentials.",
+      "n2": "It ships no AI: you keep your own, and its tokens.",
+      "n3": "It offers no feature designed to evade the networks' detection."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "desc": "From €5 excl. VAT per month, depending on the number of organisations and social accounts. Unlimited members and targets. 15-day trial.",
+      "link": "See the price list on kom360.com"
+    },
+    "status": "Kom360 is in paid beta: only what is available is announced as available.",
+    "ctaTrial": "Start the trial",
+    "ctaSite": "Visit the Kom360 website"
+  },
+  "productBuilderPage": {
+    "meta": {
+      "title": "Product Builder: build your SaaS",
+      "description": "Meridian Synergy designs, develops and operates SaaS products, from framing to production. Two live SaaS products prove it: Waypoint360 and Kom360."
+    },
+    "hero": {
+      "badge": "SaaS & Product Builder",
+      "title": "From idea to SaaS in production",
+      "desc": "We build your product the way we built our own: framed, delivered continuously, operated."
+    },
+    "intro": "A SaaS is more than screens. It needs accounts and permissions, protected data, releases that do not break, backups, an API. We have walked that road twice for our own products, and we walk it again for yours, with the same team and the same standards.",
+    "build": {
+      "title": "What we build",
+      "framing": {
+        "title": "Product framing",
+        "desc": "The problem, the users, the first journey that matters, and what will not be done."
+      },
+      "foundation": {
+        "title": "The foundation",
+        "desc": "Organisations, accounts, roles and permissions, data hosted in the European Union, plans and subscriptions."
+      },
+      "interface": {
+        "title": "The interface",
+        "desc": "A shared design system, accessible pages, several languages from day one."
+      },
+      "open": {
+        "title": "An open product",
+        "desc": "A documented public API and an MCP server, so your customers' tools and AI can connect."
+      },
+      "delivery": {
+        "title": "Continuous delivery",
+        "desc": "Small, frequent releases, automated tests before every release, a change history."
+      },
+      "run": {
+        "title": "Operations",
+        "desc": "Hosting, monitoring, verified backups, security and GDPR compliance."
+      }
+    },
+    "steps": {
+      "title": "How we work",
+      "s1": {
+        "title": "Frame",
+        "desc": "A few days to set the problem, the users, the scope of the first batch and the architecture."
+      },
+      "s2": {
+        "title": "Prove it fast",
+        "desc": "A first journey live, used by real users, rather than a mock-up."
+      },
+      "s3": {
+        "title": "Deliver continuously",
+        "desc": "Each batch is tested, versioned and released. You see the product move every week."
+      },
+      "s4": {
+        "title": "Operate and hand over",
+        "desc": "Documentation, backups and handover planned from the start, so the product lives on after us."
+      }
+    },
+    "ai": {
+      "badge": "With AI, under control",
+      "title": "Building with AI",
+      "desc": "We develop with AI coding assistants: they write fast and a lot. Architecture decisions, review and tests stay ours, and nothing is released without passing a suite of automated tests. That is how we go fast without shipping fragile software."
+    },
+    "proof": {
+      "title": "Two SaaS products in production",
+      "w360": "Drone operations. In production: EASA compliance, SORA analysis, fleet management, a marketplace and a desktop app, for operators, public services and hobby pilots.",
+      "kom360": "Social media and AI. Live, with a public API and an MCP server, for small businesses, multi-country brands and agencies.",
+      "asof": "Figures taken from our code repositories on 11 December 2026.",
+      "link": "See the product"
+    },
+    "who": {
+      "title": "Who it is for",
+      "desc": "Founders who want a live product rather than a prototype, SMEs that want to turn an internal tool into a product, domain experts with an idea looking for someone to build it."
+    },
+    "cta": {
+      "title": "Let's talk about your product",
+      "desc": "An idea to frame, a prototype to turn into a product, a SaaS to take over? Tell us about your project, we will get back to you quickly.",
+      "btn": "Contact us"
+    }
+  },
+  "enterpriseContextPage": {
+    "meta": {
+      "title": "Enterprise context for AI",
+      "description": "Enterprise context for AI: map, govern and serve your company's context to your AI agents, whatever the vendor. An enterprise architecture approach."
+    },
+    "hero": {
+      "badge": "Enterprise context for AI",
+      "title": "Enterprise context for AI",
+      "desc": "An AI agent only acts right if it knows your rules, your decisions and your limits. That context is designed, governed and served like an architecture building block."
+    },
+    "intro": "AI agents are arriving in teams. What makes them useful or dangerous depends less on the model than on the context they are given: who your customers are, what was decided, what is forbidden, who approves what. Today that context is scattered, and every AI tool rebuilds its own copy. I treat it as an enterprise architecture topic.",
+    "problems": {
+      "title": "Three common flaws",
+      "scattered": {
+        "title": "Scattered",
+        "desc": "Context lives in wikis, spreadsheets, messages and people's heads. Each agent gets a different version."
+      },
+      "stale": {
+        "title": "Stale",
+        "desc": "A memory that keeps growing ends up lying: outdated facts, cancelled decisions, assumptions recorded as findings."
+      },
+      "locked": {
+        "title": "Locked in",
+        "desc": "Stored with one AI vendor, it is lost the day you switch. An IT department keeps the choice of its cloud; it should keep the choice of its AI."
+      }
+    },
+    "approach": {
+      "title": "My approach",
+      "s1": {
+        "title": "Organise by business capability",
+        "desc": "Not by org chart: the org chart changes, the capability (\"acquire customers\", \"invoice\") stays. It is the enterprise architecture capability map, made live."
+      },
+      "s2": {
+        "title": "Separate what informs from what is enforced",
+        "desc": "Tone and priorities remain text the agent interprets. Permissions, caps, exclusions and approvals are checked by a server before each action."
+      },
+      "s3": {
+        "title": "Govern",
+        "desc": "One owner per item, a validity date, a log of corrections. Context is maintained like a reference dataset, not like a note."
+      },
+      "s4": {
+        "title": "Serve every AI",
+        "desc": "Through an open standard (MCP) or an API, so the context stays yours, whatever the agent or the vendor."
+      }
+    },
+    "guard": {
+      "badge": "A deliberate limit",
+      "title": "Decisions, not people",
+      "desc": "A context layer describes rules and decisions, not what employees do. AI systems intended to monitor or evaluate the performance and behaviour of workers are classified as high-risk by the EU AI Act (Annex III). I design context to stay on the right side of that line."
+    },
+    "deliverables": {
+      "title": "What you get",
+      "d1": "A map of your context, organised by business capability, with one owner per item",
+      "d2": "Your rules sorted: those that inform the agent, those the server must enforce",
+      "d3": "The architecture choice: where context lives, how it is served, how it is kept up to date",
+      "d4": "A pilot on a real use case, connected to the AI you already use"
+    },
+    "proof": {
+      "title": "Already in production in one domain",
+      "desc": "Kom360, our SaaS, applies this principle to community management: brand context is served to the AI of your choice, and checked by the server before each action.",
+      "link": "See Kom360"
+    },
+    "sources": {
+      "title": "Sources",
+      "alation": "Alation, \"What Is an Enterprise Context Layer?\", 4 August 2026",
+      "atlan": "Atlan, \"Context layer\" documentation, undated",
+      "mcp": "Model Context Protocol, \"What is the Model Context Protocol (MCP)?\"",
+      "aiact": "Regulation (EU) 2024/1689 on artificial intelligence, Annex III, point 4",
+      "asof": "Accessed on 11 December 2026."
+    },
+    "cta": {
+      "title": "Let's talk about your agents",
+      "desc": "AI agents in testing, scattered context, a governance question? Tell me about your situation, I will get back to you quickly.",
+      "btn": "Contact us"
+    }
   }
 }

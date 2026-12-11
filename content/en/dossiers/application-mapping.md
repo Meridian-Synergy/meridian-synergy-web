@@ -15,13 +15,13 @@ seo:
     - "IT asset inventory"
     - "enterprise architecture mapping"
 sources:
-  - label: "ANSSI — Cartographie du système d'information, guide d'élaboration en cinq étapes (v1b)"
+  - label: "ANSSI: Cartographie du système d'information, guide d'élaboration en cinq étapes (v1b)"
     url: "https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf"
     date: "2018"
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR: Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "McKinsey — Tech debt: reclaiming tech equity"
+  - label: "McKinsey, Tech debt: reclaiming tech equity"
     url: "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-debt-reclaiming-tech-equity"
 ---
 
@@ -57,13 +57,13 @@ ANSSI, the French national cybersecurity agency, publishes a five-step guide tha
 the question of content. A map is made of **three visions moving progressively from
 business to technical**, broken down into six views:
 
-- **Business vision** — the *ecosystem view*, showing the entities and systems the estate
+- **Business vision**: the *ecosystem view*, showing the entities and systems the estate
   interacts with, and the *business view*, representing it through its main processes and
   information.
-- **Application vision** — the *applications view*, describing software components, the
+- **Application vision**: the *applications view*, describing software components, the
   services they offer and the data flows between them, and the *administration view*,
   listing administrative perimeters and privilege levels.
-- **Infrastructure vision** — the *logical infrastructure view* (segmentation, address
+- **Infrastructure vision**: the *logical infrastructure view* (segmentation, address
   ranges, filtering) and the *physical infrastructure view*.
 
 Two field remarks on that list. First, the **administration view** is the one everyone
@@ -78,7 +78,7 @@ Because their construction was funded and their upkeep was not.
 
 A map is not a document, it is a **state**. It describes a system that changes every week:
 a server added, a component replaced, a flow opened to fix an incident and never closed
-again. A document produced once is wrong at the first change, and wrong **silently** —
+again. A document produced once is wrong at the first change, and wrong **silently**:
 nothing signals its drift from reality.
 
 That is what makes the exercise different today. Inventory work, reconciling sources and
@@ -91,13 +91,13 @@ becomes affordable, it is **maintaining it**. And maintenance was the real obsta
 A spreadsheet, to start. No exception.
 
 A mapping tool solves a problem you do not have yet: **representation**. Your current
-problem is **collection** — knowing what runs, who owns it, what it depends on. That is
+problem is **collection**: knowing what runs, who owns it, what it depends on. That is
 done in a spreadsheet, with a handful of columns and naming discipline.
 
 A tool becomes useful when two conditions hold: the data is already fed automatically
 from authoritative sources, and several teams need to consult the map without stepping on
 each other. Buying the tool before you have the data means buying a handsome display of
-emptiness — and turning a governance problem into an IT project.
+emptiness, and turning a governance problem into an IT project.
 
 ## How long does it take to produce one?
 
@@ -113,7 +113,7 @@ A partial, accurate map is worth infinitely more than a complete, stale one.
 
 Here is the least intuitive recommendation in the ANSSI guide, and the one almost nobody
 applies: **the map must not be stored on the information system it describes**. The
-reasoning is plain — an attacker who has got in would find the complete plan of their
+reasoning is plain: an attacker who has got in would find the complete plan of their
 target, dependencies and privileges included.
 
 The guide also recommends keeping a backup accessible **during a network outage**, an
@@ -127,5 +127,5 @@ Directly: the map is what makes debt **quantifiable**. As long as you do not kno
 applications rest on an out-of-support component, debt stays a worry; once the map exists,
 it becomes a budget line with a scope and a deadline.
 
-It also protects against the opposite error — modernising what is visible rather than what
+It also protects against the opposite error: modernising what is visible rather than what
 weighs. Without a map, the arbitration goes to whichever application has the loudest user.

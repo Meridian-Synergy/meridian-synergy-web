@@ -1,6 +1,6 @@
 ---
 title: "Modélisation 3D et calcul de volumes en carrière par drone"
-description: "Relevés topographiques de carrières, calcul de volumes de stocks et d'excavation, modèles 3D précis pour les industries extractives — par drone photogrammétrique."
+description: "Relevés topographiques de carrières, calcul de volumes de stocks et d'excavation, modèles 3D précis pour les industries extractives, par drone photogrammétrique."
 category: "topographie"
 categoryLabel: "Topographie & Cartographie"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-L'industrie extractive — carrières de granulats, de calcaire, de grès, mines à ciel ouvert — a besoin de connaître avec précision ses volumes : volumes extraits, volumes de stocks, volumes restant à exploiter. Ces calculs de cubature sont traditionnellement réalisés par des géomètres au tachéomètre, une opération longue, coûteuse et parfois risquée sur des fronts de taille actifs. Le drone photogrammétrique révolutionne ce process : en quelques heures de vol, l'ensemble d'une carrière est modélisé en 3D avec une précision décimétrique.
+L'industrie extractive (carrières de granulats, de calcaire, de grès, mines à ciel ouvert) a besoin de connaître avec précision ses volumes : volumes extraits, volumes de stocks, volumes restant à exploiter. Ces calculs de cubature sont traditionnellement réalisés par des géomètres au tachéomètre, une opération longue, coûteuse et parfois risquée sur des fronts de taille actifs. Le drone photogrammétrique révolutionne ce process : en quelques heures de vol, l'ensemble d'une carrière est modélisé en 3D avec une précision décimétrique.
 
 ## Les besoins volumétriques de l'industrie extractive
 
@@ -53,12 +53,12 @@ Cette précision est suffisante pour les calculs de cubature commerciaux et les 
 
 À partir d'un vol photogrammétrique de carrière, nous produisons :
 
-- **Nuage de points 3D (LAS/LAZ)** — importable dans AutoCAD Civil 3D, Revit, Leica Infinity, Trimble Business Center
-- **Modèle numérique de terrain (MNT)** — surface au sol sans végétation ni structures
-- **Modèle numérique de surface (MNS)** — surface globale incluant stocks et équipements
-- **Orthophotographie haute résolution** — vue aérienne géoréférencée utilisable comme fond de plan SIG
-- **Rapport de calcul de volumes** — par zone définie, avec comparaison par rapport à un état de référence précédent
-- **Coupes et profils** — sections transversales et longitudinales des fronts de taille
+- **Nuage de points 3D (LAS/LAZ)** : importable dans AutoCAD Civil 3D, Revit, Leica Infinity, Trimble Business Center
+- **Modèle numérique de terrain (MNT)** : surface au sol sans végétation ni structures
+- **Modèle numérique de surface (MNS)** : surface globale incluant stocks et équipements
+- **Orthophotographie haute résolution** : vue aérienne géoréférencée utilisable comme fond de plan SIG
+- **Rapport de calcul de volumes** : par zone définie, avec comparaison par rapport à un état de référence précédent
+- **Coupes et profils** : sections transversales et longitudinales des fronts de taille
 
 ## Fréquence et suivi
 

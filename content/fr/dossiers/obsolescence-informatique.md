@@ -15,19 +15,19 @@ seo:
     - "plan de maintien en condition de sécurité"
     - "NIS2 obsolescence"
 sources:
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR, Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "Verizon — 2026 Data Breach Investigations Report"
+  - label: "Verizon, 2026 Data Breach Investigations Report"
     url: "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds"
     date: "2026"
-  - label: "Microsoft — Windows 10 support has ended on October 14, 2025"
+  - label: "Microsoft, Windows 10 support has ended on October 14, 2025"
     url: "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"
     date: "2025"
-  - label: "ANSSI — Cartographie du système d'information, guide d'élaboration en cinq étapes"
+  - label: "ANSSI, Cartographie du système d'information, guide d'élaboration en cinq étapes"
     url: "https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf"
     date: "2018"
-  - label: "MITRE ATT&CK — Campagne C0062"
+  - label: "MITRE ATT&CK, Campagne C0062"
     url: "https://attack.mitre.org/campaigns/C0062/"
     date: "2025"
 ---
@@ -38,7 +38,7 @@ veille. Elle continue à rendre le service attendu, sans ralentissement, sans me
 d'erreur, parfois pendant des années.
 
 C'est précisément ce qui la rend difficile à financer. Il n'y a pas d'incident à montrer,
-donc pas d'urgence à invoquer — jusqu'au jour où c'en est une, et où il est trop tard pour
+donc pas d'urgence à invoquer, jusqu'au jour où c'en est une, et où il est trop tard pour
 choisir son calendrier.
 
 ## Qu'est-ce que l'obsolescence informatique, exactement ?
@@ -49,11 +49,11 @@ continue d'avancer.
 
 Il faut distinguer trois états, souvent confondus :
 
-- **En support** — l'éditeur publie des correctifs de sécurité. C'est la seule situation
+- **En support** : l'éditeur publie des correctifs de sécurité. C'est la seule situation
   saine.
-- **Support étendu** — l'éditeur ne publie plus que les correctifs critiques, en général
+- **Support étendu** : l'éditeur ne publie plus que les correctifs critiques, en général
   contre paiement et pour une durée bornée. C'est un sursis acheté, pas une solution.
-- **Hors support** — plus aucun correctif. Chaque vulnérabilité publiée ensuite reste
+- **Hors support** : plus aucun correctif. Chaque vulnérabilité publiée ensuite reste
   ouverte définitivement.
 
 La bascule du premier au troisième état est une **date connue à l'avance**, souvent des
@@ -66,7 +66,7 @@ Parce que les attaquants ont changé de porte d'entrée.
 
 Pour la **première fois en dix-neuf ans** d'existence du rapport, l'édition 2026 du *Data
 Breach Investigations Report* de Verizon place l'**exploitation de vulnérabilités au
-premier rang des vecteurs d'accès initial, avec 31 % des compromissions** — devant le vol
+premier rang des vecteurs d'accès initial, avec 31 % des compromissions**, devant le vol
 d'identifiants, qui dominait jusque-là. Le même rapport note que l'IA côté attaquant
 réduit la fenêtre de défense « de plusieurs mois à quelques heures ».
 
@@ -132,7 +132,7 @@ En quatre temps, dont aucun n'est technique au départ.
 4. **Décommissionner.** Une migration qui laisse l'ancien système allumé « au cas où » n'a
    rien résolu : elle a doublé la surface d'attaque. L'extinction fait partie du lot.
 
-Les deux premières étapes sont volumineuses, répétitives et vérifiables — c'est
+Les deux premières étapes sont volumineuses, répétitives et vérifiables : c'est
 exactement le profil de travail où l'assistance par l'IA fait chuter le coût unitaire, et
 c'est pour cela qu'un plan d'obsolescence est devenu finançable alors qu'il ne l'était pas
 il y a trois ans.

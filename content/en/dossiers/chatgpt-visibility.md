@@ -15,22 +15,22 @@ seo:
     - "AI search visibility"
     - "llms.txt"
 sources:
-  - label: "Vercel & MERJ — The rise of the AI crawler"
+  - label: "Vercel & MERJ: The rise of the AI crawler"
     url: "https://vercel.com/blog/the-rise-of-the-ai-crawler"
-  - label: "OpenAI — Overview of OpenAI crawlers"
+  - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://developers.openai.com/api/docs/bots"
-  - label: "Google — AI features and your website"
+  - label: "Google: AI features and your website"
     url: "https://developers.google.com/search/docs/appearance/ai-features"
-  - label: "Search Engine Land — Does llms.txt matter?"
+  - label: "Search Engine Land: Does llms.txt matter?"
     url: "https://searchengineland.com/does-llms-txt-matter-467740"
-  - label: "Search Engine Land — Inside ChatGPT's retrieval stack"
+  - label: "Search Engine Land: Inside ChatGPT's retrieval stack"
     url: "https://searchengineland.com/chatgpt-retrieval-stack-index-cache-pages-485036"
     date: "2026"
 ---
 
 The subject is young, and the volume of assertion about it far exceeds the volume
 of measurement. This piece states only what can be verified, and flags explicitly
-what cannot — including where that contradicts the pages currently ranking best on
+what cannot, including where that contradicts the pages currently ranking best on
 the question.
 
 ## How does ChatGPT pick its sources?
@@ -72,15 +72,15 @@ one.
 
 **AI crawlers do not execute JavaScript.** The joint Vercel and MERJ analysis,
 covering **more than 500 million GPTBot fetches**, found **no evidence of
-execution at all**. The crawler does fetch JavaScript files — around 11.5 % of
-requests — but never runs them. The finding extends to `ClaudeBot` and
+execution at all**. The crawler does fetch JavaScript files (around 11.5 % of
+requests) but never runs them. The finding extends to `ClaudeBot` and
 `PerplexityBot`.
 
 The exception is Gemini, which inherits Googlebot's rendering infrastructure.
 
 The consequence is blunt: if your page content only appears once JavaScript has
-run — a catalogue loaded by API call, prices rendered afterwards, an accordion
-whose contents mount on open — your site can rank normally on Google, whose
+run (a catalogue loaded by API call, prices rendered afterwards, an accordion
+whose contents mount on open), your site can rank normally on Google, whose
 crawler does render, and be **a blank page** to ChatGPT, Claude and Perplexity.
 
 It is checkable in one command, with no paid tool: request the page while
@@ -96,8 +96,8 @@ The available measurements converge and are severe. Across **more than 500 milli
 AI bot visits** observed over 90 days, **408** targeted an `llms.txt`. Ahrefs, over
 137,000 sites, finds that **97 % of those files received no traffic**. SE Ranking
 measures roughly **10 % adoption** across 300,000 domains: one site in ten has
-posted one, and nobody reads it. No major vendor — OpenAI, Google, Anthropic,
-Meta, Mistral — has committed to consuming it, and John Mueller publicly compared
+posted one, and nobody reads it. No major vendor (OpenAI, Google, Anthropic,
+Meta, Mistral) has committed to consuming it, and John Mueller publicly compared
 it to the `meta keywords` tag.
 
 What works instead is more mundane, which is precisely why it sells badly: **an
@@ -109,41 +109,41 @@ every crawler reads.
 
 Not much, and it helps to know what produces them.
 
-The field is saturated with precise-looking figures — this factor supposedly
+The field is saturated with precise-looking figures: this factor supposedly
 accounts for 55 % of citation probability, that one for 14 %. They almost always
 come from **tool vendors**, who have a direct commercial interest in demonstrating
 that everything has changed and a subscription is required. Some are credited to
 no source at all.
 
 The most telling detail is that one of the best-ranking pages on this query itself
-writes that such percentages "rest on no publicly verifiable study" — in an
+writes that such percentages "rest on no publicly verifiable study", in an
 article that quotes one. That is not dishonesty; it is the real difficulty of the
 subject. Something has to be written, and independent measurement does not exist
 yet.
 
 The rule I apply, and that you can apply without being technical: before accepting
 a figure on this subject, ask **who produced it** and **what they sell**. The
-robust facts in this piece — no JavaScript execution, the inertia of `llms.txt`,
-the independence of the agents — come from server log analysis and vendor
+robust facts in this piece (no JavaScript execution, the inertia of `llms.txt`,
+the independence of the agents) come from server log analysis and vendor
 documentation, not from marketing studies.
 
 ## What can actually be measured, and what cannot?
 
 Two different questions, and only one is within reach without a subscription.
 
-**"Am I cited?"** — querying the models dozens of times, engine by engine, is
+**"Am I cited?"** Querying the models dozens of times, engine by engine, is
 expensive and needs a dedicated tool. And there is **no single ranking**: the same
 site can be highly visible on one engine and absent from another. Any metric
 aggregated over "the AIs" is misleading.
 
-**"Can I be?"** — this is verifiable for free, and it is the half that yields
+**"Can I be?"** This is verifiable for free, and it is the half that yields
 actions rather than a score: text actually served to crawlers, agents named in
 `robots.txt`, coherent structured data, a canonical reference page, an up-to-date
 sitemap.
 
 One point almost nobody makes: **two named agents do not obey `robots.txt`**.
 OpenAI writes that its rules "may not apply" to `ChatGPT-User`, and Perplexity
-that `Perplexity-User` generally ignores the file — in both cases because a person
+that `Perplexity-User` generally ignores the file, in both cases because a person
 triggered the fetch. Declaring them is still worth doing, but it is an intention,
 not a control.
 
@@ -160,6 +160,6 @@ and it is binary: as long as it fails, everything else is decoration.
 Then with `robots.txt`, naming the search agents explicitly so the intent survives
 the next refactor.
 
-That is what my diagnosis covers — and it tells you whether you **can** be cited,
+That is what my diagnosis covers, and it tells you whether you **can** be cited,
 never whether you **are**. Anyone promising you the second measurement for free
 has not made it.

@@ -1,5 +1,5 @@
 ---
-title: "Topographie et cartographie par drone — Orthophotos et modèles 3D"
+title: "Topographie et cartographie par drone : orthophotos et modèles 3D"
 translationKey: "topography-mapping"
 description: "Relevés topographiques, orthophotos HD et modèles 3D par drone en Bourgogne. Calculs de volumes, plans d'aménagement. Nièvre, Côte-d'Or, Yonne, Saône-et-Loire."
 image: "/images/services/topographie-cartographie.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-Le **DJI Matrice 4TD** et son capteur grand-angle 48 mégapixels produisent des orthophotos et des nuages de points d'une précision centimétrique avec points d'appui au sol. En quelques heures de vol, nous couvrons des surfaces qu'un géomètre mettrait plusieurs jours à lever — avec une restitution directement intégrable dans vos logiciels SIG (QGIS, ArcGIS, AutoCAD Civil 3D).
+Le **DJI Matrice 4TD** et son capteur grand-angle 48 mégapixels produisent des orthophotos et des nuages de points d'une précision centimétrique avec points d'appui au sol. En quelques heures de vol, nous couvrons des surfaces qu'un géomètre mettrait plusieurs jours à lever, avec une restitution directement intégrable dans vos logiciels SIG (QGIS, ArcGIS, AutoCAD Civil 3D).
 
 ## Pourquoi la topographie par drone ?
 

@@ -35,7 +35,7 @@ The drone fills the gap between helicopter (speed, scale) and ground patrol (res
 
 ### Conductors and overhead ground wires
 
-The drone flies along each span, documenting the conductor condition: broken strands, sagging points, splice wear, corrosion. Strand breakage — even a single strand in a multi-strand conductor — is invisible from the ground but clearly visible in high-resolution drone imagery.
+The drone flies along each span, documenting the conductor condition: broken strands, sagging points, splice wear, corrosion. Strand breakage, even a single strand in a multi-strand conductor, is invisible from the ground but clearly visible in high-resolution drone imagery.
 
 ### Insulators
 
@@ -47,7 +47,7 @@ Lattice tower steelwork is inspected for corrosion, weld cracks, missing bolts a
 
 ### Vegetation clearance
 
-The drone measures the distance between conductors and vegetation beneath or alongside the right-of-way, identifying zones where clearance margins are approaching the regulatory minimum — a critical wildfire prevention measure.
+The drone measures the distance between conductors and vegetation beneath or alongside the right-of-way, identifying zones where clearance margins are approaching the regulatory minimum, a critical wildfire prevention measure.
 
 ## Regulatory and safety framework
 

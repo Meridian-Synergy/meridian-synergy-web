@@ -1,6 +1,6 @@
 ---
 title: "Dette technique et IA : solder enfin le legacy"
-description: "L'IA rend la reprise du legacy abordable — à condition de savoir où elle rend et où elle coûte. Analyse chiffrée."
+description: "L'IA rend la reprise du legacy abordable, à condition de savoir où elle rend et où elle coûte. Analyse chiffrée."
 metaTitle: "Dette technique : ce que l'IA change"
 kind: "dossier"
 order: 1
@@ -15,24 +15,24 @@ seo:
     - "obsolescence système d'information"
     - "architecture d'entreprise"
 sources:
-  - label: "McKinsey — Tech debt: reclaiming tech equity"
+  - label: "McKinsey, Tech debt: reclaiming tech equity"
     url: "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-debt-reclaiming-tech-equity"
-  - label: "Verizon — 2026 Data Breach Investigations Report"
+  - label: "Verizon, 2026 Data Breach Investigations Report"
     url: "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds"
     date: "2026"
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR, Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "Google Research — How is Google using AI for internal code migrations?"
+  - label: "Google Research, How is Google using AI for internal code migrations?"
     url: "https://arxiv.org/abs/2501.06972"
     date: "2025"
-  - label: "METR — Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+  - label: "METR, Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
     url: "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
     date: "2025"
-  - label: "DORA — State of AI-assisted Software Development 2025"
+  - label: "DORA, State of AI-assisted Software Development 2025"
     url: "https://dora.dev/dora-report-2025/"
     date: "2025"
-  - label: "MITRE ATT&CK — Campagne C0062"
+  - label: "MITRE ATT&CK, Campagne C0062"
     url: "https://attack.mitre.org/campaigns/C0062/"
     date: "2025"
 ---
@@ -65,7 +65,7 @@ permettrait de la rembourser.
 ## Pourquoi les plans de modernisation échouent-ils depuis quinze ans ?
 
 Aucun DSI n'ignore le problème. Ce n'est pas un défaut de lucidité, c'est un défaut
-d'arbitrage — et l'arbitrage était rationnel.
+d'arbitrage, et l'arbitrage était rationnel.
 
 Reprendre du legacy, c'est un travail massif, répétitif, peu gratifiant, au bénéfice
 différé et difficile à défendre devant un comité de direction. Monter une application
@@ -88,7 +88,7 @@ Andy Jassy indique que la durée moyenne de montée d'une application vers Java 
 passée d'environ **50 jours-homme à quelques heures**, pour un total de **4 500
 années-développeur** économisées et environ **260 millions de dollars** de gains
 d'efficacité annualisés. C'est une communication d'entreprise, pas une étude
-indépendante — mais l'ordre de grandeur et la nature de la tâche sont vérifiables.
+indépendante, mais l'ordre de grandeur et la nature de la tâche sont vérifiables.
 
 **Google.** Le retour d'expérience publié par ses équipes de recherche est plus
 sobre et plus intéressant méthodologiquement : sur **39 migrations internes** conduites
@@ -99,7 +99,7 @@ d'**environ moitié** par rapport aux migrations manuelles antérieures.
 Retenez la nature de ces tâches : ce sont des travaux **codifiés, répétitifs et
 vérifiables**. Une montée de version, une migration d'API, un remplacement de
 bibliothèque. Le critère de réussite est binaire, et le résultat se teste. C'est
-exactement la zone où l'IA produit sa valeur — et ce n'est pas un hasard si les deux
+exactement la zone où l'IA produit sa valeur, et ce n'est pas un hasard si les deux
 entreprises qui publient ces chiffres l'ont appliquée là, et pas ailleurs.
 
 ## Dans quels cas l'IA fait-elle perdre du temps ?
@@ -124,7 +124,7 @@ produire ses défauts plus vite.
 La conséquence pratique est simple à formuler, et c'est tout le sujet d'une mission
 d'architecture : **avant d'accélérer, il faut savoir sur quoi on accélère.** Un legacy
 sans cartographie, sans tests de non-régression et sans critère de sortie ne se traite
-pas mieux avec l'IA — il se dégrade plus vite. On remplace alors une vieille dette par
+pas mieux avec l'IA : il se dégrade plus vite. On remplace alors une vieille dette par
 une dette neuve, produite plus vite et moins comprise.
 
 ## Pourquoi l'obsolescence devient-elle une urgence en 2026 ?
@@ -134,7 +134,7 @@ vrai, et c'est le vrai changement de 2026.
 
 Pour la **première fois en dix-neuf ans d'existence du rapport**, l'édition 2026 du
 *Data Breach Investigations Report* de Verizon place l'**exploitation de vulnérabilités
-au premier rang des vecteurs d'accès initial, avec 31 % des compromissions** — devant
+au premier rang des vecteurs d'accès initial, avec 31 % des compromissions**, devant
 le vol d'identifiants, qui dominait jusque-là. Le même rapport note que l'IA côté
 attaquant réduit la fenêtre de défense « de plusieurs mois à quelques heures ».
 
@@ -149,7 +149,7 @@ décrivent la même tenaille :
 
 Ce dernier point mérite qu'on s'y arrête. Il ne s'agit pas de failles inconnues ni de
 menaces sophistiquées : ce sont des vulnérabilités publiées, corrigées par l'éditeur,
-documentées par le CERT-FR — et toujours ouvertes deux ans après. Ce n'est pas un
+documentées par le CERT-FR, et toujours ouvertes deux ans après. Ce n'est pas un
 problème de sécurité, c'est un problème de **capacité à faire évoluer son parc**.
 C'est-à-dire un problème de dette technique.
 
@@ -184,7 +184,7 @@ commence par ce qui rend l'IA utilisable.
    **test qui prouve** que rien n'a cassé. Les trois, ou le lot ne part pas à l'IA.
 4. **Filet de sécurité d'abord.** Avant toute transformation : tests de
    non-régression, référence de comportement, capacité à revenir en arrière. C'est le
-   poste qui décide de tout le reste — et c'est aussi, aujourd'hui, un poste
+   poste qui décide de tout le reste, et c'est aussi, aujourd'hui, un poste
    largement automatisable.
 5. **Transformation assistée, revue humaine.** Le modèle produit, l'ingénieur arbitre.
    Le taux de reprise sans modification se mesure et se suit ; il ne se suppose pas.
@@ -211,8 +211,8 @@ le minimum qu'on doive à un décideur qui engage un budget.
 ## Par où commencer ?
 
 Par l'inventaire, toujours. Il est court, il ne coûte presque rien, et il produit deux
-choses : la liste de ce qui est exposé et non maintenu — la partie qui relève de
-l'urgence — et la liste des lots répétitifs et testables, la partie où l'IA rendra
+choses : la liste de ce qui est exposé et non maintenu (la partie qui relève de
+l'urgence) et la liste des lots répétitifs et testables, la partie où l'IA rendra
 immédiatement.
 
 Si vous voulez en parler concrètement, l'entrée la plus utile est un état des lieux sur

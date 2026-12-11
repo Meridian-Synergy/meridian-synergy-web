@@ -7,7 +7,7 @@ const localePath = useLocalePath()
 const error = useError()
 const is404 = computed(() => error.value?.statusCode === 404)
 
-useHead({ title: is404.value ? `404 — ${t('nav.home')}` : `Erreur — ${t('nav.home')}` })
+useHead({ title: is404.value ? `404 | ${t('nav.home')}` : `Erreur | ${t('nav.home')}` })
 
 function handleError() {
   clearError({ redirect: localePath('/') })

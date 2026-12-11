@@ -15,7 +15,7 @@ seo:
 ---
 
 I produce a full diagnosis of your site, hand it to you, and you do what you like
-with it — including giving it to another provider. That is written on the first
+with it, including giving it to another provider. That is written on the first
 page of the document.
 
 This is not generosity, it is a way of working: I would rather a conversation start
@@ -24,7 +24,7 @@ from measured facts than from a brochure.
 ## What the document contains
 
 Findings, each built the same way: **what was measured**, **what it changes for
-you**, **what to do about it**. Every point carries a label — critical, important,
+you**, **what to do about it**. Every point carries a label: critical, important,
 minor, or compliant.
 
 What already works comes first. A document that only lists shortcomings reads as an
@@ -32,21 +32,21 @@ indictment, and stops being believed before the end.
 
 The sections vary with your activity, but most often include:
 
-- **Visibility** — what search engines actually see of your pages, and what AI
+- **Visibility**: what search engines actually see of your pages, and what AI
   engines see, which execute no JavaScript.
-- **Business profile** — presence, primary category, consistency between the
+- **Business profile**: presence, primary category, consistency between the
   profile and your site, reviews left unanswered. For a local business this is
   often the most profitable lever.
-- **Off-site presence** — whether your social accounts link back to the site, and
+- **Off-site presence**: whether your social accounts link back to the site, and
   whether the web can tell they refer to the same company.
-- **Performance** — the real weight of your pages and the wait a visitor faces on a
+- **Performance**: the real weight of your pages and the wait a visitor faces on a
   phone, not on your desktop over fibre.
-- **Protection of your domain name** — who can send an email pretending to be you.
+- **Protection of your domain name**: who can send an email pretending to be you.
   Across eight construction companies I measured in the Nièvre, **none** was
   protected.
-- **Compliance** — cookie banner, legal notice, and above all the gap between what
+- **Compliance**: cookie banner, legal notice, and above all the gap between what
   they announce and what the site actually does.
-- **Accessibility and contrast** — measured on the rendered pixel.
+- **Accessibility and contrast**: measured on the rendered pixel.
 
 ## What this document is not
 
@@ -74,7 +74,7 @@ rework, in what order, and what can wait. It is a proposal, not a condition.
 ## Where I work
 
 I am based in the Nièvre, near Cosne-sur-Loire, and I most often work across that
-area and the ones around it — the Nièvre, the Cher, the Yonne and the Loiret — as
+area and the ones around it (the Nièvre, the Cher, the Yonne and the Loiret), as
 well as in Paris.
 
 The diagnosis itself is done remotely: it depends on no proximity at all.

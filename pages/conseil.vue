@@ -104,7 +104,18 @@ const continuum = ['audit', 'archi', 'direction', 'realisation'] as const
         <div class="proof-inner">
           <h2 class="proof-title">{{ t('conseilPage.proof.title') }}</h2>
           <p class="proof-text">{{ t('conseilPage.proof.desc') }}</p>
-          <NuxtLink :to="localePath('/produits')" class="proof-link">{{ t('conseilPage.proof.link') }} →</NuxtLink>
+          <NuxtLink :to="localePath('/product-builder')" class="proof-link">{{ t('conseilPage.proof.link') }} →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enterprise context for AI -->
+    <section class="dossiers-link">
+      <div class="container">
+        <div class="dossiers-inner">
+          <h2 class="dossiers-title">{{ t('conseilPage.aiContext.title') }}</h2>
+          <p class="dossiers-text">{{ t('conseilPage.aiContext.desc') }}</p>
+          <NuxtLink :to="localePath('/contexte-entreprise-ia')" class="dossiers-cta">{{ t('conseilPage.aiContext.link') }} →</NuxtLink>
         </div>
       </div>
     </section>

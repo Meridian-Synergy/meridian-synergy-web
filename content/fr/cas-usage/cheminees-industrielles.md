@@ -1,6 +1,6 @@
 ---
 title: "Inspection de cheminées industrielles par drone"
-description: "Contrôle de l'état des cheminées d'usines, centrales et sites industriels par drone : fissures, corrosion, état du revêtement interne — sans échafaudage ni arrêt de production."
+description: "Contrôle de l'état des cheminées d'usines, centrales et sites industriels par drone : fissures, corrosion, état du revêtement interne, sans échafaudage ni arrêt de production."
 category: "infrastructure"
 categoryLabel: "Inspection infrastructure"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Les cheminées industrielles — en béton armé, en maçonnerie ou en acier — constituent l'une des structures les plus difficiles à inspecter traditionnellement. Leur hauteur (de 20 à plus de 200 mètres), leur accès restreint et les contraintes d'exploitation du site font de l'inspection conventionnelle une opération longue, coûteuse et potentiellement dangereuse. Le drone résout ces contraintes : en quelques heures, l'ensemble du fût est documenté en haute résolution, sans montage d'échafaudage et sans interruption de la production.
+Les cheminées industrielles, en béton armé, en maçonnerie ou en acier, constituent l'une des structures les plus difficiles à inspecter traditionnellement. Leur hauteur (de 20 à plus de 200 mètres), leur accès restreint et les contraintes d'exploitation du site font de l'inspection conventionnelle une opération longue, coûteuse et potentiellement dangereuse. Le drone résout ces contraintes : en quelques heures, l'ensemble du fût est documenté en haute résolution, sans montage d'échafaudage et sans interruption de la production.
 
 ## Pourquoi inspecter régulièrement une cheminée industrielle ?
 
@@ -40,7 +40,7 @@ Les dégradations les plus courantes sont :
 
 L'inspection externe d'une cheminée par drone se réalise en 1 à 3 heures selon la hauteur et le nombre de piquages et d'éléments à documenter. Le drone effectue plusieurs passes circulaires à différentes altitudes, avec des prises de vue verticales et horizontales qui couvrent la totalité du fût.
 
-L'absence d'échafaudage représente une économie substantielle — sur une cheminée de 60 mètres, l'échafaudage coûte généralement plus cher que l'inspection elle-même — et supprime les délais de montage et démontage.
+L'absence d'échafaudage représente une économie substantielle (sur une cheminée de 60 mètres, l'échafaudage coûte généralement plus cher que l'inspection elle-même) et supprime les délais de montage et démontage.
 
 ### Inspection en exploitation continue
 
@@ -54,10 +54,10 @@ Les images livrées permettent de mesurer les ouvertures de fissures, d'identifi
 
 Une inspection de cheminée par drone comprend :
 
-1. **Reconnaissance préalable** — étude des plans, identification des contraintes du site, vérification des conditions météo (vent, stabilité thermique autour du fût)
-2. **Vol d'inspection** — passes circulaires à différentes altitudes, vues rapprochées des zones sensibles
-3. **Traitement des images** — développement panoramique du fût (déroulé cylindrique), annotation des anomalies
-4. **Rapport structuré** — classification des défauts par zone et par niveau de gravité, recommandations d'intervention
+1. **Reconnaissance préalable** : étude des plans, identification des contraintes du site, vérification des conditions météo (vent, stabilité thermique autour du fût)
+2. **Vol d'inspection** : passes circulaires à différentes altitudes, vues rapprochées des zones sensibles
+3. **Traitement des images** : développement panoramique du fût (déroulé cylindrique), annotation des anomalies
+4. **Rapport structuré** : classification des défauts par zone et par niveau de gravité, recommandations d'intervention
 
 Le rapport est livré dans un format exploitable par les bureaux d'études et les services maintenance du site.
 

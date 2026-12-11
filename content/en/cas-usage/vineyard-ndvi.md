@@ -27,9 +27,9 @@ Vines do not suffer uniformly. Within a single plot, variations in soil type, sl
 
 Applied to viticulture, NDVI maps reveal:
 
-- **High-vigour zones** — often over-productive vines likely to yield diluted fruit
-- **Low-vigour zones** — stressed vines lacking water, nutrients or showing root problems
-- **Homogeneous vigour zones** — sectors where standard management practices are well-calibrated
+- **High-vigour zones**: often over-productive vines likely to yield diluted fruit
+- **Low-vigour zones**: stressed vines lacking water, nutrients or showing root problems
+- **Homogeneous vigour zones**: sectors where standard management practices are well-calibrated
 
 This vigour map becomes the foundation of **precision viticulture**: modulating inputs and interventions according to the actual potential of each zone.
 
@@ -37,7 +37,7 @@ This vigour map becomes the foundation of **precision viticulture**: modulating 
 
 ### Green harvest
 
-Green harvest — the ablation of excess grape clusters to concentrate matter on the remaining fruit — is a labour-intensive operation. Applying it uniformly across an entire plot is often a mistake: some zones don't need it, others would benefit from more. 
+Green harvest, the ablation of excess grape clusters to concentrate matter on the remaining fruit, is a labour-intensive operation. Applying it uniformly across an entire plot is often a mistake: some zones don't need it, others would benefit from more. 
 
 An NDVI map produced in **June-July** guides teams towards zones with excessive yield potential. Work is targeted where it genuinely adds value.
 
@@ -51,20 +51,20 @@ Vegetative vigour directly influences susceptibility to fungal diseases (downy m
 
 ### Parcellary zoning for selective harvesting
 
-Beyond agronomy, vigour mapping helps constitute **homogeneous vinification lots**. By harvesting zones of different vigour separately, the winemaker obtains lots with distinct aromatic and analytical profiles — the basis for a parcel-level tasting or a reasoned parcel selection.
+Beyond agronomy, vigour mapping helps constitute **homogeneous vinification lots**. By harvesting zones of different vigour separately, the winemaker obtains lots with distinct aromatic and analytical profiles: the basis for a parcel-level tasting or a reasoned parcel selection.
 
 ## Acquisition protocol
 
 An NDVI mapping mission in viticulture runs in two phases:
 
-1. **Mapping flight** — the drone surveys the plot at constant altitude with a multispectral sensor, simultaneously capturing multiple spectral bands (red, red-edge, near-infrared). A 5-hectare plot takes approximately 15 to 20 minutes to survey.
-2. **Processing and delivery** — image assembly by photogrammetry, NDVI index calculation, automatic zoning and colourimetric map production. The report is delivered within 48 to 72 hours with raster files compatible with GIS tools (QGIS, ArcGIS) or viticultural management software.
+1. **Mapping flight**: the drone surveys the plot at constant altitude with a multispectral sensor, simultaneously capturing multiple spectral bands (red, red-edge, near-infrared). A 5-hectare plot takes approximately 15 to 20 minutes to survey.
+2. **Processing and delivery**: image assembly by photogrammetry, NDVI index calculation, automatic zoning and colourimetric map production. The report is delivered within 48 to 72 hours with raster files compatible with GIS tools (QGIS, ArcGIS) or viticultural management software.
 
 **Optimal period:** the most informative maps are produced during active vegetation, between **mid-May and mid-August**. Monthly monitoring over this period reveals vigour dynamics and the vine's response to interventions.
 
 ## Relevance for the Loire Valley vineyard
 
-The Loire Valley wine region — appellations Pouilly-Fumé, Sancerre, Menetou-Salon, Reuilly, Quincy — rests on complex, fragmented terroirs. Flint, Kimmeridgian limestone, chalk, oyster limestone: geological diversity creates significant vigour heterogeneity within a single plot, sometimes over just a few dozen metres.
+The Loire Valley wine region (appellations Pouilly-Fumé, Sancerre, Menetou-Salon, Reuilly, Quincy) rests on complex, fragmented terroirs. Flint, Kimmeridgian limestone, chalk, oyster limestone: geological diversity creates significant vigour heterogeneity within a single plot, sometimes over just a few dozen metres.
 
 On these high-quality terroirs, drone mapping is a valuable knowledge tool for winegrowers seeking to understand and express each plot in its singular character.
 

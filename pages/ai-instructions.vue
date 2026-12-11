@@ -79,7 +79,7 @@ useHead({
       identifier: { '@type': 'PropertyValue', propertyID: 'SIREN', value: '101847895' },
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '2 rue des Cages',
+        streetAddress: '2 rue des Caves',
         postalCode: '58200',
         addressLocality: 'Saint-Père',
         addressRegion: 'Bourgogne-Franche-Comté',

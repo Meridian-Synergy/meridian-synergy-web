@@ -27,9 +27,9 @@ Le **NDVI** (Normalized Difference Vegetation Index) est un indice calculé à p
 
 Appliqué à la vigne, le NDVI permet de cartographier :
 
-- Les zones de **forte vigueur** — pieds souvent trop productifs, susceptibles de produire des raisins dilués
-- Les zones de **faible vigueur** — pieds stressés, manquant d'eau, de nutriments ou présentant des problèmes racinaires
-- Les zones de **vigueur homogène** — secteurs sur lesquels les interventions classiques sont adaptées
+- Les zones de **forte vigueur** : pieds souvent trop productifs, susceptibles de produire des raisins dilués
+- Les zones de **faible vigueur** : pieds stressés, manquant d'eau, de nutriments ou présentant des problèmes racinaires
+- Les zones de **vigueur homogène** : secteurs sur lesquels les interventions classiques sont adaptées
 
 Cette carte de vigueur devient le fondement de la **viticulture de précision** : moduler les intrants et les interventions selon le potentiel réel de chaque zone.
 
@@ -37,7 +37,7 @@ Cette carte de vigueur devient le fondement de la **viticulture de précision** 
 
 ### Vendange en vert
 
-La vendange en vert — ablation de grappes en excès pour concentrer la matière sur les grappes restantes — est une intervention coûteuse en main-d'œuvre. La réaliser uniformément sur toute une parcelle est souvent une erreur : certaines zones n'en ont pas besoin, d'autres en bénéficieraient davantage.
+La vendange en vert (ablation de grappes en excès pour concentrer la matière sur les grappes restantes) est une intervention coûteuse en main-d'œuvre. La réaliser uniformément sur toute une parcelle est souvent une erreur : certaines zones n'en ont pas besoin, d'autres en bénéficieraient davantage.
 
 La carte NDVI réalisée en **juin-juillet** guide les équipes vers les zones à fort potentiel de rendement excessif. Le travail est ciblé là où il apporte réellement de la valeur.
 
@@ -51,20 +51,20 @@ La vigueur végétative influence directement la sensibilité aux maladies crypt
 
 ### Zonage pour la dégustation parcellaire
 
-Au-delà de l'agronomie, la cartographie de vigueur aide à constituer des **lots de vinification homogènes**. En vendangeant séparément les zones de vigueur différente, le vigneron dispose de lots aux profils aromatiques et analytiques distincts — base d'une dégustation parcellaire ou d'une sélection parcellaire raisonnée.
+Au-delà de l'agronomie, la cartographie de vigueur aide à constituer des **lots de vinification homogènes**. En vendangeant séparément les zones de vigueur différente, le vigneron dispose de lots aux profils aromatiques et analytiques distincts, base d'une dégustation parcellaire ou d'une sélection parcellaire raisonnée.
 
 ## Protocole d'acquisition
 
 Une mission de cartographie NDVI en viticulture se déroule en deux temps :
 
-1. **Vol de cartographie** — le drone survole la parcelle à altitude constante avec un capteur multispectral, capturant simultanément plusieurs bandes spectrales (rouge, rouge-bord, proche infrarouge). Le survol d'une parcelle de 5 hectares prend environ 15 à 20 minutes.
-2. **Traitement et livraison** — assemblage des images par photogrammétrie, calcul de l'indice NDVI, zonage automatique et production de la carte colorimétrique. Le rapport est livré sous 48 à 72 heures avec les fichiers raster exploitables dans les outils de géomatique (QGIS, ArcGIS) ou les applications viti-vinicoles.
+1. **Vol de cartographie** : le drone survole la parcelle à altitude constante avec un capteur multispectral, capturant simultanément plusieurs bandes spectrales (rouge, rouge-bord, proche infrarouge). Le survol d'une parcelle de 5 hectares prend environ 15 à 20 minutes.
+2. **Traitement et livraison** : assemblage des images par photogrammétrie, calcul de l'indice NDVI, zonage automatique et production de la carte colorimétrique. Le rapport est livré sous 48 à 72 heures avec les fichiers raster exploitables dans les outils de géomatique (QGIS, ArcGIS) ou les applications viti-vinicoles.
 
 **Période optimale :** les cartes les plus informatives sont produites pendant la période végétative active, entre **mi-mai et mi-août**. Un suivi mensuel sur cette période révèle la dynamique de vigueur et les réponses de la vigne aux interventions.
 
 ## Pertinence pour le vignoble du Centre-Loire
 
-Le vignoble du Centre-Loire — appellations Pouilly-Fumé, Sancerre, Menetou-Salon, Reuilly, Quincy — repose sur des terroirs complexes et morcelés. Silex, calcaires à huîtres, terres blanches, calcaires kimméridgiens : la diversité géologique crée des hétérogénéités de vigueur importantes à l'intérieur d'une même parcelle, parfois sur quelques dizaines de mètres.
+Le vignoble du Centre-Loire (appellations Pouilly-Fumé, Sancerre, Menetou-Salon, Reuilly, Quincy) repose sur des terroirs complexes et morcelés. Silex, calcaires à huîtres, terres blanches, calcaires kimméridgiens : la diversité géologique crée des hétérogénéités de vigueur importantes à l'intérieur d'une même parcelle, parfois sur quelques dizaines de mètres.
 
 Sur ces terroirs à fort enjeu qualitatif, la cartographie par drone est un outil de connaissance précieux pour les vignerons qui cherchent à comprendre et à exprimer chaque parcelle dans sa singularité.
 

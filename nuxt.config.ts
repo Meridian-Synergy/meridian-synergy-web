@@ -66,6 +66,8 @@ export default defineNuxtConfig({
       // Conseil & Architecture pillar
       { loc: '/conseil/',    priority: 0.9, changefreq: 'monthly' },
       { loc: '/en/consulting/', priority: 0.9, changefreq: 'monthly' },
+      { loc: '/contexte-entreprise-ia/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/en/enterprise-context-ai/', priority: 0.8, changefreq: 'monthly' },
       // Offer + guides for SME owners, in both locales
       { loc: '/audit-de-site/', priority: 0.8, changefreq: 'monthly' },
       { loc: '/en/website-audit/', priority: 0.8, changefreq: 'monthly' },
@@ -82,6 +84,12 @@ export default defineNuxtConfig({
       // Produits pillar
       { loc: '/produits/',   priority: 0.8, changefreq: 'monthly' },
       { loc: '/en/products/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/produits/waypoint360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/en/products/waypoint360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/produits/kom360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/en/products/kom360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/product-builder/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/en/product-builder/', priority: 0.8, changefreq: 'monthly' },
       // Services hub
       { loc: '/services/',    priority: 0.9, changefreq: 'monthly' },
       { loc: '/en/services/', priority: 0.9, changefreq: 'monthly' },
@@ -162,6 +170,10 @@ export default defineNuxtConfig({
         ...frGuides.map(s => `/guides/${s}`),
         ...enGuides.map(s => `/en/guides/${s}`),
         '/produits/', '/en/products/',
+        '/produits/waypoint360/', '/en/products/waypoint360/',
+        '/produits/kom360/', '/en/products/kom360/',
+        '/product-builder/', '/en/product-builder/',
+        '/contexte-entreprise-ia/', '/en/enterprise-context-ai/',
         '/services/', '/en/services/',
         '/cas-usage/', '/en/use-case/',
         '/drones/', '/en/drones/',
@@ -307,7 +319,12 @@ export default defineNuxtConfig({
       'ai-instructions': { fr: false },
       'dossiers/index': { fr: '/dossiers', en: '/insights' },
       'dossiers/[slug]': { fr: '/dossiers/[slug]', en: '/insights/[slug]' },
-      'produits': { fr: '/produits', en: '/products' },
+      'produits/index': { fr: '/produits', en: '/products' },
+      'produits/waypoint360': { fr: '/produits/waypoint360', en: '/products/waypoint360' },
+      'produits/kom360': { fr: '/produits/kom360', en: '/products/kom360' },
+      // Same English term in both locales: "Product Builder" is the market name
+      'product-builder': { fr: '/product-builder', en: '/product-builder' },
+      'contexte-entreprise-ia': { fr: '/contexte-entreprise-ia', en: '/enterprise-context-ai' },
       // Fleet moved out of /drones (now the drone branch landing) to /flotte
       'flotte/index': { fr: '/flotte', en: '/fleet' },
       'flotte/[slug]': { fr: '/flotte/[slug]', en: '/fleet/[slug]' },

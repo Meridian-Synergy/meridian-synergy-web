@@ -20,7 +20,7 @@ Quand un client cherche votre métier suivi de votre ville, ce qui s'affiche en
 premier n'est pas un site : c'est la carte, avec trois fiches d'établissement.
 Votre site, si tout va bien, arrive en dessous.
 
-C'est pour ça qu'une fiche mal réglée coûte plus cher qu'un site imparfait — et
+C'est pour ça qu'une fiche mal réglée coûte plus cher qu'un site imparfait, et
 c'est aussi pour ça qu'elle se répare en une heure, gratuitement.
 
 ## À quoi sert une fiche d'établissement ?
@@ -44,7 +44,7 @@ de votre nom sans que vous l'ayez choisi.
 Quatre causes, dans l'ordre où il faut les vérifier.
 
 **Vous n'avez pas de fiche.** Le cas le plus simple, et fréquent chez les
-entreprises sans local commercial — beaucoup pensent qu'une fiche suppose une
+entreprises sans local commercial : beaucoup pensent qu'une fiche suppose une
 boutique. C'est faux, et on y revient plus bas.
 
 **Votre fiche n'est pas validée.** Créée mais jamais confirmée par le courrier,
@@ -75,7 +75,7 @@ Google donne lui-même la règle, et elle est plus utile qu'il n'y paraît :
 > principale. Demandez-vous ce que votre établissement **EST** plutôt que ce
 > qu'il **OFFRE**. »
 
-Trois conséquences pratiques. La principale décrit **ce que vous êtes** — le
+Trois conséquences pratiques. La principale décrit **ce que vous êtes** : le
 métier, pas la prestation. Les secondaires, jusqu'à neuf, décrivent ce que vous
 faites en plus, avec moins de poids. Et **empiler des catégories sans rapport
 dilue** au lieu d'élargir : Google interdit explicitement de les utiliser « dans
@@ -86,7 +86,7 @@ les trois fiches du bloc local, et comparez leur catégorie à la vôtre.
 
 ## Faut-il afficher son adresse quand on n'a pas de local ?
 
-Non — et c'est la question qui bloque le plus de créations de fiche.
+Non, et c'est la question qui bloque le plus de créations de fiche.
 
 Si vous ne recevez pas de clients chez vous, configurez la fiche en
 **établissement de service** : l'adresse est masquée, et vous déclarez à la place
@@ -101,7 +101,7 @@ n'apparaîtra pas à Paris.
 
 ## Que faire des avis, et faut-il y répondre ?
 
-Répondre, oui, et à tous — y compris aux bons.
+Répondre, oui, et à tous, y compris aux bons.
 
 Le taux de réponse est visible de n'importe quel visiteur, et une succession
 d'avis sans réponse se lit comme un désintérêt. C'est aussi l'un des rares
@@ -135,7 +135,7 @@ comparez caractère par caractère.
 Par la catégorie principale : c'est le seul réglage qui change ce sur quoi vous
 êtes éligible, et il se corrige en trente secondes.
 
-Ensuite par la complétude — horaires, zones desservies, services, photos
+Ensuite par la complétude : horaires, zones desservies, services, photos
 récentes. Google indique lui-même ce qui manque, et cette liste vaut mieux que
 n'importe quel conseil général.
 

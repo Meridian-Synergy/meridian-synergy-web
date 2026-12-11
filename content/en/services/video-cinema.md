@@ -1,5 +1,5 @@
 ---
-title: "Drone Aerial Photography & Video — 4K Professional Footage"
+title: "Drone Aerial Photography & Video: 4K Professional Footage"
 translationKey: "video-cinema"
 description: "Professional 4K aerial video and photography for events, real estate, tourism and institutional communication in Burgundy. Nièvre, Côte-d'Or, Saône-et-Loire."
 image: "/images/services/video-cinema.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-The **DJI Matrice 4TD** features a triple lens system — wide-angle 24 mm, telephoto 70 mm and super-telephoto 168 mm — all at 48 megapixels and 4K 30fps video. A professional tool combining enterprise-grade stability and the image quality demanded for communication, tourism and real estate.
+The **DJI Matrice 4TD** features a triple lens system (wide-angle 24 mm, telephoto 70 mm and super-telephoto 168 mm), all at 48 megapixels and 4K 30fps video. A professional tool combining enterprise-grade stability and the image quality demanded for communication, tourism and real estate.
 
 ## Why choose drone aerial photography?
 
@@ -42,7 +42,7 @@ Present properties at their best: overview of a wine estate, positioning of a bu
 Weddings at Burgundy properties, cycling events, outdoor concerts, regional fairs: the drone captures what ground cameras cannot, discreetly thanks to its low noise level.
 
 ### Institutional and corporate communication
-Construction progress shots for project owners, site plans for town planning documents, industrial site presentations for investors — professional aerial imagery adds value to your projects and infrastructure.
+Construction progress shots for project owners, site plans for town planning documents, industrial site presentations for investors: professional aerial imagery adds value to your projects and infrastructure.
 
 ### Wine estates and agriculture
 Aerial tours of vineyards for marketing materials, documentation of planting or winery renovation works, presentation videos for wine merchants and restaurants.
@@ -58,7 +58,7 @@ Aerial tours of vineyards for marketing materials, documentation of planting or 
 
 ## When to intervene?
 
-- **Golden hour** (sunrise and sunset) for warm, high-contrast images — preferred for viticulture and heritage
+- **Golden hour** (sunrise and sunset) for warm, high-contrast images, preferred for viticulture and heritage
 - **Spring and autumn** in Burgundy: colourful vegetation, vines in flower or autumn foliage
 - **Systematic weather planning**: we check forecasts up to 48 hours in advance and reschedule if conditions are not optimal
 - **Events**: deployment timed to the programme, set up discreetly in under 15 minutes

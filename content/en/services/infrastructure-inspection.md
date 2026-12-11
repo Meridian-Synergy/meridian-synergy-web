@@ -1,5 +1,5 @@
 ---
-title: "Drone Infrastructure Inspection — Bridges, Pylons and Structures"
+title: "Drone Infrastructure Inspection: Bridges, Pylons and Structures"
 translationKey: "infrastructure-inspection"
 description: "Aerial drone inspection of infrastructure in Burgundy: bridges, pylons, wind turbines, water towers. Thermal camera and 168 mm zoom. Nièvre and neighbouring departments."
 image: "/images/services/inspection-infrastructure.jpg"
@@ -33,7 +33,7 @@ Visual and thermal drone inspection offers decisive advantages over traditional 
 ## Concrete applications
 
 ### Bridges and hydraulic structures
-Nièvre is crossed by the Loire and Allier rivers, and bordered by the Canal de Bourgogne and Canal du Nivernais. Piers, decks, expansion joints, safety barriers — the drone inspects hard-to-reach or submerged parts from the riverbank, in partnership with asset managers (Département, VNF, municipalities).
+Nièvre is crossed by the Loire and Allier rivers, and bordered by the Canal de Bourgogne and Canal du Nivernais. Piers, decks, expansion joints, safety barriers: the drone inspects hard-to-reach or submerged parts from the riverbank, in partnership with asset managers (Département, VNF, municipalities).
 
 ### Water towers and reservoirs
 Detection of cracks, render spalling, anchor corrosion and waterproofing defects on tanks and support structures. Thermal imaging reveals moisture zones before any visible infiltration occurs.
@@ -62,9 +62,9 @@ Rural Burgundy and Nièvre have an abundant and often fragile religious heritage
 ## When to intervene?
 
 - **Annual preventive maintenance**: schedule inspection in spring, after winter and before the summer season
-- **After weather events**: storm, freeze/thaw cycles, flooding, hail — for rapid damage assessment and works prioritisation
+- **After weather events**: storm, freeze/thaw cycles, flooding, hail, for rapid damage assessment and works prioritisation
 - **Before renovation**: drone inspection establishes an accurate baseline that informs works costings
-- **Weather conditions**: wind below 10 m/s, sufficient visibility — the IP55-rated drone handles light rain
+- **Weather conditions**: wind below 10 m/s, sufficient visibility; the IP55-rated drone handles light rain
 
 ## Service area
 
