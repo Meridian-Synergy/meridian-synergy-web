@@ -20,7 +20,7 @@ When a customer searches your trade followed by your town, the first thing shown
 is not a website: it is the map, with three business profiles. Your site, if all
 goes well, comes below.
 
-That is why a badly configured profile costs more than an imperfect website — and
+That is why a badly configured profile costs more than an imperfect website, and
 also why it can be fixed in an hour, for free.
 
 ## What is a business profile for?
@@ -42,7 +42,7 @@ next to your name whether you chose it or not.
 Four causes, in the order to check them.
 
 **You have no profile.** The simplest case, and a common one for businesses
-without a shopfront — many assume a profile requires premises. It does not, and
+without a shopfront: many assume a profile requires premises. It does not, and
 we come back to that below.
 
 **Your profile is not verified.** Created but never confirmed through the
@@ -70,7 +70,7 @@ Google states the rule itself, and it is more useful than it looks:
 > "Select as few categories as possible to describe your primary activity. Ask
 > yourself what your establishment **IS** rather than what it **OFFERS**."
 
-Three practical consequences. The primary category describes **what you are** —
+Three practical consequences. The primary category describes **what you are**:
 the trade, not the service. Secondary ones, up to nine, describe what you also
 do, with less weight. And **piling on unrelated categories dilutes** rather than
 widens: Google explicitly forbids using categories "solely to define keywords".
@@ -80,7 +80,7 @@ in the local block, and compare their category with yours.
 
 ## Do you have to show your address when you have no premises?
 
-No — and this is the question that blocks the most profile creations.
+No, and this is the question that blocks the most profile creations.
 
 If you do not receive customers at your address, set the profile up as a **service
 area business**: the address is hidden, and you declare **service areas** instead.
@@ -93,7 +93,7 @@ factor. A business in the Nièvre declaring Paris will not show up in Paris.
 
 ## What about reviews, and should you reply?
 
-Reply, yes, and to all of them — including the good ones.
+Reply, yes, and to all of them, including the good ones.
 
 The reply rate is visible to any visitor, and a run of unanswered reviews reads as
 indifference. It is also one of the few signals you control entirely.
@@ -125,7 +125,7 @@ compare character by character.
 With the primary category: it is the only setting that changes what you are
 eligible for, and it takes thirty seconds to correct.
 
-Then with completeness — hours, service areas, services, recent photos. Google
+Then with completeness: hours, service areas, services, recent photos. Google
 itself flags what is missing, and that list beats any general advice.
 
 Finally with consistency against your site.

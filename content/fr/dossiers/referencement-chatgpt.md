@@ -15,22 +15,22 @@ seo:
     - "visibilité dans les IA"
     - "apparaître dans ChatGPT"
 sources:
-  - label: "Vercel & MERJ — The rise of the AI crawler"
+  - label: "Vercel & MERJ, The rise of the AI crawler"
     url: "https://vercel.com/blog/the-rise-of-the-ai-crawler"
-  - label: "OpenAI — Overview of OpenAI crawlers"
+  - label: "OpenAI, Overview of OpenAI crawlers"
     url: "https://developers.openai.com/api/docs/bots"
-  - label: "Google — AI features and your website"
+  - label: "Google, AI features and your website"
     url: "https://developers.google.com/search/docs/appearance/ai-features"
-  - label: "Search Engine Land — Does llms.txt matter ?"
+  - label: "Search Engine Land, Does llms.txt matter ?"
     url: "https://searchengineland.com/does-llms-txt-matter-467740"
-  - label: "Search Engine Land — Inside ChatGPT's retrieval stack"
+  - label: "Search Engine Land, Inside ChatGPT's retrieval stack"
     url: "https://searchengineland.com/chatgpt-retrieval-stack-index-cache-pages-485036"
     date: "2026"
 ---
 
 Le sujet est jeune, et la quantité d'affirmations y dépasse largement la quantité
 de mesures. Ce dossier ne dit que ce qui se vérifie, et signale explicitement ce
-qui ne se vérifie pas — y compris quand cela contredit les pages les mieux
+qui ne se vérifie pas, y compris quand cela contredit les pages les mieux
 classées sur la question.
 
 ## Comment ChatGPT choisit-il ses sources ?
@@ -73,14 +73,14 @@ franchement binaire.
 **Les robots d'IA n'exécutent pas le JavaScript.** L'analyse conjointe de Vercel
 et MERJ, portant sur **plus de 500 millions de requêtes de GPTBot**, n'a trouvé
 **aucune trace d'exécution**. Le robot télécharge parfois les fichiers JavaScript
-— environ 11,5 % des requêtes — mais ne les exécute jamais. Le constat s'étend à
+(environ 11,5 % des requêtes) mais ne les exécute jamais. Le constat s'étend à
 `ClaudeBot` et `PerplexityBot`.
 
 L'exception est Gemini, qui hérite de l'infrastructure de rendu de Googlebot.
 
 La conséquence est brutale : si le contenu de vos pages n'apparaît qu'une fois le
-JavaScript exécuté — un catalogue chargé par appel d'API, des tarifs affichés
-après coup, un accordéon dont le contenu n'est monté qu'à l'ouverture — votre
+JavaScript exécuté (un catalogue chargé par appel d'API, des tarifs affichés
+après coup, un accordéon dont le contenu n'est monté qu'à l'ouverture), votre
 site peut se classer normalement sur Google, dont le robot sait faire le rendu, et
 être **une page blanche** pour ChatGPT, Claude et Perplexity.
 
@@ -98,7 +98,7 @@ de visites de robots d'IA** observées sur 90 jours, **408** ont visé un fichie
 `llms.txt`. Ahrefs, sur 137 000 sites, constate que **97 % de ces fichiers n'ont
 reçu aucun trafic**. SE Ranking mesure environ **10 % d'adoption** sur 300 000
 domaines : un site sur dix l'a posé, et personne ne le lit. Aucun grand
-fournisseur — OpenAI, Google, Anthropic, Meta, Mistral — ne s'est engagé à le
+fournisseur (OpenAI, Google, Anthropic, Meta, Mistral) ne s'est engagé à le
 prendre en compte, et John Mueller l'a publiquement comparé à la balise
 `meta keywords`.
 
@@ -111,40 +111,40 @@ devient alors une URL que tous les robots lisent.
 
 Peu de chose, et il faut savoir lire ce qui les produit.
 
-Le sujet est envahi de chiffres d'apparence précise — tel facteur pèserait 55 %
+Le sujet est envahi de chiffres d'apparence précise : tel facteur pèserait 55 %
 de la probabilité de citation, tel autre 14 %. Ils viennent presque toujours
 **d'éditeurs d'outils**, qui ont un intérêt commercial direct à démontrer que tout
 a changé et qu'un abonnement s'impose. Certains ne sont crédités à aucune source.
 
 Le plus révélateur est qu'une des pages les mieux classées sur cette requête écrit
 elle-même que ces pourcentages « ne reposent sur aucune étude publique
-vérifiable » — dans un article qui en cite un. Ce n'est pas de la malhonnêteté,
+vérifiable », dans un article qui en cite un. Ce n'est pas de la malhonnêteté,
 c'est la difficulté réelle du sujet : il faut bien écrire quelque chose, et la
 mesure indépendante n'existe pas encore.
 
 La règle que j'applique, et que vous pouvez appliquer sans être technique : avant
 d'accepter un chiffre sur ce sujet, demandez **qui l'a produit** et **ce qu'il
-vend**. Les faits robustes de ce dossier — l'absence d'exécution du JavaScript,
-l'inertie de `llms.txt`, l'indépendance des agents — proviennent d'analyses de
+vend**. Les faits robustes de ce dossier (l'absence d'exécution du JavaScript,
+l'inertie de `llms.txt`, l'indépendance des agents) proviennent d'analyses de
 journaux serveur et de documentations d'éditeurs, pas d'études marketing.
 
 ## Que peut-on réellement mesurer, et que ne peut-on pas ?
 
 Deux questions différentes, et une seule est à votre portée sans abonnement.
 
-**« Suis-je cité ? »** — interroger les modèles des dizaines de fois, moteur par
+**« Suis-je cité ? »** : interroger les modèles des dizaines de fois, moteur par
 moteur, coûte cher et se mesure avec un outil dédié. Et il n'existe **pas** de
 classement unique : le même site peut être très visible sur l'un et absent d'un
 autre. Toute métrique agrégée sur « les IA » est trompeuse.
 
-**« Puis-je l'être ? »** — cela se vérifie gratuitement, et c'est la moitié qui
+**« Puis-je l'être ? »** : cela se vérifie gratuitement, et c'est la moitié qui
 donne des actions plutôt qu'un constat : texte réellement servi aux robots, agents
 nommés dans `robots.txt`, données structurées cohérentes, page de référence
 canonique, plan du site à jour.
 
 Un point que presque personne ne dit : **deux agents nommés n'obéissent pas à
 `robots.txt`**. OpenAI écrit que ses règles « may not apply » à `ChatGPT-User`, et
-Perplexity que `Perplexity-User` ignore généralement le fichier — dans les deux
+Perplexity que `Perplexity-User` ignore généralement le fichier, dans les deux
 cas parce qu'une personne a déclenché la requête. Les déclarer reste utile, mais
 c'est une intention, pas un contrôle.
 
@@ -162,6 +162,6 @@ minute, et elle est binaire : tant qu'elle échoue, tout le reste est décoratif
 Ensuite par `robots.txt`, en nommant explicitement les agents de recherche pour
 que l'intention survive au prochain remaniement.
 
-C'est ce que contient le diagnostic que je produis — et il dit si vous **pouvez**
+C'est ce que contient le diagnostic que je produis, et il dit si vous **pouvez**
 être cité, jamais si vous **l'êtes**. Quiconque vous promet la seconde mesure
 gratuitement ne l'a pas faite.

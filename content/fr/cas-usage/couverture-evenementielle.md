@@ -27,11 +27,11 @@ Un événement vu depuis le sol, c'est une perspective parmi mille. Vu depuis le
 
 La captation aérienne est particulièrement puissante pour les sports de plein air où le terrain lui-même fait partie du spectacle :
 
-- **Courses cyclistes** — suivi du peloton dans les cols, images d'arrivée en ville
-- **Trails et courses nature** — vues d'ensemble des passages techniques, arrivée en stade
-- **Compétitions nautiques** — régattes, courses d'aviron, triathlon aquatique
-- **Tournois et matchs en plein air** — vue stratégique du jeu, ambiance tribunes
-- **Marathons et courses sur route** — plans de masse au départ, suivi des têtes de course
+- **Courses cyclistes** : suivi du peloton dans les cols, images d'arrivée en ville
+- **Trails et courses nature** : vues d'ensemble des passages techniques, arrivée en stade
+- **Compétitions nautiques** : régattes, courses d'aviron, triathlon aquatique
+- **Tournois et matchs en plein air** : vue stratégique du jeu, ambiance tribunes
+- **Marathons et courses sur route** : plans de masse au départ, suivi des têtes de course
 
 ### Festivals et événements culturels
 
@@ -49,7 +49,7 @@ Défilés, commémorations, festivités locales : les collectivités font régul
 
 ### Des plans impossibles à faire autrement
 
-Un survol de 30 secondes au-dessus d'une foule de 5 000 personnes livre une information visuelle — densité, organisation spatiale, dynamique — qu'aucune caméra au sol ne peut capturer. Le drone est la seule solution pour ce type de plan, sans hélicoptère et sans les contraintes sonores et logistiques associées.
+Un survol de 30 secondes au-dessus d'une foule de 5 000 personnes livre une information visuelle (densité, organisation spatiale, dynamique) qu'aucune caméra au sol ne peut capturer. Le drone est la seule solution pour ce type de plan, sans hélicoptère et sans les contraintes sonores et logistiques associées.
 
 ### Une image de marque différenciante
 

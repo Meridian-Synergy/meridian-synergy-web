@@ -26,16 +26,16 @@ Here are the orders of magnitude, and above all **what makes them vary**.
 
 Three situations, very different, routinely lumped together.
 
-**The site you build yourself** — on an online builder, from a template. The
+**The site you build yourself**: on an online builder, from a template. The
 software costs a few hundred a year. The real cost is your time: count several
 full days for a decent result, and double that if the tool is new to you.
 
-**The site handed to a provider, on an existing template** — the most common case
+**The site handed to a provider, on an existing template**: the most common case
 in small and mid-sized businesses. A theme is adapted, your text and photos are
 integrated, the technical basics are set. Most of the budget goes into content and
 configuration, not code.
 
-**The bespoke site** — structure, journeys and interface designed for your
+**The bespoke site**: structure, journeys and interface designed for your
 business, often with specific functions: a customer area, booking, a catalogue
 wired to your back office. The budget changes scale because the nature of the work
 changes.
@@ -86,13 +86,13 @@ is real, and it has genuinely lowered the cost of repetitive work.
 What they do not do for you is **decide**. Which pages should exist and which have
 no reason to, what a visitor must understand in eight seconds, why a competitor
 ranks above you, which legal obligations apply to your activity. A tool that does
-not know your market produces a plausible site, not a correct one — and a plausible
+not know your market produces a plausible site, not a correct one, and a plausible
 site shows.
 
 There is a more concrete trap, and it is measurable: **many generated sites are
 invisible to search engines**. When content only appears once JavaScript has run, a
-classic indexing robot sometimes sees it, but AI engines — ChatGPT, Claude,
-Perplexity — execute no JavaScript at all. Your site exists for a human who has the
+classic indexing robot sometimes sees it, but AI engines (ChatGPT, Claude,
+Perplexity) execute no JavaScript at all. Your site exists for a human who has the
 address, and for nobody else.
 
 The honest conclusion: AI has made **building** cheaper, it has changed nothing

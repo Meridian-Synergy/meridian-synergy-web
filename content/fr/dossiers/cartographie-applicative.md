@@ -15,13 +15,13 @@ seo:
     - "cartographie fonctionnelle du SI"
     - "inventaire du système d'information"
 sources:
-  - label: "ANSSI — Cartographie du système d'information, guide d'élaboration en cinq étapes (v1b)"
+  - label: "ANSSI, Cartographie du système d'information, guide d'élaboration en cinq étapes (v1b)"
     url: "https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf"
     date: "2018"
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR, Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "McKinsey — Tech debt: reclaiming tech equity"
+  - label: "McKinsey, Tech debt: reclaiming tech equity"
     url: "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-debt-reclaiming-tech-equity"
 ---
 
@@ -61,13 +61,13 @@ il a le mérite de trancher la question du contenu. Une cartographie s'y compose
 **trois visions allant progressivement du métier vers la technique**, déclinées en six
 vues :
 
-- **Vision métier** — la *vue de l'écosystème*, qui présente les entités et systèmes avec
+- **Vision métier** : la *vue de l'écosystème*, qui présente les entités et systèmes avec
   lesquels le SI interagit, et la *vue métier du système d'information*, qui le
   représente par ses processus et ses informations principales.
-- **Vision applicative** — la *vue des applications*, qui décrit les composants
+- **Vision applicative** : la *vue des applications*, qui décrit les composants
   logiciels, les services qu'ils offrent et les flux de données entre eux, et la *vue de
   l'administration*, qui répertorie les périmètres et niveaux de privilèges.
-- **Vision infrastructure** — la *vue des infrastructures logiques* (cloisonnement,
+- **Vision infrastructure** : la *vue des infrastructures logiques* (cloisonnement,
   plages d'adresses, filtrage) et la *vue des infrastructures physiques*.
 
 Deux remarques d'expérience sur cette liste. D'abord, la **vue de l'administration** est
@@ -84,7 +84,7 @@ Parce qu'on a financé leur construction et pas leur entretien.
 Une cartographie n'est pas un document, c'est un **état**. Elle décrit un système qui
 change toutes les semaines : un serveur ajouté, une brique remplacée, un flux ouvert pour
 dépanner et jamais refermé. Un document produit une fois est faux au premier changement,
-et faux **en silence** — rien ne signale son écart au réel.
+et faux **en silence** : rien ne signale son écart au réel.
 
 C'est ce qui rend le chantier différent aujourd'hui. Le travail d'inventaire, de
 rapprochement de sources et de mise à jour est répétitif, volumineux et vérifiable :
@@ -97,14 +97,14 @@ le vrai obstacle.
 Un tableur, pour commencer. Sans exception.
 
 L'outil de cartographie résout un problème que vous n'avez pas encore : la
-**représentation**. Votre problème du moment est la **collecte** — savoir ce qui tourne,
+**représentation**. Votre problème du moment est la **collecte** : savoir ce qui tourne,
 qui le possède, ce dont il dépend. Cela se fait dans un tableur, avec quelques colonnes
 et une discipline de nommage.
 
 Un outil devient utile quand deux conditions sont réunies : les données sont déjà
 alimentées automatiquement depuis des sources qui font foi, et plusieurs équipes doivent
 consulter la carte sans se marcher dessus. Acheter l'outil avant d'avoir les données,
-c'est acheter un bel affichage de vide — et transformer un problème de gouvernance en
+c'est acheter un bel affichage de vide, et transformer un problème de gouvernance en
 projet informatique.
 
 ## Combien de temps faut-il pour en produire une ?
@@ -122,7 +122,7 @@ complète et périmée.
 
 Voici la recommandation la plus contre-intuitive du guide de l'ANSSI, et celle que
 presque personne n'applique : **« la cartographie ne doit pas être stockée sur le système
-d'information qu'elle représente »**. Le raisonnement est limpide — un attaquant qui
+d'information qu'elle représente »**. Le raisonnement est limpide : un attaquant qui
 s'est infiltré y trouverait le plan complet de sa cible, avec les dépendances et les
 privilèges.
 
@@ -138,6 +138,6 @@ combien d'applications reposent sur une brique en fin de support, la dette reste
 inquiétude ; une fois la carte faite, elle devient une ligne budgétaire avec un périmètre
 et une échéance.
 
-C'est aussi ce qui protège de l'erreur inverse — moderniser ce qui se voit plutôt que ce
+C'est aussi ce qui protège de l'erreur inverse : moderniser ce qui se voit plutôt que ce
 qui pèse. Sans carte, l'arbitrage se fait sur l'application dont l'utilisateur crie le
 plus fort.

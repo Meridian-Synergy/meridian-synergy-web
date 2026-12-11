@@ -1,6 +1,6 @@
 ---
 title: "Technical debt and AI: finally clearing the legacy"
-description: "AI makes legacy remediation affordable — if you know where it pays off and where it costs. A sourced analysis."
+description: "AI makes legacy remediation affordable, if you know where it pays off and where it costs. A sourced analysis."
 metaTitle: "Technical debt: what AI actually changes"
 kind: "dossier"
 order: 1
@@ -15,24 +15,24 @@ seo:
     - "information system obsolescence"
     - "enterprise architecture"
 sources:
-  - label: "McKinsey — Tech debt: reclaiming tech equity"
+  - label: "McKinsey, Tech debt: reclaiming tech equity"
     url: "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-debt-reclaiming-tech-equity"
-  - label: "Verizon — 2026 Data Breach Investigations Report"
+  - label: "Verizon: 2026 Data Breach Investigations Report"
     url: "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds"
     date: "2026"
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR: Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "Google Research — How is Google using AI for internal code migrations?"
+  - label: "Google Research: How is Google using AI for internal code migrations?"
     url: "https://arxiv.org/abs/2501.06972"
     date: "2025"
-  - label: "METR — Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+  - label: "METR: Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
     url: "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
     date: "2025"
-  - label: "DORA — State of AI-assisted Software Development 2025"
+  - label: "DORA: State of AI-assisted Software Development 2025"
     url: "https://dora.dev/dora-report-2025/"
     date: "2025"
-  - label: "MITRE ATT&CK — Campaign C0062"
+  - label: "MITRE ATT&CK: Campaign C0062"
     url: "https://attack.mitre.org/campaigns/C0062/"
     date: "2025"
 ---
@@ -65,7 +65,7 @@ would allow it to be repaid.
 ## Why have modernisation plans been failing for fifteen years?
 
 No CIO is unaware of the problem. This is not a failure of clear-sightedness, it is a
-failure of arbitration — and the arbitration was rational.
+failure of arbitration, and the arbitration was rational.
 
 Taking back legacy code is massive, repetitive, thankless work, with deferred benefits
 that are hard to defend in front of an executive committee. Upgrading an application
@@ -86,7 +86,7 @@ Two large-scale, published and documented field reports give the measure.
 stated that the average time to move an application to Java 17 fell from roughly
 **50 developer-days to a few hours**, for a total of **4,500 developer-years** saved
 and around **260 million dollars** in annualised efficiency gains. This is corporate
-communication, not an independent study — but the order of magnitude and the nature of
+communication, not an independent study, but the order of magnitude and the nature of
 the task are verifiable.
 
 **Google.** The field report published by its research teams is more sober and
@@ -97,7 +97,7 @@ with earlier manual migrations.
 
 Note the nature of these tasks: **codified, repetitive and verifiable** work. A version
 upgrade, an API migration, a library replacement. The success criterion is binary and
-the result can be tested. That is precisely where AI delivers its value — and it is no
+the result can be tested. That is precisely where AI delivers its value, and it is no
 accident that the two companies publishing these figures applied it there, and nowhere
 else.
 
@@ -122,7 +122,7 @@ faster.
 The practical consequence is easy to state, and it is the whole point of an
 architecture engagement: **before accelerating, you need to know what you are
 accelerating on.** A legacy estate with no map, no regression tests and no exit
-criterion is not handled better with AI — it degrades faster. You then replace old debt
+criterion is not handled better with AI: it degrades faster. You then replace old debt
 with new debt, produced faster and understood less.
 
 ## Why has obsolescence become urgent in 2026?
@@ -132,7 +132,7 @@ and it is the real change of 2026.
 
 For the **first time in the report's nineteen-year history**, the 2026 edition of
 Verizon's *Data Breach Investigations Report* ranks **vulnerability exploitation as the
-leading initial access vector, at 31 % of breaches** — ahead of stolen credentials,
+leading initial access vector, at 31 % of breaches**, ahead of stolen credentials,
 which had dominated until then. The same report notes that AI on the attacker's side is
 shrinking the defence window "from months to mere hours".
 
@@ -147,7 +147,7 @@ same pincer movement:
   2025, by the main vulnerabilities exploited since 2023 and 2024.**
 
 That last point deserves a pause. These are not unknown flaws or sophisticated threats:
-they are published vulnerabilities, patched by the vendor, documented by CERT-FR — and
+they are published vulnerabilities, patched by the vendor, documented by CERT-FR, and
 still open two years later. This is not a security problem, it is a problem of
 **capacity to keep an estate moving**. Which is to say, a technical debt problem.
 
@@ -180,7 +180,7 @@ makes AI usable.
    is **repetitive**, the expected result is **explicit**, and a **test proves** nothing
    broke. All three, or the batch does not go to AI.
 4. **Safety net first.** Before any transformation: regression tests, a behavioural
-   reference, the ability to roll back. This is the item that decides everything else —
+   reference, the ability to roll back. This is the item that decides everything else,
    and it is also, today, largely automatable.
 5. **Assisted transformation, human review.** The model produces, the engineer decides.
    The share accepted without modification is measured and tracked; it is not assumed.
@@ -206,7 +206,7 @@ minimum owed to a decision-maker committing a budget.
 ## Where should you start?
 
 With the inventory, always. It is short, it costs almost nothing, and it produces two
-things: the list of what is exposed and unmaintained — the part that is urgent — and
+things: the list of what is exposed and unmaintained (the part that is urgent) and
 the list of repetitive, testable batches, the part where AI will pay off immediately.
 
 If you want to discuss it concretely, the most useful entry point is a status review of

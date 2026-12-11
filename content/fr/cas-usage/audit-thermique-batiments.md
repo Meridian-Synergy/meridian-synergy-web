@@ -1,6 +1,6 @@
 ---
 title: "Audit thermique de bâtiments par drone"
-description: "Détectez ponts thermiques, infiltrations d'eau et déperditions énergétiques sur vos toitures et façades par thermographie infrarouge aérienne — sans échafaudage."
+description: "Détectez ponts thermiques, infiltrations d'eau et déperditions énergétiques sur vos toitures et façades par thermographie infrarouge aérienne, sans échafaudage."
 category: "thermique"
 categoryLabel: "Audit thermique"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Un bâtiment mal isolé perd silencieusement de l'énergie, année après année. Les ponts thermiques, les infiltrations d'eau sous les membranes d'étanchéité et les zones de décollement de l'isolant sont invisibles à l'œil nu depuis le sol — mais parfaitement lisibles sur une image infrarouge captée par drone. En quelques heures de vol, une toiture entière est cartographiée avec une précision centimétrique, sans nacelle ni échafaudage.
+Un bâtiment mal isolé perd silencieusement de l'énergie, année après année. Les ponts thermiques, les infiltrations d'eau sous les membranes d'étanchéité et les zones de décollement de l'isolant sont invisibles à l'œil nu depuis le sol, mais parfaitement lisibles sur une image infrarouge captée par drone. En quelques heures de vol, une toiture entière est cartographiée avec une précision centimétrique, sans nacelle ni échafaudage.
 
 ## Pourquoi faire appel au drone pour un audit thermique ?
 
@@ -27,9 +27,9 @@ L'inspection thermique traditionnelle d'une toiture implique soit un accès phys
 
 Le drone apporte trois avantages décisifs :
 
-- **Vue exhaustive** — la totalité de la toiture est couverte en un seul vol, sans zone aveugle
-- **Sans perturbation de l'exploitation** — aucun accès à l'intérieur du bâtiment, aucune interruption d'activité
-- **Précision géoréférencée** — chaque anomalie est localisée sur un plan, avec sa superficie et son niveau de sévérité
+- **Vue exhaustive** : la totalité de la toiture est couverte en un seul vol, sans zone aveugle
+- **Sans perturbation de l'exploitation** : aucun accès à l'intérieur du bâtiment, aucune interruption d'activité
+- **Précision géoréférencée** : chaque anomalie est localisée sur un plan, avec sa superficie et son niveau de sévérité
 
 ## Les anomalies détectées
 
@@ -60,10 +60,10 @@ En pratique :
 
 L'audit thermique par drone s'intègre dans plusieurs démarches :
 
-- **Rénovation énergétique** — identifier les priorités d'intervention avant travaux
-- **DPE et audit énergétique réglementaire** — compléter les données de performance énergétique
-- **Expertise avant acquisition** — évaluer l'état réel de l'enveloppe d'un bâtiment
-- **Contrat de maintenance** — surveillance annuelle des toitures de grands bâtiments tertiaires
+- **Rénovation énergétique** : identifier les priorités d'intervention avant travaux
+- **DPE et audit énergétique réglementaire** : compléter les données de performance énergétique
+- **Expertise avant acquisition** : évaluer l'état réel de l'enveloppe d'un bâtiment
+- **Contrat de maintenance** : surveillance annuelle des toitures de grands bâtiments tertiaires
 
 ## Notre approche sur le terrain
 

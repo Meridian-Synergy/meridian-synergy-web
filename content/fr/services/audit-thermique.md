@@ -1,5 +1,5 @@
 ---
-title: "Audit thermique par drone — Inspection infrarouge aérienne"
+title: "Audit thermique par drone : inspection infrarouge aérienne"
 translationKey: "thermal-inspection"
 description: "Détection de ponts thermiques, infiltrations et anomalies photovoltaïques par drone dans la Nièvre et en Bourgogne. Sans échafaudage, rapport géoréférencé sous 24 h."
 image: "/images/services/audit-thermique.jpg"
@@ -23,7 +23,7 @@ Grâce à la caméra infrarouge embarquée sur notre **DJI Matrice 4TD**, nous r
 
 ## Pourquoi choisir l'inspection thermique par drone ?
 
-L'audit thermique classique mobilise des nacelles, des cordistes ou des échafaudages — des opérations longues, coûteuses et parfois impossibles sur certains bâtiments ou ouvrages. Le drone supprime ces contraintes :
+L'audit thermique classique mobilise des nacelles, des cordistes ou des échafaudages, des opérations longues, coûteuses et parfois impossibles sur certains bâtiments ou ouvrages. Le drone supprime ces contraintes :
 
 - **Rapidité** : une toiture de 2 000 m² inspectée en moins d'une heure
 - **Sécurité** : aucune intervention en hauteur pour vos équipes ou prestataires
@@ -33,7 +33,7 @@ L'audit thermique classique mobilise des nacelles, des cordistes ou des échafau
 ## Applications concrètes
 
 ### Toitures et enveloppes de bâtiments
-Ponts thermiques, défauts d'isolation, infiltrations d'eau sous membrane d'étanchéité — l'infrarouge localise précisément les zones de déperdition que le diagnostic DPE ne peut pas identifier avec précision. Idéal avant travaux de rénovation énergétique pour cibler les interventions.
+Ponts thermiques, défauts d'isolation, infiltrations d'eau sous membrane d'étanchéité : l'infrarouge localise précisément les zones de déperdition que le diagnostic DPE ne peut pas identifier avec précision. Idéal avant travaux de rénovation énergétique pour cibler les interventions.
 
 ### Panneaux photovoltaïques
 Sur les parcs solaires au sol ou les installations de toiture, nous identifions cellule par cellule les *hot spots* (cellules claquées, ombrage partiel, délaminage, connexions défaillantes) qui pénalisent le rendement de votre installation. Un survol complet permet de déceler des pertes de production invisibles à l'œil nu.
@@ -42,11 +42,11 @@ Sur les parcs solaires au sol ou les installations de toiture, nous identifions 
 Hangars, serres, bâtiments d'élevage : l'inspection thermique priorise les travaux de rénovation avant l'hiver et optimise les dépenses énergétiques. Elle détecte également les infiltrations d'eau dans les toitures en bac acier avant qu'elles n'endommagent le stockage ou le cheptel.
 
 ### Réseaux électriques et équipements techniques
-Détection de points chauds sur les armoires électriques extérieures, câbles, connexions et transformateurs — avant qu'une surchauffe ne provoque une panne ou un sinistre. La caméra thermique opère de nuit sans perturber l'activité.
+Détection de points chauds sur les armoires électriques extérieures, câbles, connexions et transformateurs, avant qu'une surchauffe ne provoque une panne ou un sinistre. La caméra thermique opère de nuit sans perturber l'activité.
 
 ## Pour qui ?
 
-- **Communes et collectivités** : écoles, mairies, gymnases, logements sociaux — optimisez vos audits énergétiques réglementaires
+- **Communes et collectivités** : écoles, mairies, gymnases, logements sociaux. Optimisez vos audits énergétiques réglementaires
 - **Agriculteurs et éleveurs** : bâtiments d'exploitation, serres, hangar à fourrage
 - **Opérateurs et propriétaires de parcs solaires** : suivi de performance, détection précoce des pannes
 - **Syndics et bailleurs sociaux** : copropriétés, résidences, bâtiments tertiaires avant ravalement ou rénovation

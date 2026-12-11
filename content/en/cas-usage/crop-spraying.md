@@ -1,6 +1,6 @@
 ---
 title: "Crop Spraying and Phytosanitary Treatment by Drone"
-description: "Precision aerial application of phytosanitary products, fungicides and biocontrol agents by agricultural drone — for plots inaccessible to ground equipment."
+description: "Precision aerial application of phytosanitary products, fungicides and biocontrol agents by agricultural drone, for plots inaccessible to ground equipment."
 category: "agriculture"
 categoryLabel: "Agriculture"
 tags:
@@ -39,7 +39,7 @@ On tall maize or dense cereal crops where conventional sprayers cannot penetrate
 
 European regulations define mandatory buffer zones along watercourses where phytosanitary applications are prohibited or restricted. Drones certified for reduced-buffer applications can treat right up to the edge of the authorised zone with GPS accuracy, minimising untreated strips.
 
-## Regulatory framework — Certiphyto and drone operator certification
+## Regulatory framework: Certiphyto and drone operator certification
 
 Drone application of phytosanitary products in France is subject to specific regulations:
 

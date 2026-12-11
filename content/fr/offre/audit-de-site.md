@@ -15,7 +15,7 @@ seo:
 ---
 
 Je produis un diagnostic complet de votre site, je vous le remets, et vous en
-faites ce que vous voulez — y compris le confier à un autre prestataire. C'est
+faites ce que vous voulez, y compris le confier à un autre prestataire. C'est
 écrit en première page du document.
 
 Ce n'est pas de la générosité, c'est une manière de travailler : je préfère qu'une
@@ -24,29 +24,29 @@ discussion commence sur des faits mesurés plutôt que sur une plaquette.
 ## Ce que le document contient
 
 Des constats, chacun bâti de la même façon : **ce qui a été mesuré**, **ce que
-cela change pour vous**, **ce qu'il faut faire**. Chaque point porte une étiquette
-— critique, important, mineur, ou conforme.
+cela change pour vous**, **ce qu'il faut faire**. Chaque point porte une étiquette :
+critique, important, mineur, ou conforme.
 
 Les acquis viennent en premier. Un document qui n'énumère que des manques se lit
 comme un réquisitoire, et on cesse d'y croire avant la fin.
 
 Les volets varient selon votre activité, mais reviennent le plus souvent :
 
-- **Visibilité** — ce que les moteurs voient réellement de vos pages, et ce qu'en
+- **Visibilité** : ce que les moteurs voient réellement de vos pages, et ce qu'en
   voient les IA, qui n'exécutent pas le JavaScript.
-- **Fiche d'établissement** — présence, catégorie principale, cohérence des
+- **Fiche d'établissement** : présence, catégorie principale, cohérence des
   coordonnées avec votre site, avis sans réponse. Pour une activité de proximité,
   c'est souvent le levier le plus rentable.
-- **Présence hors site** — vos comptes sociaux sont-ils reliés au site, et le web
+- **Présence hors site** : vos comptes sociaux sont-ils reliés au site, et le web
   comprend-il qu'ils désignent la même entreprise.
-- **Performance** — le poids réel de vos pages et le temps qu'attend un visiteur
+- **Performance** : le poids réel de vos pages et le temps qu'attend un visiteur
   sur un téléphone, pas sur votre ordinateur en fibre.
-- **Protection de votre nom de domaine** — qui peut envoyer un e-mail en se
+- **Protection de votre nom de domaine** : qui peut envoyer un e-mail en se
   faisant passer pour vous. Sur huit entreprises du bâtiment de la Nièvre que j'ai
   mesurées, **aucune** n'était protégée.
-- **Conformité** — bandeau de cookies, mentions légales, et surtout l'écart entre
+- **Conformité** : bandeau de cookies, mentions légales, et surtout l'écart entre
   ce qu'elles annoncent et ce que le site fait vraiment.
-- **Accessibilité et contrastes** — mesurés sur le pixel affiché.
+- **Accessibilité et contrastes** : mesurés sur le pixel affiché.
 
 ## Ce que ce document n'est pas
 
@@ -76,8 +76,8 @@ C'est une proposition, pas une condition.
 ## Où j'interviens
 
 Je suis établi dans la Nièvre, près de Cosne-sur-Loire, et je travaille le plus
-souvent sur ce territoire et ceux qui l'entourent — la Nièvre, le Cher, l'Yonne et
-le Loiret — ainsi qu'à Paris.
+souvent sur ce territoire et ceux qui l'entourent (la Nièvre, le Cher, l'Yonne et
+le Loiret), ainsi qu'à Paris.
 
 Le diagnostic, lui, se fait à distance : il ne dépend d'aucune proximité.
 

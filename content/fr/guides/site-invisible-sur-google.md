@@ -1,6 +1,6 @@
 ---
 title: "Mon site n'apparaît pas sur Google : que faire ?"
-description: "Les causes réelles, dans l'ordre où il faut les vérifier — et le cas devenu fréquent du site invisible des IA."
+description: "Les causes réelles, dans l'ordre où il faut les vérifier, et le cas devenu fréquent du site invisible des IA."
 metaTitle: "Site invisible sur Google : que faire"
 kind: "guide"
 translationKey: "not-showing-on-google"
@@ -28,7 +28,7 @@ une refonte, un changement d'hébergement, une mise à jour.
 
 ## Comment vérifier en trente secondes si vous êtes indexé ?
 
-Tapez dans Google `site:` suivi de votre adresse, sans espace — par exemple
+Tapez dans Google `site:` suivi de votre adresse, sans espace, par exemple
 `site:mon-entreprise.fr`. Vous obtenez la liste des pages que Google connaît.
 
 Aucun résultat signifie que Google n'a **rien** enregistré : le problème est
@@ -43,7 +43,7 @@ journée d'un travail qui se compte en mois.
 ## Les causes réelles, dans l'ordre de vérification
 
 **Le site interdit l'indexation.** Une case cochée pendant la construction et
-jamais décochée à la mise en ligne — c'est la cause la plus fréquente, et la plus
+jamais décochée à la mise en ligne : c'est la cause la plus fréquente, et la plus
 facile à corriger. Un fichier `robots.txt` mal réglé ou une balise `noindex`
 oubliée produisent le même effet.
 
@@ -71,7 +71,7 @@ avec des fiches d'établissement.
 
 Si vous n'avez pas de fiche, vous êtes absent de cette zone quoi que fasse votre
 site. Si vous en avez une mais que la **catégorie principale** est mal choisie,
-vous êtes absent des recherches qui comptent — une menuiserie classée « magasin de
+vous êtes absent des recherches qui comptent : une menuiserie classée « magasin de
 meubles » ne sort pas sur « menuisier ».
 
 C'est gratuit, c'est rapide, et pour une activité de proximité ça pèse souvent
@@ -89,8 +89,8 @@ au-dessus des résultats. Y être cité n'obéit pas tout à fait aux mêmes rè
 Le point technique est simple et brutal : **les robots des IA n'exécutent pas le
 JavaScript**. Une analyse portant sur plus de 500 millions de requêtes de ces
 robots n'a trouvé aucune trace d'exécution. Un site dont le contenu s'affiche
-après le chargement peut donc se classer normalement sur Google — dont le robot,
-lui, sait le faire — et être **une page blanche** pour ChatGPT, Claude et
+après le chargement peut donc se classer normalement sur Google, dont le robot,
+lui, sait le faire, et être **une page blanche** pour ChatGPT, Claude et
 Perplexity.
 
 Deuxième point, contre-intuitif : beaucoup de sites ont bloqué les robots d'IA en
@@ -113,6 +113,6 @@ ChatGPT, ce qui marche et ce qui ne marche pas](/dossiers/referencement-chatgpt/
 Par la vérification `site:`, qui prend trente secondes et oriente tout le reste.
 Puis par la fiche d'établissement si votre clientèle est locale.
 
-Si vous voulez savoir précisément ce que voient les moteurs — et ce que voient les
-IA, ce que presque aucun outil ne mesure — c'est ce que contient le diagnostic que
+Si vous voulez savoir précisément ce que voient les moteurs, et ce que voient les
+IA (ce que presque aucun outil ne mesure), c'est ce que contient le diagnostic que
 je produis. Il est offert et repose sur des mesures, pas sur des impressions.

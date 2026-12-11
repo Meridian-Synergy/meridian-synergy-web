@@ -1,6 +1,6 @@
 ---
 title: "Industrial Site Surveillance by Drone"
-description: "Aerial thermal and visual surveillance of industrial sites, Seveso zones and security perimeters by drone — intrusion detection, access control and continuous monitoring."
+description: "Aerial thermal and visual surveillance of industrial sites, Seveso zones and security perimeters by drone: intrusion detection, access control and continuous monitoring."
 category: "securite"
 categoryLabel: "Security & Surveillance"
 tags:
@@ -19,16 +19,16 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-High-risk industrial sites — Seveso sites, chemical platforms, energy production facilities, large logistics installations — have specific security requirements that fixed systems (CCTV cameras, guard patrols) cover imperfectly. The drone complements these systems by providing mobile, responsive and thermal surveillance: it patrols perimeters, inspects zones inaccessible from the ground, and detects intrusions or process anomalies in real time.
+High-risk industrial sites (Seveso sites, chemical platforms, energy production facilities, large logistics installations) have specific security requirements that fixed systems (CCTV cameras, guard patrols) cover imperfectly. The drone complements these systems by providing mobile, responsive and thermal surveillance: it patrols perimeters, inspects zones inaccessible from the ground, and detects intrusions or process anomalies in real time.
 
 ## Specific security challenges on industrial sites
 
 Industrial sites present several characteristics that complicate their surveillance:
 
-- **Large perimeters** — major industrial platforms extend across several tens of hectares, making exhaustive perimeter surveillance by ground security patrols very costly
-- **Restricted access zones** — certain areas (tanks, process zones, storage) are inaccessible to security teams without specific procedures
-- **Malicious activity and intrusion risks** — material theft, sabotage, unauthorised access to hazardous zones
-- **Process anomaly detection** — steam leaks, overheating, outdoor fire ignition
+- **Large perimeters**: major industrial platforms extend across several tens of hectares, making exhaustive perimeter surveillance by ground security patrols very costly
+- **Restricted access zones**: certain areas (tanks, process zones, storage) are inaccessible to security teams without specific procedures
+- **Malicious activity and intrusion risks**: material theft, sabotage, unauthorised access to hazardous zones
+- **Process anomaly detection**: steam leaks, overheating, outdoor fire ignition
 
 ## What the drone contributes to industrial security
 

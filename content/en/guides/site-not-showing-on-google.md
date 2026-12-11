@@ -1,6 +1,6 @@
 ---
 title: "My site does not show on Google: what now?"
-description: "The real causes, in the order to check them — and the now common case of a site invisible to AI engines."
+description: "The real causes, in the order to check them, and the now common case of a site invisible to AI engines."
 metaTitle: "Site not showing on Google"
 kind: "guide"
 order: 2
@@ -28,7 +28,7 @@ a change of host, an update.
 
 ## How do you check in thirty seconds whether you are indexed?
 
-Type `site:` followed by your address into Google, with no space — for example
+Type `site:` followed by your address into Google, with no space, for example
 `site:my-company.com`. You get the list of pages Google knows about.
 
 No result means Google has recorded **nothing**: the problem is indexing, not
@@ -43,7 +43,7 @@ measured in months.
 ## The real causes, in the order to check them
 
 **The site forbids indexing.** A box ticked during the build and never unticked at
-launch — the most frequent cause, and the easiest to fix. A misconfigured
+launch: the most frequent cause, and the easiest to fix. A misconfigured
 `robots.txt` or a forgotten `noindex` tag produce the same effect.
 
 **The site is too recent.** A few days to a few weeks is normal. Nothing really
@@ -68,7 +68,7 @@ business profiles.
 
 If you have no profile, you are absent from that area whatever your site does. If
 you have one but the **primary category** is badly chosen, you are absent from the
-searches that matter — a joinery listed as "furniture shop" does not come up for
+searches that matter: a joinery listed as "furniture shop" does not come up for
 "joiner".
 
 It is free, it is quick, and for a local business it often weighs more than the
@@ -86,7 +86,7 @@ does not follow quite the same rules.
 The technical point is simple and blunt: **AI crawlers do not execute JavaScript**.
 An analysis covering more than 500 million requests from these crawlers found no
 trace of execution. A site whose content appears after loading can therefore rank
-normally on Google — whose crawler does render — and be **a blank page** to
+normally on Google, whose crawler does render, and be **a blank page** to
 ChatGPT, Claude and Perplexity.
 
 Second point, counter-intuitive: many sites blocked AI crawlers in 2023 and 2024 to
@@ -107,6 +107,6 @@ The subject has its own analysis, with figures and sources:
 With the `site:` check, which takes thirty seconds and directs everything else.
 Then with the business profile if your customers are local.
 
-If you want to know precisely what search engines see — and what AI engines see,
-which almost no tool measures — that is what the diagnosis I produce covers. It is
+If you want to know precisely what search engines see (and what AI engines see,
+which almost no tool measures), that is what the diagnosis I produce covers. It is
 offered free and rests on measurements, not impressions.

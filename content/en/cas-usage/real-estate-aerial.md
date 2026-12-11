@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Property listings with aerial photography sell faster and at better prices. Real estate professionals consistently confirm it: properties photographed by drone benefit from an incomparable presentation — environment, location, light, massing — that ground-level photos simply cannot offer. The drone shows what a property truly is, and what surrounds it.
+Property listings with aerial photography sell faster and at better prices. Real estate professionals consistently confirm it: properties photographed by drone benefit from an incomparable presentation (environment, location, light, massing) that ground-level photos simply cannot offer. The drone shows what a property truly is, and what surrounds it.
 
 ## What aerial imagery changes for a property
 
@@ -29,19 +29,19 @@ A property's value is not limited to its walls. The aerial view shows in a singl
 
 ### Showcasing large properties and land
 
-For houses with grounds, rural estates, châteaux or wine-producing properties, ground-level photography cannot capture the extent and organisation of the property. A drone sequence surveys the entire estate — buildings, outbuildings, gardens, vineyards — in seconds. The buyer immediately understands what they are purchasing.
+For houses with grounds, rural estates, châteaux or wine-producing properties, ground-level photography cannot capture the extent and organisation of the property. A drone sequence surveys the entire estate (buildings, outbuildings, gardens, vineyards) in seconds. The buyer immediately understands what they are purchasing.
 
-For building land, the aerial view documents topography, orientation, potential sun shadowing and urban context — essential information that cadastral plans do not convey.
+For building land, the aerial view documents topography, orientation, potential sun shadowing and urban context, essential information that cadastral plans do not convey.
 
 ### Accelerating the purchase decision
 
-Studies by major property platforms show that listings with aerial imagery generate significantly more viewing requests and reduce time on market. The buyer arrives at the viewing with solid prior knowledge of the property — focusing the conversation on the decisive aspects.
+Studies by major property platforms show that listings with aerial imagery generate significantly more viewing requests and reduce time on market. The buyer arrives at the viewing with solid prior knowledge of the property, which focuses the conversation on the decisive aspects.
 
 ## Types of services
 
 ### High-resolution aerial photography
 
-Ideal for portal listings and presentation brochures. The drone captures multiple views — facades, roofline, garden, nearby environment — in optimal lighting conditions. Files are delivered retouched and ready to use.
+Ideal for portal listings and presentation brochures. The drone captures multiple views (facades, roofline, garden, nearby environment) in optimal lighting conditions. Files are delivered retouched and ready to use.
 
 ### Presentation video
 
@@ -65,9 +65,9 @@ Our pilots hold the required professional qualifications (DGAC specific category
 
 The quality of a real estate aerial photograph largely depends on shooting conditions. We plan every mission considering:
 
-- **Property orientation** — to favour the raking light of morning or evening depending on the main facade
-- **Season** — some properties are best photographed with full vegetation, others with autumn colours or winter clarity
-- **Weather** — partially overcast sky rather than harsh direct sun (hard shadows), golden hour for warm, flattering light
+- **Property orientation**: to favour the raking light of morning or evening depending on the main facade
+- **Season**: some properties are best photographed with full vegetation, others with autumn colours or winter clarity
+- **Weather**: partially overcast sky rather than harsh direct sun (hard shadows), golden hour for warm, flattering light
 
 We systematically offer one or two reschedule slots in the event of unfavourable weather on the planned day.
 

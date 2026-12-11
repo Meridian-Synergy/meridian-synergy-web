@@ -1,6 +1,6 @@
 ---
 title: "District Heating Network Inspection by Drone"
-description: "Detect leaks and heat losses in buried district heating pipelines using aerial infrared thermography — without trenches or service interruption."
+description: "Detect leaks and heat losses in buried district heating pipelines using aerial infrared thermography, without trenches or service interruption."
 category: "thermique"
 categoryLabel: "Thermal inspection"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-District heating networks transport hot water or steam under pressure over several kilometres, often buried beneath roads and green spaces. A leak or insulation failure translates into significant heat losses — between 5 and 15% of produced heat in poorly maintained networks — without being visible at the surface. Aerial infrared thermography by drone detects these anomalies before they escalate into pipe failures.
+District heating networks transport hot water or steam under pressure over several kilometres, often buried beneath roads and green spaces. A leak or insulation failure translates into significant heat losses (between 5 and 15% of produced heat in poorly maintained networks) without being visible at the surface. Aerial infrared thermography by drone detects these anomalies before they escalate into pipe failures.
 
 ## How thermography detects losses in buried networks
 
@@ -49,10 +49,10 @@ In the event of unexplained pressure drops or abnormal increases in energy consu
 
 Aerial thermography of buried networks is most effective in specific conditions:
 
-- **Burial depth** — the deeper the pipe, the more attenuated the surface thermal signal. The method is optimal for depths below 1.5–2 metres
-- **Soil type** — mineral surfaces (asphalt, concrete) transmit heat well; very wet soils or dense vegetation attenuate the signal
-- **Outdoor temperature** — winter conditions (cold ground) maximise the thermal differential and improve detection
-- **Network load** — the network must be in service (hot water circulating) at the time of the flight
+- **Burial depth**: the deeper the pipe, the more attenuated the surface thermal signal. The method is optimal for depths below 1.5–2 metres
+- **Soil type**: mineral surfaces (asphalt, concrete) transmit heat well; very wet soils or dense vegetation attenuate the signal
+- **Outdoor temperature**: winter conditions (cold ground) maximise the thermal differential and improve detection
+- **Network load**: the network must be in service (hot water circulating) at the time of the flight
 
 ## Our field approach
 

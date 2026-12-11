@@ -1,6 +1,6 @@
 ---
 title: "Quarry 3D Modelling and Volume Calculation by Drone"
-description: "Topographic surveys of quarries, stockpile and excavation volume calculations, accurate 3D models for the extractive industry — by photogrammetric drone."
+description: "Topographic surveys of quarries, stockpile and excavation volume calculations, accurate 3D models for the extractive industry, by photogrammetric drone."
 category: "topographie"
 categoryLabel: "Topography & Mapping"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-The extractive industry — aggregate quarries, limestone, sandstone, open-pit mines — needs precise knowledge of its volumes: extracted volumes, stockpile volumes, remaining volumes to be exploited. These volume calculations have traditionally been carried out by surveyors with total stations — a slow, costly and sometimes hazardous operation on active working faces. Photogrammetric drone surveys are transforming this process: in a few hours of flight, an entire quarry is modelled in 3D with decimetre precision.
+The extractive industry (aggregate quarries, limestone, sandstone, open-pit mines) needs precise knowledge of its volumes: extracted volumes, stockpile volumes, remaining volumes to be exploited. These volume calculations have traditionally been carried out by surveyors with total stations, a slow, costly and sometimes hazardous operation on active working faces. Photogrammetric drone surveys are transforming this process: in a few hours of flight, an entire quarry is modelled in 3D with decimetre precision.
 
 ## Volume requirements in the extractive industry
 
@@ -53,12 +53,12 @@ This precision is sufficient for commercial volume calculations and regulatory f
 
 From a quarry photogrammetric flight, we produce:
 
-- **3D point cloud (LAS/LAZ)** — importable into AutoCAD Civil 3D, Revit, Leica Infinity, Trimble Business Center
-- **Digital Terrain Model (DTM)** — ground surface without vegetation or structures
-- **Digital Surface Model (DSM)** — overall surface including stockpiles and equipment
-- **High-resolution orthophoto** — georeferenced aerial view usable as a GIS base map
-- **Volume calculation report** — by defined zone, with comparison against a previous reference state
-- **Cross-sections and profiles** — transverse and longitudinal sections of working faces
+- **3D point cloud (LAS/LAZ)**: importable into AutoCAD Civil 3D, Revit, Leica Infinity, Trimble Business Center
+- **Digital Terrain Model (DTM)**: ground surface without vegetation or structures
+- **Digital Surface Model (DSM)**: overall surface including stockpiles and equipment
+- **High-resolution orthophoto**: georeferenced aerial view usable as a GIS base map
+- **Volume calculation report**: by defined zone, with comparison against a previous reference state
+- **Cross-sections and profiles**: transverse and longitudinal sections of working faces
 
 ## Frequency and monitoring
 

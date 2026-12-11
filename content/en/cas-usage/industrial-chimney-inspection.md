@@ -1,6 +1,6 @@
 ---
 title: "Industrial Chimney Inspection by Drone"
-description: "Inspect factory chimneys, power plant stacks and industrial flues by drone: cracks, corrosion and lining condition — without scaffolding or production shutdown."
+description: "Inspect factory chimneys, power plant stacks and industrial flues by drone: cracks, corrosion and lining condition, without scaffolding or production shutdown."
 category: "infrastructure"
 categoryLabel: "Infrastructure inspection"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Industrial chimneys — in reinforced concrete, masonry or steel — are among the most difficult structures to inspect conventionally. Their height (from 20 to over 200 metres), restricted access and site operational constraints make conventional inspection a lengthy, costly and potentially hazardous operation. The drone resolves these constraints: in a matter of hours, the entire shaft is documented in high resolution, without scaffolding and without interrupting production.
+Industrial chimneys, in reinforced concrete, masonry or steel, are among the most difficult structures to inspect conventionally. Their height (from 20 to over 200 metres), restricted access and site operational constraints make conventional inspection a lengthy, costly and potentially hazardous operation. The drone resolves these constraints: in a matter of hours, the entire shaft is documented in high resolution, without scaffolding and without interrupting production.
 
 ## Why inspect industrial chimneys regularly?
 
@@ -40,7 +40,7 @@ The most common defects are:
 
 External inspection of a chimney by drone is carried out in 1 to 3 hours depending on height and the number of nozzles and elements to document. The drone makes several circular passes at different altitudes, with vertical and horizontal shots covering the entire shaft.
 
-The absence of scaffolding represents a substantial saving — on a 60-metre chimney, scaffolding typically costs more than the inspection itself — and eliminates assembly and dismantling delays.
+The absence of scaffolding represents a substantial saving (on a 60-metre chimney, scaffolding typically costs more than the inspection itself) and eliminates assembly and dismantling delays.
 
 ### Continuous operation inspection
 
@@ -54,10 +54,10 @@ The delivered images allow crack opening measurements, identification of carbona
 
 A chimney inspection by drone comprises:
 
-1. **Preliminary survey** — plan review, site constraint identification, weather condition verification (wind, thermal stability around the shaft)
-2. **Inspection flight** — circular passes at different altitudes, close-up views of sensitive zones
-3. **Image processing** — panoramic shaft development (cylindrical unwrap), anomaly annotation
-4. **Structured report** — defect classification by zone and severity, intervention recommendations
+1. **Preliminary survey**: plan review, site constraint identification, weather condition verification (wind, thermal stability around the shaft)
+2. **Inspection flight**: circular passes at different altitudes, close-up views of sensitive zones
+3. **Image processing**: panoramic shaft development (cylindrical unwrap), anomaly annotation
+4. **Structured report**: defect classification by zone and severity, intervention recommendations
 
 The report is delivered in a format usable by engineering offices and site maintenance departments.
 

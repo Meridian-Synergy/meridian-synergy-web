@@ -1,6 +1,6 @@
 ---
 title: "Building Thermal Inspection by Drone"
-description: "Detect thermal bridges, water infiltration and energy losses on roofs and facades using aerial infrared thermography — without scaffolding."
+description: "Detect thermal bridges, water infiltration and energy losses on roofs and facades using aerial infrared thermography, without scaffolding."
 category: "thermique"
 categoryLabel: "Thermal inspection"
 tags:
@@ -25,7 +25,7 @@ Building thermal inspection by drone covers a use case that has traditionally re
 
 ### Thermal bridges
 
-A thermal bridge is any zone where heat escapes more rapidly than through the surrounding structure — typically at junctions between floor slabs and exterior walls, around window frames, at parapet copings or at poorly insulated roof penetrations. The drone's infrared camera captures these heat signatures as bright areas on the thermogram.
+A thermal bridge is any zone where heat escapes more rapidly than through the surrounding structure, typically at junctions between floor slabs and exterior walls, around window frames, at parapet copings or at poorly insulated roof penetrations. The drone's infrared camera captures these heat signatures as bright areas on the thermogram.
 
 Uncorrected thermal bridges are a significant source of energy waste and can lead to condensation and mould on internal surfaces. Localising them precisely allows targeted corrective action, rather than blanket insulation works.
 
@@ -41,10 +41,10 @@ Insulation that has settled, been crushed or been incorrectly installed creates 
 
 Thermographic surveys must respect specific weather conditions to produce interpretable results:
 
-- **Temperature differential of at least 10°C** between indoor and outdoor — the heat flow that creates visible anomalies depends on this gradient
-- **Night or early morning flight** — the facade and roof must have had time to cool, eliminating solar heating effects that mask true thermal signatures
-- **No rain in the preceding 24 hours** — wet surfaces produce misleading thermograms
-- **Calm conditions** (wind below 3 m/s) — wind cools surfaces unevenly and reduces contrast
+- **Temperature differential of at least 10°C** between indoor and outdoor: the heat flow that creates visible anomalies depends on this gradient
+- **Night or early morning flight**: the facade and roof must have had time to cool, eliminating solar heating effects that mask true thermal signatures
+- **No rain in the preceding 24 hours**: wet surfaces produce misleading thermograms
+- **Calm conditions** (wind below 3 m/s): wind cools surfaces unevenly and reduces contrast
 
 In practice, surveys are planned in autumn and winter, during clear cold nights, which is also when heating systems are running at capacity and heat flow through the envelope is at its maximum.
 
@@ -52,9 +52,9 @@ In practice, surveys are planned in autumn and winter, during clear cold nights,
 
 Following a thermal inspection, we deliver:
 
-- **Orthorectified thermal mosaic** — a georeferenced thermal map of the entire roof or facade
-- **Annotated report** — identified anomalies localised on a building plan, with temperature differentials, probable causes and recommended interventions
-- **Raw image archive** — radiometric images preserving full temperature data for subsequent analysis
+- **Orthorectified thermal mosaic**: a georeferenced thermal map of the entire roof or facade
+- **Annotated report**: identified anomalies localised on a building plan, with temperature differentials, probable causes and recommended interventions
+- **Raw image archive**: radiometric images preserving full temperature data for subsequent analysis
 
 ## Regulatory and certification context
 

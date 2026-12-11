@@ -1,6 +1,6 @@
 ---
 title: "Cadastral Survey and As-Built Plan by Drone"
-description: "Precision topographic surveys for cadastre, land subdivision, as-built plans and land studies — by drone with centimetric accuracy."
+description: "Precision topographic surveys for cadastre, land subdivision, as-built plans and land studies, by drone with centimetric accuracy."
 category: "topographie"
 categoryLabel: "Topography & Mapping"
 tags:
@@ -25,11 +25,11 @@ Precision topographic surveying is at the heart of many land and planning proces
 
 ### Land subdivision and boundary marking
 
-Before a sale or subdivision of a property, the owner must have a land measurement document prepared by a chartered surveyor. The drone survey provides the complete topography of the parcel — contour lines, visible boundaries, existing structures — which forms the basis for the surveyor's area calculations and boundary marker positioning.
+Before a sale or subdivision of a property, the owner must have a land measurement document prepared by a chartered surveyor. The drone survey provides the complete topography of the parcel (contour lines, visible boundaries, existing structures), which forms the basis for the surveyor's area calculations and boundary marker positioning.
 
 ### As-built plans
 
-An as-built plan is the document that certifies the conformity of completed works with the building permit drawings. It is mandatory for public buildings and required by certain private project owners. The drone produces an accurate survey of the entire parcel — buildings, roadways, visible networks, landscaping — in a single flight session.
+An as-built plan is the document that certifies the conformity of completed works with the building permit drawings. It is mandatory for public buildings and required by certain private project owners. The drone produces an accurate survey of the entire parcel (buildings, roadways, visible networks, landscaping) in a single flight session.
 
 ### Land studies and property diagnoses
 

@@ -27,17 +27,17 @@ Voici les ordres de grandeur, et surtout **ce qui les fait varier**.
 
 Trois situations, très différentes, qu'on met à tort dans le même sac.
 
-**Le site que vous faites vous-même** — sur un outil en ligne, à partir d'un
+**Le site que vous faites vous-même** : sur un outil en ligne, à partir d'un
 modèle. Le logiciel coûte quelques centaines d'euros par an. Le vrai coût est
 votre temps : comptez plusieurs jours pleins pour un résultat correct, et le
 double si vous découvrez l'outil.
 
-**Le site confié à un prestataire, sur un modèle existant** — c'est le cas le plus
+**Le site confié à un prestataire, sur un modèle existant** : c'est le cas le plus
 courant en TPE et PME. On adapte un thème, on intègre vos textes et vos photos, on
 règle les bases techniques. L'essentiel du budget part dans le contenu et les
 réglages, pas dans le code.
 
-**Le site conçu sur mesure** — structure, parcours et interface pensés pour votre
+**Le site conçu sur mesure** : structure, parcours et interface pensés pour votre
 activité, souvent avec des fonctions particulières : espace client, réservation,
 catalogue relié à votre gestion. Le budget change d'échelle parce que la nature du
 travail change.
@@ -93,12 +93,12 @@ Ce qu'ils ne font pas à votre place, c'est **décider**. Quelles pages existent
 lesquelles n'ont pas lieu d'être, ce qu'un visiteur doit comprendre en huit
 secondes, pourquoi votre concurrent sort avant vous, quelles obligations légales
 s'appliquent à votre activité. Un outil qui ne connaît pas votre marché produit un
-site plausible, pas un site juste — et un site plausible se remarque.
+site plausible, pas un site juste, et un site plausible se remarque.
 
 Il y a un piège plus concret, et il est mesurable : **beaucoup de sites générés
 sont invisibles des moteurs**. Quand le contenu n'apparaît qu'une fois le
 JavaScript exécuté, un robot d'indexation classique le voit parfois, mais les
-moteurs d'IA — ChatGPT, Claude, Perplexity — n'exécutent aucun JavaScript. Votre
+moteurs d'IA (ChatGPT, Claude, Perplexity) n'exécutent aucun JavaScript. Votre
 site existe pour un humain qui a l'adresse, et pour personne d'autre.
 
 La conclusion honnête : l'IA a rendu la **fabrication** moins chère, elle n'a rien

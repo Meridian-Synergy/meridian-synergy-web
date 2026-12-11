@@ -1,5 +1,5 @@
 ---
-title: "Drone Surveillance — Thermal Security Day and Night"
+title: "Drone Surveillance: Thermal Security Day and Night"
 translationKey: "security-surveillance"
 description: "Aerial thermal and visual surveillance for events, industrial sites and natural areas in Burgundy. CATS certified, available in Nièvre and neighbouring departments."
 image: "/images/services/securite-surveillance.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-The **DJI Matrice 4TD** combines thermal infrared and triple visible optics for effective surveillance day and night. Our **CATS** certification (DGAC Specific category) authorises beyond-line-of-sight operations and degraded conditions — essential for professional security missions.
+The **DJI Matrice 4TD** combines thermal infrared and triple visible optics for effective surveillance day and night. Our **CATS** certification (DGAC Specific category) authorises beyond-line-of-sight operations and degraded conditions, essential for professional security missions.
 
 ## Why use drones for security and surveillance?
 
@@ -39,7 +39,7 @@ Monitoring crowd flows at concerts, Christmas markets, sporting events or cultur
 Automated perimeter patrols over warehouses, farm buildings, silos. Real-time detection of intrusions, fire outbreaks or vandalism. Particularly suited to large agricultural or wine estates during harvest season.
 
 ### Search and rescue
-In coordination with local authorities (gendarmerie, SDIS), the thermal drone quickly locates a missing person in woodland, a maize field or difficult terrain — where ground searches can take hours. The Morvan and Nièvre forests make this a frequent operational need.
+In coordination with local authorities (gendarmerie, SDIS), the thermal drone quickly locates a missing person in woodland, a maize field or difficult terrain, where ground searches can take hours. The Morvan and Nièvre forests make this a frequent operational need.
 
 ### Environmental monitoring and anti-poaching
 Surveillance of sensitive areas (Natura 2000 zones, reservoirs, state forests), detection of offences (fly-tipping, poaching) in coordination with wildlife wardens and OFB agents. Thermal imaging detects vehicles or individuals even under tree cover.

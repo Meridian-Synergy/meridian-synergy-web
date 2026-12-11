@@ -1,6 +1,6 @@
 ---
 title: "Relevé cadastral et plan de récolement par drone"
-description: "Levés topographiques de précision pour le cadastre, les divisions parcellaires, les plans de récolement et les études foncières — par drone avec précision centimétrique."
+description: "Levés topographiques de précision pour le cadastre, les divisions parcellaires, les plans de récolement et les études foncières, par drone avec précision centimétrique."
 category: "topographie"
 categoryLabel: "Topographie & Cartographie"
 tags:
@@ -25,11 +25,11 @@ Le relevé topographique de précision est au cœur de nombreuses démarches fon
 
 ### Division parcellaire et bornage
 
-Avant une vente ou une division de propriété, le propriétaire doit faire établir un document d'arpentage par un géomètre-expert. Le relevé par drone fournit la topographie complète de la parcelle — courbes de niveau, limites apparentes, constructions existantes — qui sert de base au travail du géomètre pour le calcul des surfaces et le positionnement des bornes.
+Avant une vente ou une division de propriété, le propriétaire doit faire établir un document d'arpentage par un géomètre-expert. Le relevé par drone fournit la topographie complète de la parcelle (courbes de niveau, limites apparentes, constructions existantes), qui sert de base au travail du géomètre pour le calcul des surfaces et le positionnement des bornes.
 
 ### Plan de récolement
 
-Le plan de récolement est le document qui atteste de la conformité des ouvrages réalisés avec les plans du permis de construire. Il est obligatoire pour les bâtiments publics et exigé par certains maîtres d'ouvrage privés. Le drone produit un relevé précis de l'ensemble de la parcelle — bâtiments, voiries, réseaux apparents, aménagements paysagers — en une seule session de vol.
+Le plan de récolement est le document qui atteste de la conformité des ouvrages réalisés avec les plans du permis de construire. Il est obligatoire pour les bâtiments publics et exigé par certains maîtres d'ouvrage privés. Le drone produit un relevé précis de l'ensemble de la parcelle (bâtiments, voiries, réseaux apparents, aménagements paysagers) en une seule session de vol.
 
 ### Études foncières et diagnostics immobiliers
 

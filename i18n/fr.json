@@ -6,7 +6,7 @@
     "decline": "Tout refuser"
   },
   "nav": {
-    "home": "Meridian Synergy — Accueil",
+    "home": "Meridian Synergy, accueil",
     "conseil": "Conseil & Architecture",
     "dossiers": "Dossiers",
     "services": "Services",
@@ -32,21 +32,21 @@
     },
     "method": {
       "title": "Comment ces analyses sont-elles écrites ?",
-      "body1": "Tout chiffre cité renvoie à une source primaire que j'ai lue — un rapport, une publication de recherche, un document d'agence — jamais à une reprise de seconde main. Chaque source est listée en fin de dossier et datée, pour que vous puissiez juger de sa fraîcheur plutôt que me croire sur parole.",
+      "body1": "Tout chiffre cité renvoie à une source primaire que j'ai lue (un rapport, une publication de recherche, un document d'agence), jamais à une reprise de seconde main. Chaque source est listée en fin de dossier et datée, pour que vous puissiez juger de sa fraîcheur plutôt que me croire sur parole.",
       "body2": "La deuxième règle est celle qui coûte : un chiffre que je n'ai pas pu retrouver dans sa source d'origine ne part pas en ligne, même s'il circule partout, et même s'il sert mon propos. La troisième est d'exposer les contre-preuves. Une analyse qui ne présente que ce qui l'arrange n'aide personne à décider, et sur ces sujets une décision mal informée se paie pendant des années."
     },
     "author": {
       "title": "Qui écrit ces dossiers ?",
-      "body": "Denis Gosset, architecte d'entreprise et directeur de la publication de Meridian Synergy. J'interviens de l'audit à la réalisation, en passant par l'architecture et la direction de projet, en transverse ou sur un domaine précis. Les arbitrages décrits ici sont ceux que je tiens sur des systèmes en production — dont Waypoint360, une plateforme SaaS que j'ai conçue, développée et que j'exploite."
+      "body": "Denis Gosset, architecte d'entreprise et directeur de la publication de Meridian Synergy. J'interviens de l'audit à la réalisation, en passant par l'architecture et la direction de projet, en transverse ou sur un domaine précis. Les arbitrages décrits ici sont ceux que je tiens sur des systèmes en production, dont Waypoint360, une plateforme SaaS que j'ai conçue, développée et que j'exploite."
     },
     "meta": {
-      "title": "Dossiers — dette technique et IA",
+      "title": "Dossiers : dette technique et IA",
       "description": "Analyses chiffrées et sourcées sur la dette technique, l'IA et la modernisation des systèmes d'information."
     },
     "hero": {
       "badge": "Conseil & Architecture",
       "title": "Dossiers",
-      "desc": "Des analyses de fond sur les décisions qui engagent un système d'information — chiffrées, sourcées, datées."
+      "desc": "Des analyses de fond sur les décisions qui engagent un système d'information : chiffrées, sourcées, datées."
     },
     "intro": "Je publie ici les analyses dont je me sers en mission. Chaque chiffre renvoie à sa source et chaque source est datée : sur des sujets où l'approximation circule vite, c'est le minimum qu'on doive à un décideur qui engage un budget.",
     "badge": "Dossier",
@@ -89,7 +89,7 @@
   },
   "home": {
     "meta": {
-      "title": "Meridian Synergy — Conseil, architecture d'entreprise & drone",
+      "title": "Meridian Synergy : Conseil, architecture d'entreprise & drone",
       "description": "Meridian Synergy : conseil et architecture d'entreprise, opérateur drone certifié DGAC et éditeur de la plateforme SaaS Waypoint360. Du cadrage à la réalisation."
     }
   },
@@ -103,10 +103,10 @@
   },
   "pillars": {
     "title": "Trois métiers, une exigence",
-    "desc": "Chaque pilier répond à un besoin propre — et prouve, ensemble, une capacité à penser puis réaliser.",
+    "desc": "Chaque pilier répond à un besoin propre et, ensemble, ils prouvent une capacité à penser puis réaliser.",
     "conseil": {
       "title": "Conseil & Architecture",
-      "desc": "Architecture d'entreprise, direction et réalisation de projet, management de transition — en transverse ou sur un domaine précis.",
+      "desc": "Architecture d'entreprise, direction et réalisation de projet, management de transition, en transverse ou sur un domaine précis.",
       "cta": "Découvrir le conseil"
     },
     "drones": {
@@ -124,7 +124,7 @@
     "tag": "Opérateurs drone certifiés",
     "titleLine1": "Expertise drone",
     "titleLine2": "pour chaque mission.",
-    "desc": "Télépilotes certifiés DGAC, nous intervenons pour vos inspections thermiques, missions agricoles, surveillances de sites et prises de vue aériennes — avec les équipements les plus performants.",
+    "desc": "Télépilotes certifiés DGAC, nous intervenons pour vos inspections thermiques, missions agricoles, surveillances de sites et prises de vue aériennes, avec les équipements les plus performants.",
     "ctaPrimary": "Nos services",
     "ctaSecondary": "En savoir plus",
     "proof1Title": "Certifié DGAC",
@@ -167,7 +167,7 @@
   "marketplace": {
     "badge": "Waypoint360",
     "title": "Trouvez le bon expert drone pour votre projet",
-    "desc": "Meridian Synergy est référencée sur Waypoint360, la marketplace qui connecte donneurs d'ordre et télépilotes professionnels certifiés. Comparez les profils, les spécialités et les zones d'intervention — partout en France.",
+    "desc": "Meridian Synergy est référencée sur Waypoint360, la marketplace qui connecte donneurs d'ordre et télépilotes professionnels certifiés. Comparez les profils, les spécialités et les zones d'intervention, partout en France.",
     "feature1": "Experts certifiés DGAC et assurés RC professionnelle",
     "feature2": "Toutes les spécialités : inspection, agriculture, vidéo, topographie",
     "feature3": "Devis en ligne, sans intermédiaire",
@@ -176,7 +176,7 @@
   "saas": {
     "badge": "En ligne",
     "title": "Gérez votre activité drone avec Waypoint360",
-    "desc": "Planification de missions, conformité DGAC, gestion de flotte et rapports d'intervention — tout en un.",
+    "desc": "Planification de missions, conformité DGAC, gestion de flotte et rapports d'intervention : tout en un.",
     "feature1": "Planification de vols réglementée",
     "feature2": "Suivi de conformité DGAC",
     "feature3": "Rapports d'intervention automatisés",
@@ -185,7 +185,7 @@
   },
   "about": {
     "meta": {
-      "title": "À propos — Meridian Synergy",
+      "title": "À propos",
       "description": "Meridian Synergy : conseil et architecture d'entreprise, opérateur drone certifié DGAC et éditeur de la plateforme SaaS Waypoint360. Basée sur le secteur de Cosne-sur-Loire (Nièvre)."
     },
     "hero": {
@@ -195,7 +195,7 @@
     },
     "story": {
       "title": "Qui sommes-nous ?",
-      "p1": "Meridian Synergy réunit trois métiers complémentaires autour d'une conviction : penser et réaliser ne doivent pas être séparés. Le conseil et l'architecture d'entreprise en sont le cœur — accompagner les organisations du cadrage à la mise en œuvre, en transverse ou sur un domaine précis, jusqu'au management de transition.",
+      "p1": "Meridian Synergy réunit trois métiers complémentaires autour d'une conviction : penser et réaliser ne doivent pas être séparés. Le conseil et l'architecture d'entreprise en sont le cœur. Il s'agit d'accompagner les organisations du cadrage à la mise en œuvre, en transverse ou sur un domaine précis, jusqu'au management de transition.",
       "p2": "À cette expertise s'ajoutent une activité opérationnelle d'opérateur drone certifié DGAC et l'édition de nos propres produits SaaS, à commencer par Waypoint360. Basés sur le secteur de Cosne-sur-Loire, dans la Nièvre, nous conjuguons ancrage local et exigence technique au service de collectivités, d'industriels et d'entreprises."
     },
     "values": {
@@ -210,44 +210,44 @@
       },
       "v3": {
         "title": "Technologies de pointe",
-        "desc": "Flotte DJI dernière génération — Matrice 4TD et Agras T100 — pour les meilleures performances en inspection thermique, cartographie et épandage."
+        "desc": "Flotte DJI dernière génération (Matrice 4TD et Agras T100) pour les meilleures performances en inspection thermique, cartographie et épandage."
       },
       "v4": {
         "title": "Conformité réglementaire",
-        "desc": "Certifiés A1/A2/A3, CATS (catégorie Spécifique DGAC), certiphyto et certiBiocide — toutes nos opérations respectent le cadre européen et français en vigueur."
+        "desc": "Certifiés A1/A2/A3, CATS (catégorie Spécifique DGAC), certiphyto et certiBiocide : toutes nos opérations respectent le cadre européen et français en vigueur."
       }
     },
     "certs": {
-      "title": "Certifications — activité drone",
+      "title": "Certifications : activité drone",
       "intro": "Ces certifications encadrent notre activité d'opérateur drone (réglementation DGAC et européenne). Le conseil, l'architecture et nos produits SaaS relèvent de compétences distinctes."
     },
     "zone": {
-      "title": "Zone d'intervention — activité drone",
+      "title": "Zone d'intervention : activité drone",
       "intro": "Notre activité d'opérateur drone intervient dans les 7 départements suivants. Le conseil, l'architecture et nos produits SaaS, eux, s'adressent à des clients sans limite géographique."
     },
     "contact": {
       "title": "Parlons de votre projet",
-      "desc": "Une mission à planifier, une question technique, un devis ? Contactez-nous directement — nous répondons en général sous 24 heures.",
+      "desc": "Une mission à planifier, une question technique, un devis ? Contactez-nous directement, nous répondons en général sous 24 heures.",
       "whatsapp": "Écrire sur WhatsApp",
       "email": "Envoyer un e-mail"
     }
   },
   "legalPage": {
     "meta": {
-      "title": "Mentions légales — Meridian Synergy",
+      "title": "Mentions légales",
       "description": "Mentions légales du site meridian-synergy.com : éditeur, hébergement, propriété intellectuelle et données personnelles."
     },
     "title": "Mentions légales"
   },
   "contactPage": {
     "meta": {
-      "title": "Contact — Meridian Synergy",
+      "title": "Contact",
       "description": "Contactez Meridian Synergy pour planifier une mission drone, obtenir un devis ou poser une question technique. Réponse sous 24 h."
     },
     "hero": {
       "badge": "Parlons-nous",
       "title": "Contactez-nous",
-      "subtitle": "Une mission de conseil à cadrer, une intervention drone à planifier, une question sur Waypoint360 ? Écrivez-nous — nous répondons en général sous 24 heures."
+      "subtitle": "Une mission de conseil à cadrer, une intervention drone à planifier, une question sur Waypoint360 ? Écrivez-nous, nous répondons en général sous 24 heures."
     },
     "direct": {
       "title": "Contact direct",
@@ -278,7 +278,7 @@
   },
   "tarifsPage": {
     "meta": {
-      "title": "Tarifs — Meridian Synergy",
+      "title": "Tarifs",
       "description": "Découvrez la tarification transparente de Meridian Synergy : 3 mois d'essai gratuits, puis 10 €/mois par société + 5 €/mois par utilisateur actif."
     },
     "hero": {
@@ -287,7 +287,7 @@
       "desc": "Un forfait fixe par société et un tarif par siège, sans engagement. Essayez gratuitement pendant 3 mois."
     },
     "trial": {
-      "badge": "Période d'essai gratuite — 3 mois",
+      "badge": "Période d'essai gratuite : 3 mois",
       "desc": "Accès complet à toutes les fonctionnalités pendant 3 mois, sans carte bancaire requise."
     },
     "plans": {
@@ -296,7 +296,7 @@
       "essential": {
         "name": "Essentiel",
         "desc": "Le forfait de base, par société, quelle que soit sa taille.",
-        "note": "Forfait fixe — indépendant du nombre d'utilisateurs",
+        "note": "Forfait fixe, indépendant du nombre d'utilisateurs",
         "f1": "Gestion de la flotte de drones",
         "f2": "Planification de missions",
         "f3": "Gestion des documents réglementaires DGAC",
@@ -313,7 +313,7 @@
       }
     },
     "example": {
-      "title": "Exemple — société avec 3 utilisateurs actifs",
+      "title": "Exemple : société avec 3 utilisateurs actifs",
       "base": "Forfait Essentiel",
       "seats": "3 sièges × 5 €",
       "total": "Total HT",
@@ -346,7 +346,7 @@
   },
   "cguPage": {
     "meta": {
-      "title": "Conditions Générales d'Utilisation — Meridian Synergy",
+      "title": "Conditions Générales d'Utilisation",
       "description": "Conditions Générales d'Utilisation de la plateforme SaaS Meridian Synergy pour télépilotes et sociétés opératrices de drones."
     },
     "title": "Conditions Générales d'Utilisation",
@@ -380,7 +380,7 @@
     },
     "s5": {
       "title": "Données personnelles (RGPD)",
-      "p1": "L'Éditeur traite les données personnelles des Utilisateurs en qualité de responsable de traitement, conformément au Règlement Général sur la Protection des Données (RGPD — UE 2016/679) et à la loi Informatique et Libertés modifiée.",
+      "p1": "L'Éditeur traite les données personnelles des Utilisateurs en qualité de responsable de traitement, conformément au Règlement Général sur la Protection des Données (RGPD, UE 2016/679) et à la loi Informatique et Libertés modifiée.",
       "p2": "Les données collectées (nom, prénom, adresse e-mail professionnelle, données de vol, informations sur les drones) sont hébergées au sein de l'Union européenne via la solution Supabase (hébergement AWS eu-west-3, Paris). Elles ne sont pas cédées à des tiers à des fins commerciales.",
       "p3": "Conformément au RGPD, l'Utilisateur dispose d'un droit d'accès, de rectification, d'effacement, de portabilité et d'opposition au traitement de ses données, exerçable à l'adresse legal{'@'}meridian-synergy.com."
     },
@@ -411,7 +411,7 @@
   },
   "cgvPage": {
     "meta": {
-      "title": "Conditions Générales de Vente — Meridian Synergy",
+      "title": "Conditions Générales de Vente",
       "description": "Conditions Générales de Vente de l'abonnement SaaS Meridian Synergy : tarification, essai gratuit, facturation, résiliation et droit applicable."
     },
     "title": "Conditions Générales de Vente",
@@ -423,8 +423,8 @@
     "s2": {
       "title": "Tarification",
       "p1": "L'accès au Service est facturé sur la base de deux composantes cumulatives, exprimées en HT :",
-      "item1": "Forfait Essentiel : 10 € HT / mois / société — couvre l'accès de base à la plateforme, indépendamment du nombre d'utilisateurs",
-      "item2": "Tarif par siège : 5 € HT / mois / utilisateur actif — un utilisateur est considéré actif s'il a effectué au moins une action dans le mois calendaire",
+      "item1": "Forfait Essentiel : 10 € HT / mois / société. Il couvre l'accès de base à la plateforme, indépendamment du nombre d'utilisateurs",
+      "item2": "Tarif par siège : 5 € HT / mois / utilisateur actif. Un utilisateur est considéré actif s'il a effectué au moins une action dans le mois calendaire",
       "p2": "Les tarifs sont susceptibles d'évoluer. Toute modification tarifaire est communiquée aux clients par e-mail avec un préavis minimum de 30 jours avant l'entrée en vigueur."
     },
     "s3": {
@@ -474,15 +474,15 @@
       "link": "Lire les dossiers"
     },
     "meta": {
-      "title": "Conseil & Architecture d'entreprise — Meridian Synergy",
+      "title": "Conseil & Architecture d'entreprise",
       "description": "Architecture d'entreprise, direction et réalisation de projet, management de transition. Un architecte engagé du cadrage à la mise en œuvre, en transverse ou sur un domaine précis."
     },
     "hero": {
       "badge": "Conseil & Architecture",
       "title": "De l'audit à la réalisation",
-      "desc": "Un architecte d'entreprise engagé de bout en bout — en transverse ou sur un domaine précis, jusqu'au management de transition."
+      "desc": "Un architecte d'entreprise engagé de bout en bout, en transverse ou sur un domaine précis, jusqu'au management de transition."
     },
-    "intro": "Concevoir un système d'information cohérent ne vaut que s'il se traduit sur le terrain. Le conseil et l'architecture, je les porte personnellement : vous avez un interlocuteur unique, responsable du cadrage à la trajectoire. Quand vient la réalisation, je constitue et pilote une équipe de freelances qualifiés — la même exigence, avec la capacité de livrer.",
+    "intro": "Concevoir un système d'information cohérent ne vaut que s'il se traduit sur le terrain. Le conseil et l'architecture, je les porte personnellement : vous avez un interlocuteur unique, responsable du cadrage à la trajectoire. Quand vient la réalisation, je constitue et pilote une équipe de freelances qualifiés : la même exigence, avec la capacité de livrer.",
     "modes": {
       "title": "Deux façons d'intervenir",
       "transverse": {
@@ -491,7 +491,7 @@
       },
       "domaine": {
         "title": "Sur un domaine précis",
-        "desc": "J'interviens sur un périmètre défini — une refonte applicative, une brique d'urbanisation, un choix structurant. Un apport court et cadré, sans mobiliser une transformation entière."
+        "desc": "J'interviens sur un périmètre défini : une refonte applicative, une brique d'urbanisation, un choix structurant. Un apport court et cadré, sans mobiliser une transformation entière."
       }
     },
     "transition": {
@@ -525,7 +525,7 @@
     },
     "cta": {
       "title": "Parlons de votre contexte",
-      "desc": "Une mission à cadrer, une architecture à poser, un projet à piloter ou à réaliser ? Décrivez-moi votre contexte — je vous réponds rapidement.",
+      "desc": "Une mission à cadrer, une architecture à poser, un projet à piloter ou à réaliser ? Décrivez-moi votre contexte, je vous réponds rapidement.",
       "btn": "Nous contacter"
     },
     "aiContext": {
@@ -544,7 +544,7 @@
       "title": "Nos produits SaaS",
       "desc": "Meridian Synergy conçoit, développe et opère ses propres produits : Waypoint360 pour les opérateurs de drones, Kom360 pour le community management avec l'IA."
     },
-    "intro": "Waypoint360 est notre plateforme SaaS pour les opérateurs de drones professionnels. Nous l'avons conçue, développée et nous l'opérons en interne — c'est la démonstration concrète de notre capacité à réaliser un produit, du cadrage jusqu'à la production.",
+    "intro": "Waypoint360 est notre plateforme SaaS pour les opérateurs de drones professionnels. Nous l'avons conçue, développée et nous l'opérons en interne. C'est la démonstration concrète de notre capacité à réaliser un produit, du cadrage jusqu'à la production.",
     "highlights": {
       "h1": {
         "title": "Conçu en interne",
@@ -585,7 +585,7 @@
   },
   "fleetPage": {
     "meta": {
-      "title": "Notre flotte de drones — Meridian Synergy",
+      "title": "Notre flotte de drones",
       "description": "Découvrez les drones DJI de Meridian Synergy : DJI Agras T100 pour l'agriculture et DJI Matrice 4TD pour l'inspection thermique et la surveillance en Bourgogne."
     },
     "hero": {
@@ -601,7 +601,7 @@
   },
   "dronesPage": {
     "meta": {
-      "title": "Activité drone — Opérateur certifié DGAC | Meridian Synergy",
+      "title": "Activité drone : opérateur certifié DGAC",
       "description": "Meridian Synergy, opérateur drone certifié DGAC : audit thermique, agriculture, topographie, inspection d'infrastructure et prises de vue aériennes en Bourgogne."
     },
     "hero": {
@@ -639,7 +639,7 @@
   },
   "useCasesPage": {
     "meta": {
-      "title": "Cas d'usage — Applications drone terrain | Meridian Synergy",
+      "title": "Cas d'usage : applications drone terrain",
       "description": "Découvrez des applications concrètes du drone professionnel : semis, inspection, surveillance et plus."
     },
     "hero": {
@@ -728,7 +728,7 @@
     },
     "surveillanceSites": {
       "title": "Surveillance de sites industriels",
-      "desc": "Surveillance aérienne thermique et visuelle de sites industriels et zones SEVESO par drone — détection d'intrusion."
+      "desc": "Surveillance aérienne thermique et visuelle de sites industriels et zones SEVESO par drone, avec détection d'intrusion."
     },
     "couvertureEvenementielle": {
       "title": "Couverture événementielle par drone",
@@ -737,13 +737,13 @@
   },
   "servicesPage": {
     "meta": {
-      "title": "Nos services drone — Meridian Synergy",
+      "title": "Nos services drone",
       "description": "Audit thermique, agriculture, vidéo, sécurité, topographie, inspection : nos télépilotes certifiés interviennent dans tous les secteurs exigeants."
     },
     "hero": {
       "badge": "Expertise drone",
       "title": "Nos services",
-      "desc": "Des télépilotes certifiés, des équipements de pointe et une conformité réglementaire irréprochable — pour chaque secteur d'activité."
+      "desc": "Des télépilotes certifiés, des équipements de pointe et une conformité réglementaire irréprochable, pour chaque secteur d'activité."
     },
     "contact": {
       "title": "Vous avez un projet drone ?",

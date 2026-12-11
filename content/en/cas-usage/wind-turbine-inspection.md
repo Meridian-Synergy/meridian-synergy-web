@@ -23,11 +23,11 @@ With blades often exceeding 60 metres in length and nacelles perched 100 metres 
 
 ## Why drones are the new standard in wind turbine inspection
 
-Traditional inspection methods — rope access (IRATA), elevated work platforms, or visual inspection from the ground with binoculars — all have significant limitations. Rope access exposes technicians to serious height risks and requires full turbine shutdown for several days. Elevated platforms require accessible, stable terrain. Ground-level visual inspection lacks the resolution to detect hairline cracks or internal delamination.
+Traditional inspection methods, whether rope access (IRATA), elevated work platforms, or visual inspection from the ground with binoculars, all have significant limitations. Rope access exposes technicians to serious height risks and requires full turbine shutdown for several days. Elevated platforms require accessible, stable terrain. Ground-level visual inspection lacks the resolution to detect hairline cracks or internal delamination.
 
 Drones remove these constraints:
 - **No height access required** for operators
-- **Reduced machine downtime** — only the rotor needs to be stopped, not necessarily the nacelle
+- **Reduced machine downtime**: only the rotor needs to be stopped, not necessarily the nacelle
 - **High-resolution imagery** captured within metres of the blade surface
 - **Exhaustive, geolocated photographic documentation** of every inspection
 
@@ -36,11 +36,11 @@ Drones remove these constraints:
 Visual drone inspection identifies the full range of common wind turbine anomalies:
 
 **On blades:**
-- **Leading edge erosion** — a progressive phenomenon that degrades the aerodynamic profile and reduces energy yield; detectable from the earliest stages at centimetric resolution
-- **Superficial and deep cracks** — on the leading edge, trailing edge or blade body
-- **Lightning strike damage** — cavities, spalling or charring around lightning protection systems
-- **Delamination** — separation of composite layers, often visible as blistering or colour variation
-- **Contamination** — insects, dust, ice creating aerodynamic disruption
+- **Leading edge erosion**: a progressive phenomenon that degrades the aerodynamic profile and reduces energy yield; detectable from the earliest stages at centimetric resolution
+- **Superficial and deep cracks**: on the leading edge, trailing edge or blade body
+- **Lightning strike damage**: cavities, spalling or charring around lightning protection systems
+- **Delamination**: separation of composite layers, often visible as blistering or colour variation
+- **Contamination**: insects, dust, ice creating aerodynamic disruption
 
 **On structures:**
 - Corrosion on flange bolts and metallic tower surfaces
@@ -51,11 +51,11 @@ Visual drone inspection identifies the full range of common wind turbine anomali
 
 A complete inspection of a 2 to 3 MW wind turbine takes half a day:
 
-1. **Safety briefing and coordination** with the operator or maintenance contractor — machine lockout, ground safety perimeter
-2. **Three-blade inspection** — systematic overflight protocol covering both pressure and suction faces, with multiple passes at varying distances (overview + high-resolution close-up)
-3. **Tower and nacelle inspection** — circumferential photographic documentation
-4. **Image processing** — sorting, anomaly annotation, localisation on blade diagram
-5. **Inspection report** — defect classification by severity (from observation to immediate corrective action), follow-up recommendations
+1. **Safety briefing and coordination** with the operator or maintenance contractor: machine lockout, ground safety perimeter
+2. **Three-blade inspection**: systematic overflight protocol covering both pressure and suction faces, with multiple passes at varying distances (overview + high-resolution close-up)
+3. **Tower and nacelle inspection**: circumferential photographic documentation
+4. **Image processing**: sorting, anomaly annotation, localisation on blade diagram
+5. **Inspection report**: defect classification by severity (from observation to immediate corrective action), follow-up recommendations
 
 ## Comparison with traditional methods
 

@@ -1,6 +1,6 @@
 ---
 title: "Inspection de réseaux de chaleur par drone"
-description: "Détectez les fuites et pertes thermiques de vos canalisations de chauffage urbain par thermographie infrarouge aérienne — sans tranchée ni interruption de service."
+description: "Détectez les fuites et pertes thermiques de vos canalisations de chauffage urbain par thermographie infrarouge aérienne, sans tranchée ni interruption de service."
 category: "thermique"
 categoryLabel: "Audit thermique"
 tags:
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Les réseaux de chaleur urbains transportent de l'eau chaude ou de la vapeur sous pression sur plusieurs kilomètres, souvent enterrés sous voiries et espaces verts. Une fuite ou une dégradation de l'isolant d'une canalisation se traduit par des pertes thermiques importantes — de 5 à 15 % de la chaleur produite dans les réseaux mal entretenus — sans qu'elles soient visibles en surface. La thermographie infrarouge aérienne par drone détecte ces anomalies avant qu'elles ne deviennent des ruptures de canalisation.
+Les réseaux de chaleur urbains transportent de l'eau chaude ou de la vapeur sous pression sur plusieurs kilomètres, souvent enterrés sous voiries et espaces verts. Une fuite ou une dégradation de l'isolant d'une canalisation se traduit par des pertes thermiques importantes (de 5 à 15 % de la chaleur produite dans les réseaux mal entretenus) sans qu'elles soient visibles en surface. La thermographie infrarouge aérienne par drone détecte ces anomalies avant qu'elles ne deviennent des ruptures de canalisation.
 
 ## Comment la thermographie détecte les pertes d'un réseau enterré
 
@@ -49,10 +49,10 @@ En cas de baisse de pression inexpliquée ou d'augmentation anormale des consomm
 
 La thermographie aérienne des réseaux enterrés est plus efficace dans certaines conditions :
 
-- **Profondeur de pose** — plus la canalisation est profonde, plus le signal thermique en surface est atténué. La méthode est optimale pour des poses inférieures à 1,5-2 mètres
-- **Nature du sol** — les sols minéraux (bitume, béton) transmettent bien la chaleur ; les sols très humides ou couverts de végétation dense atténuent le signal
-- **Température extérieure** — les conditions hivernales (sol froid) maximisent le différentiel thermique et améliorent la détection
-- **Charge du réseau** — le réseau doit être en charge (eau chaude circulante) au moment du vol
+- **Profondeur de pose** : plus la canalisation est profonde, plus le signal thermique en surface est atténué. La méthode est optimale pour des poses inférieures à 1,5-2 mètres
+- **Nature du sol** : les sols minéraux (bitume, béton) transmettent bien la chaleur ; les sols très humides ou couverts de végétation dense atténuent le signal
+- **Température extérieure** : les conditions hivernales (sol froid) maximisent le différentiel thermique et améliorent la détection
+- **Charge du réseau** : le réseau doit être en charge (eau chaude circulante) au moment du vol
 
 ## Notre approche sur le terrain
 

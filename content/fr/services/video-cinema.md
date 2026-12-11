@@ -1,5 +1,5 @@
 ---
-title: "Prises de vue aériennes par drone — Vidéo 4K et photographie"
+title: "Prises de vue aériennes par drone : vidéo 4K et photographie"
 translationKey: "video-cinema"
 description: "Vidéo aérienne 4K et photographie drone pour événements, immobilier, tourisme et communication institutionnelle en Bourgogne. Nièvre, Côte-d'Or, Saône-et-Loire."
 image: "/images/services/video-cinema.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-Le **DJI Matrice 4TD** offre un triple objectif — grand-angle 24 mm, télé 70 mm et supertélé 168 mm — en 48 mégapixels et vidéo 4K 30 fps. Un outil professionnel qui combine la stabilité d'un drone enterprise et la qualité d'image attendue pour la communication, le tourisme et l'immobilier.
+Le **DJI Matrice 4TD** offre un triple objectif (grand-angle 24 mm, télé 70 mm et supertélé 168 mm) en 48 mégapixels et vidéo 4K 30 fps. Un outil professionnel qui combine la stabilité d'un drone enterprise et la qualité d'image attendue pour la communication, le tourisme et l'immobilier.
 
 ## Pourquoi choisir les prises de vue par drone ?
 
@@ -42,7 +42,7 @@ Présentez vos biens sous leur meilleur angle : vue d'ensemble d'un domaine viti
 Mariages dans des propriétés bourguignonnes, manifestations sportives (cyclosportives, trail), concerts en plein air, foires régionales : le drone capture ce que les caméras au sol ne peuvent pas saisir, en toute discrétion grâce à son niveau sonore réduit.
 
 ### Communication institutionnelle et corporate
-Vues de chantier pour les maîtres d'ouvrage, plans de masse pour les PLU, présentation de sites industriels pour les investisseurs — les prises de vue aériennes professionnelles valorisent vos projets et vos infrastructures.
+Vues de chantier pour les maîtres d'ouvrage, plans de masse pour les PLU, présentation de sites industriels pour les investisseurs : les prises de vue aériennes professionnelles valorisent vos projets et vos infrastructures.
 
 ### Agriculture et viticulture
 Survol de domaines viticoles pour supports marketing, documentation de l'avancement des travaux de plantation ou de rénovation de chai, vidéos de présentation pour les cavistes et la restauration.
@@ -58,7 +58,7 @@ Survol de domaines viticoles pour supports marketing, documentation de l'avancem
 
 ## Quand intervenir ?
 
-- **Heure dorée** (lever et coucher de soleil) pour des images chaleureuses et contrastées — privilégiée pour la viticulture et le patrimoine
+- **Heure dorée** (lever et coucher de soleil) pour des images chaleureuses et contrastées, privilégiée pour la viticulture et le patrimoine
 - **Printemps et automne** pour la Bourgogne : végétation en couleurs, vignes en fleurs ou en feuillage automnal
 - **Planification météo systématique** : nous consultons les prévisions jusqu'à 48 h avant et reportons si les conditions ne sont pas optimales
 - **Événements** : présence calée sur le programme, déploiement discret en moins de 15 minutes

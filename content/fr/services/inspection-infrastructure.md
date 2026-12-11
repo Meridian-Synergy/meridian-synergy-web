@@ -1,5 +1,5 @@
 ---
-title: "Inspection d'infrastructure par drone — Ponts, pylônes et ouvrages d'art"
+title: "Inspection d'infrastructure par drone : ponts, pylônes et ouvrages d'art"
 translationKey: "infrastructure-inspection"
 description: "Inspection aérienne d'infrastructures par drone en Bourgogne : ponts, pylônes, éoliennes, châteaux d'eau. Caméra thermique et zoom 168 mm. Nièvre et départements voisins."
 image: "/images/services/inspection-infrastructure.jpg"
@@ -33,7 +33,7 @@ L'inspection visuelle et thermique par drone présente des avantages décisifs s
 ## Applications concrètes
 
 ### Ponts et ouvrages hydrauliques
-La Nièvre est traversée par la Loire et l'Allier, et bordée par le Canal de Bourgogne et le Canal du Nivernais. Piles, tabliers, joints de dilatation, dispositifs de retenue — le drone inspecte les parties immergées ou difficiles d'accès depuis les berges, en partenariat avec les gestionnaires (Département, VNF, Communes).
+La Nièvre est traversée par la Loire et l'Allier, et bordée par le Canal de Bourgogne et le Canal du Nivernais. Piles, tabliers, joints de dilatation, dispositifs de retenue : le drone inspecte les parties immergées ou difficiles d'accès depuis les berges, en partenariat avec les gestionnaires (Département, VNF, Communes).
 
 ### Châteaux d'eau et réservoirs
 Détection de fissures, de décollements d'enduit, de corrosion des ancrages et de défauts d'étanchéité sur les cuves et les pieds de support. La thermique révèle les zones d'humidité avant toute infiltration visible.
@@ -62,9 +62,9 @@ Les communes rurales de Bourgogne et Nièvre disposent d'un patrimoine religieux
 ## Quand intervenir ?
 
 - **Maintenance préventive annuelle** : programmez l'inspection au printemps, après l'hiver et avant la saison estivale
-- **Après événements climatiques** : tempête, gel/dégel, inondation, chute de grêle — pour évaluer rapidement les dommages et prioriser les interventions
+- **Après événements climatiques** : tempête, gel/dégel, inondation, chute de grêle, pour évaluer rapidement les dommages et prioriser les interventions
 - **Avant travaux de rénovation** : l'inspection drone établit un état des lieux précis qui guide le chiffrage des travaux
-- **Conditions météo** : vent inférieur à 10 m/s, visibilité suffisante — le drone IP55 supporte une légère pluie fine
+- **Conditions météo** : vent inférieur à 10 m/s, visibilité suffisante. Le drone IP55 supporte une légère pluie fine
 
 ## Zone d'intervention
 

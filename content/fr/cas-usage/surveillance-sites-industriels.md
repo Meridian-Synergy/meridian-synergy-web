@@ -1,6 +1,6 @@
 ---
 title: "Surveillance de sites industriels par drone"
-description: "Surveillance aérienne thermique et visuelle de sites industriels, zones SEVESO et périmètres de sécurité par drone — détection d'intrusion, contrôle d'accès et monitoring continu."
+description: "Surveillance aérienne thermique et visuelle de sites industriels, zones SEVESO et périmètres de sécurité par drone : détection d'intrusion, contrôle d'accès et monitoring continu."
 category: "securite"
 categoryLabel: "Sécurité & Surveillance"
 tags:
@@ -19,16 +19,16 @@ seo:
 publishedAt: "2026-05-07"
 ---
 
-Les sites industriels à risque — sites Seveso, plateformes chimiques, centrales de production d'énergie, grandes installations logistiques — ont des besoins de sécurité spécifiques que les systèmes fixes (caméras CCTV, rondes de gardiennage) couvrent imparfaitement. Le drone complète ces dispositifs en offrant une capacité de surveillance mobile, réactive et thermique : il patrouille les périmètres, inspecte les zones inaccessibles depuis le sol et détecte les intrusions ou les anomalies de process en temps réel.
+Les sites industriels à risque (sites Seveso, plateformes chimiques, centrales de production d'énergie, grandes installations logistiques) ont des besoins de sécurité spécifiques que les systèmes fixes (caméras CCTV, rondes de gardiennage) couvrent imparfaitement. Le drone complète ces dispositifs en offrant une capacité de surveillance mobile, réactive et thermique : il patrouille les périmètres, inspecte les zones inaccessibles depuis le sol et détecte les intrusions ou les anomalies de process en temps réel.
 
 ## Les enjeux de sécurité spécifiques aux sites industriels
 
 Les sites industriels présentent plusieurs caractéristiques qui compliquent leur surveillance :
 
-- **Grands périmètres** — les grandes plateformes industrielles s'étendent sur plusieurs dizaines d'hectares, rendant la surveillance périmétrique exhaustive par gardiennage au sol très coûteuse
-- **Zones à accès restreint** — certaines zones (réservoirs, zones process, stockages) sont inaccessibles aux équipes de sécurité sans procédures spécifiques
-- **Risques de malveillance ou d'intrusion** — vols de matériaux, sabotages, accès non autorisés aux zones à risque
-- **Détection d'anomalies de process** — fuites de vapeur, surchauffes, départs de feu en extérieur
+- **Grands périmètres** : les grandes plateformes industrielles s'étendent sur plusieurs dizaines d'hectares, rendant la surveillance périmétrique exhaustive par gardiennage au sol très coûteuse
+- **Zones à accès restreint** : certaines zones (réservoirs, zones process, stockages) sont inaccessibles aux équipes de sécurité sans procédures spécifiques
+- **Risques de malveillance ou d'intrusion** : vols de matériaux, sabotages, accès non autorisés aux zones à risque
+- **Détection d'anomalies de process** : fuites de vapeur, surchauffes, départs de feu en extérieur
 
 ## Ce que le drone apporte à la sécurité industrielle
 

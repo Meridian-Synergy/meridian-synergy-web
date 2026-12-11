@@ -78,7 +78,7 @@ useSeoMeta({
               exclusivement pour répondre à votre demande et ne sont pas transmises à des tiers.
             </p>
             <p>
-              Conformément au Règlement Général sur la Protection des Données (RGPD — UE 2016/679) et à la loi Informatique
+              Conformément au Règlement Général sur la Protection des Données (RGPD, UE 2016/679) et à la loi Informatique
               et Libertés, vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Pour exercer
               ce droit, contactez-nous à l'adresse :
               <a href="mailto:contact@meridian-synergy.com">contact@meridian-synergy.com</a>.

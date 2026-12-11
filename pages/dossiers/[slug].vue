@@ -148,7 +148,7 @@ const relatedDossiers = computed(() => {
             <ol class="sources-list">
               <li v-for="source in page.sources" :key="source.url" class="sources-item">
                 <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.label }}</a>
-                <span v-if="source.date" class="sources-date">— {{ source.date }}</span>
+                <span v-if="source.date" class="sources-date">, {{ source.date }}</span>
               </li>
             </ol>
           </section>

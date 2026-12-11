@@ -23,7 +23,7 @@ Les ponts et ouvrages d'art font l'objet d'une surveillance réglementaire stric
 
 ## Les obligations réglementaires d'inspection
 
-En France, la gestion des ouvrages d'art est encadrée par les Instructions Techniques pour la Surveillance et l'Entretien des Ouvrages d'Art (ITSEOA). Elles imposent aux gestionnaires d'ouvrages — État, départements, communes, concessionnaires autoroutiers — un programme de surveillance incluant des Inspections Visuelles Initiales (IVI), des Inspections Détaillées (ID) et des Inspections Détaillées Périodiques (IDP).
+En France, la gestion des ouvrages d'art est encadrée par les Instructions Techniques pour la Surveillance et l'Entretien des Ouvrages d'Art (ITSEOA). Elles imposent aux gestionnaires d'ouvrages (État, départements, communes, concessionnaires autoroutiers) un programme de surveillance incluant des Inspections Visuelles Initiales (IVI), des Inspections Détaillées (ID) et des Inspections Détaillées Périodiques (IDP).
 
 L'IDP est l'inspection la plus approfondie : elle vise à examiner physiquement l'intégralité de l'ouvrage, notamment les parties en sous-face, les piles, les culées et les joints de dilatation. C'est précisément là que le drone apporte la plus grande valeur.
 
@@ -31,13 +31,13 @@ L'IDP est l'inspection la plus approfondie : elle vise à examiner physiquement 
 
 ### Tablier et sous-face
 
-La sous-face du tablier est la zone la plus difficile d'accès pour les inspecteurs — et souvent la plus critique, car exposée aux infiltrations d'eau et aux cycles gel-dégel. Le drone y détecte :
+La sous-face du tablier est la zone la plus difficile d'accès pour les inspecteurs, et souvent la plus critique, car exposée aux infiltrations d'eau et aux cycles gel-dégel. Le drone y détecte :
 
-- **Fissures** — longitudinales, transversales ou en réseau, classifiées selon leur ouverture
-- **Carbonatation** — visible par les traces de carbonatation en façade sous le tablier, précurseur de la corrosion des armatures
-- **Décollement d'enrobé** — zones d'écaillage sur les longrines et les encorbellements
-- **Corrosion des armatures apparentes** — auréoles de rouille signe de corrosion active
-- **État des joints de dilatation** — dégradations, colmatage, bourrelet endommagé
+- **Fissures** : longitudinales, transversales ou en réseau, classifiées selon leur ouverture
+- **Carbonatation** : visible par les traces de carbonatation en façade sous le tablier, précurseur de la corrosion des armatures
+- **Décollement d'enrobé** : zones d'écaillage sur les longrines et les encorbellements
+- **Corrosion des armatures apparentes** : auréoles de rouille signe de corrosion active
+- **État des joints de dilatation** : dégradations, colmatage, bourrelet endommagé
 
 ### Piles et culées
 

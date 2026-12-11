@@ -1,5 +1,5 @@
 ---
-title: "Surveillance par drone — Sécurité thermique de jour et de nuit"
+title: "Surveillance par drone : sécurité thermique de jour et de nuit"
 translationKey: "security-surveillance"
 description: "Surveillance aérienne thermique et visuelle pour événements, sites industriels et espaces naturels en Bourgogne. Certifié CATS, disponible en Nièvre et départements voisins."
 image: "/images/services/securite-surveillance.jpg"
@@ -19,7 +19,7 @@ seo:
 publishedAt: "2026-05-06"
 ---
 
-Le **DJI Matrice 4TD** combine caméra thermique infrarouge et triple optique visible pour assurer une surveillance efficace de jour comme de nuit. Notre certification **CATS** (catégorie Spécifique DGAC) nous autorise les opérations hors vue directe et en conditions dégradées — indispensable pour les missions de sécurité professionnelles.
+Le **DJI Matrice 4TD** combine caméra thermique infrarouge et triple optique visible pour assurer une surveillance efficace de jour comme de nuit. Notre certification **CATS** (catégorie Spécifique DGAC) nous autorise les opérations hors vue directe et en conditions dégradées, indispensables pour les missions de sécurité professionnelles.
 
 ## Pourquoi le drone pour la sécurité et la surveillance ?
 
@@ -39,7 +39,7 @@ Surveillance des flux de personnes lors de concerts, marchés de Noël, manifest
 Rondes périmétriques automatisées sur entrepôts, hangars, élevages, silos. Détection d'intrusions, de départs de feu ou de vandalisme en temps réel. Particulièrement adapté aux grands domaines agricoles ou viticoles de la région pendant les récoltes.
 
 ### Recherche de personnes
-En lien avec les autorités locales (gendarmerie, SDIS), le drone thermique localise rapidement une personne disparue dans un bois, un champ de maïs ou un secteur difficile d'accès — là où les recherches au sol peuvent prendre des heures. Le Morvan et les forêts de Nièvre font de cette mission un besoin récurrent.
+En lien avec les autorités locales (gendarmerie, SDIS), le drone thermique localise rapidement une personne disparue dans un bois, un champ de maïs ou un secteur difficile d'accès, là où les recherches au sol peuvent prendre des heures. Le Morvan et les forêts de Nièvre font de cette mission un besoin récurrent.
 
 ### Surveillance environnementale et anti-braconnage
 Suivi de zones sensibles (zones Natura 2000, retenues d'eau, forêts domaniales), détection d'infractions (dépôts sauvages, braconnage) en coordination avec les gardes-chasse et les agents de l'OFB. La thermique permet de détecter les véhicules ou individus même sous couvert végétal.

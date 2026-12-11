@@ -15,19 +15,19 @@ seo:
     - "unsupported systems security risk"
     - "NIS2 obsolescence"
 sources:
-  - label: "ANSSI / CERT-FR — Panorama de la cybermenace 2025"
+  - label: "ANSSI / CERT-FR: Panorama de la cybermenace 2025"
     url: "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf"
     date: "2026"
-  - label: "Verizon — 2026 Data Breach Investigations Report"
+  - label: "Verizon: 2026 Data Breach Investigations Report"
     url: "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds"
     date: "2026"
-  - label: "Microsoft — Windows 10 support has ended on October 14, 2025"
+  - label: "Microsoft: Windows 10 support has ended on October 14, 2025"
     url: "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"
     date: "2025"
-  - label: "ANSSI — Cartographie du système d'information, guide d'élaboration en cinq étapes"
+  - label: "ANSSI: Cartographie du système d'information, guide d'élaboration en cinq étapes"
     url: "https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf"
     date: "2018"
-  - label: "MITRE ATT&CK — Campaign C0062"
+  - label: "MITRE ATT&CK: Campaign C0062"
     url: "https://attack.mitre.org/campaigns/C0062/"
     date: "2025"
 ---
@@ -37,7 +37,7 @@ application past end of support runs exactly as it did the day before. It keeps 
 the expected service, without slowdown, without an error message, sometimes for years.
 
 That is precisely what makes it hard to fund. There is no incident to show, so no urgency
-to invoke — until the day there is one, and it is too late to choose your own timetable.
+to invoke, until the day there is one, and it is too late to choose your own timetable.
 
 ## What exactly is IT obsolescence?
 
@@ -46,10 +46,10 @@ flaws**. The software does not degrade; the world around it keeps moving.
 
 Three states are worth separating, and they are routinely confused:
 
-- **Supported** — the vendor publishes security fixes. The only healthy situation.
-- **Extended support** — the vendor publishes critical fixes only, usually for a fee and
+- **Supported**: the vendor publishes security fixes. The only healthy situation.
+- **Extended support**: the vendor publishes critical fixes only, usually for a fee and
   for a bounded period. That is bought time, not a solution.
-- **Out of support** — no more fixes. Every vulnerability published from then on stays
+- **Out of support**: no more fixes. Every vulnerability published from then on stays
   open permanently.
 
 Moving from the first state to the third is a **date known well in advance**, often years.
@@ -62,7 +62,7 @@ Because attackers changed their entry point.
 
 For the **first time in the report's nineteen-year history**, the 2026 edition of
 Verizon's *Data Breach Investigations Report* ranks **vulnerability exploitation as the
-leading initial access vector, at 31 % of breaches** — ahead of stolen credentials, which
+leading initial access vector, at 31 % of breaches**, ahead of stolen credentials, which
 had dominated until then. The same report notes that AI on the attacker's side is
 shrinking the defence window "from months to mere hours".
 
@@ -121,7 +121,7 @@ In four moves, none of them technical to begin with.
 4. **Decommission.** A migration that leaves the old system running "just in case" has
    solved nothing: it has doubled the attack surface. Switching off is part of the batch.
 
-The first two steps are high-volume, repetitive and verifiable — exactly the work profile
+The first two steps are high-volume, repetitive and verifiable: exactly the work profile
 where AI assistance collapses the unit cost, and the reason an obsolescence plan has
 become fundable when it was not three years ago.
 

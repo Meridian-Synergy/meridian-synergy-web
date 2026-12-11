@@ -1,5 +1,5 @@
 ---
-title: "DJI Agras T100 — High-Capacity Agricultural Spraying Drone"
+title: "DJI Agras T100: High-Capacity Agricultural Spraying Drone"
 description: "The DJI Agras T100 is our agricultural drone for large-scale phytosanitary spraying and fertilisation. 100 L tank, 30–40 L/min flow rate. Vineyards and arable crops in Burgundy."
 manufacturer: "DJI"
 model: "Agras T100"
@@ -19,7 +19,7 @@ The **DJI Agras T100** is the industry benchmark for high-volume agricultural dr
 
 ## Why the T100 for large farming operations?
 
-The DJI Agras T100 is not a repurposed consumer drone — it is an industrial machine engineered for thousands of hectares per season:
+The DJI Agras T100 is not a repurposed consumer drone: it is an industrial machine engineered for thousands of hectares per season:
 
 - **100-litre tank**: the largest payload available in the agricultural drone market
 - **30–40 L/min flow rate** depending on nozzle configuration (2 or 4 nozzles)
@@ -36,10 +36,10 @@ Hillside vineyards have slopes and row spacings that make tractor passes difficu
 For cereal farms in Nièvre, Cher and Yonne, the T100 carries out fungicide, herbicide and insecticide treatments when plots are waterlogged or crops are too tall for a ground sprayer.
 
 ### Biocontrol applications
-Thanks to our **certiBiocide** accreditation, we work with biocontrol products (Bacillus thuringiensis, trichogrammes, sex pheromone confusion systems) — solutions compatible with organic and HVE specifications, applied with the same precision as conventional products.
+Thanks to our **certiBiocide** accreditation, we work with biocontrol products (Bacillus thuringiensis, trichogrammes, sex pheromone confusion systems), solutions compatible with organic and HVE specifications, applied with the same precision as conventional products.
 
 ### Fertilisation and seeding
-The T100 also accepts a hopper for spreading granular fertiliser or cover crop seed — a fast solution for post-harvest interventions on large areas.
+The T100 also accepts a hopper for spreading granular fertiliser or cover crop seed, a fast solution for post-harvest interventions on large areas.
 
 ## Operating conditions
 

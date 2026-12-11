@@ -23,11 +23,11 @@ Avec des pales dépassant souvent 60 mètres de long et des nacelles perchées �
 
 ## Pourquoi l'inspection par drone s'impose dans l'éolien
 
-Les méthodes traditionnelles d'inspection — accès en corde (IRATA), nacelles élévatrices ou inspection depuis le sol aux jumelles — présentent toutes des limites importantes. L'accès en corde expose les techniciens à des risques en hauteur et nécessite l'arrêt complet de l'aérogénérateur pendant plusieurs jours. Les nacelles élévatrices imposent un terrain accessible et stable. L'inspection visuelle depuis le sol manque de résolution pour détecter les fissures fines ou le délaminage interne.
+Les méthodes traditionnelles d'inspection (accès en corde IRATA, nacelles élévatrices ou inspection depuis le sol aux jumelles) présentent toutes des limites importantes. L'accès en corde expose les techniciens à des risques en hauteur et nécessite l'arrêt complet de l'aérogénérateur pendant plusieurs jours. Les nacelles élévatrices imposent un terrain accessible et stable. L'inspection visuelle depuis le sol manque de résolution pour détecter les fissures fines ou le délaminage interne.
 
 Le drone supprime ces contraintes :
 - **Aucun accès en hauteur** pour les opérateurs
-- **Machine à l'arrêt réduit** — seul le rotor est immobilisé, pas nécessairement la nacelle
+- **Machine à l'arrêt réduit** : seul le rotor est immobilisé, pas nécessairement la nacelle
 - **Images haute résolution** à quelques mètres de la surface des pales
 - **Documentation photographique exhaustive** et géolocalisée
 
@@ -36,11 +36,11 @@ Le drone supprime ces contraintes :
 L'inspection visuelle par drone permet d'identifier l'ensemble des anomalies courantes sur les éoliennes :
 
 **Sur les pales :**
-- **Érosion du bord d'attaque** — phénomène progressif qui dégrade le profil aérodynamique et réduit le rendement ; visible dès les premiers stades avec une résolution centimétrique
-- **Fissures superficielles et profondes** — sur le bord d'attaque, de fuite ou le corps de pale
-- **Impacts de foudre** — cavités, éclats ou zones carbonisées autour des systèmes de protection
-- **Délaminage** — séparation des couches de composite, souvent visible par des boursouflures ou variations de teinte
-- **Contamination** — insectes, poussière, givre créant des perturbations aérodynamiques
+- **Érosion du bord d'attaque** : phénomène progressif qui dégrade le profil aérodynamique et réduit le rendement ; visible dès les premiers stades avec une résolution centimétrique
+- **Fissures superficielles et profondes** : sur le bord d'attaque, de fuite ou le corps de pale
+- **Impacts de foudre** : cavités, éclats ou zones carbonisées autour des systèmes de protection
+- **Délaminage** : séparation des couches de composite, souvent visible par des boursouflures ou variations de teinte
+- **Contamination** : insectes, poussière, givre créant des perturbations aérodynamiques
 
 **Sur les structures :**
 - Corrosion sur les boulons de bride et les surfaces métalliques du mât
@@ -51,11 +51,11 @@ L'inspection visuelle par drone permet d'identifier l'ensemble des anomalies cou
 
 Une inspection complète d'une éolienne de 2 à 3 MW se déroule en une demi-journée :
 
-1. **Briefing sécurité et coordination** avec l'exploitant ou son sous-traitant — consignation de la machine, périmètre de sécurité au sol
-2. **Inspection des trois pales** — protocole de survol systématique face intrados et extrados, avec plusieurs passes à différentes distances (vue d'ensemble + vue rapprochée haute résolution)
-3. **Inspection du mât et de la nacelle** — documentation photographique circulaire
-4. **Traitement des images** — tri, annotation des anomalies, géolocalisation sur schéma de la pale
-5. **Rapport d'inspection** — classement des défauts par sévérité (de l'observation à l'action corrective immédiate), recommandations de suivi
+1. **Briefing sécurité et coordination** avec l'exploitant ou son sous-traitant : consignation de la machine, périmètre de sécurité au sol
+2. **Inspection des trois pales** : protocole de survol systématique face intrados et extrados, avec plusieurs passes à différentes distances (vue d'ensemble + vue rapprochée haute résolution)
+3. **Inspection du mât et de la nacelle** : documentation photographique circulaire
+4. **Traitement des images** : tri, annotation des anomalies, géolocalisation sur schéma de la pale
+5. **Rapport d'inspection** : classement des défauts par sévérité (de l'observation à l'action corrective immédiate), recommandations de suivi
 
 ## Comparatif avec les méthodes traditionnelles
 

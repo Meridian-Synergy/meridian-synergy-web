@@ -61,7 +61,7 @@ watch(() => route.path, () => { isOpen.value = false; openGroup.value = null })
 <template>
   <header class="header">
     <div class="header-inner">
-      <NuxtLink :to="localePath('/')" class="logo" :aria-label="$t('nav.home', 'Meridian Synergy — Accueil')">
+      <NuxtLink :to="localePath('/')" class="logo" :aria-label="$t('nav.home', 'Meridian Synergy, accueil')">
         <MsLogo variant="icon" color="navy" :width="28" />
         <span class="logo-name">Meridian Synergy</span>
       </NuxtLink>
