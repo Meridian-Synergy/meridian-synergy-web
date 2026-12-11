@@ -19,7 +19,11 @@
     "useCases": "Cas d'usage",
     "pricing": "Tarifs",
     "terms": "CGU",
-    "termsSale": "CGV"
+    "termsSale": "CGV",
+    "waypoint360": "Waypoint360",
+    "kom360": "Kom360",
+    "productBuilder": "Product Builder",
+    "enterpriseContext": "Contexte d'entreprise pour l'IA"
   },
   "dossiersPage": {
     "about": {
@@ -112,7 +116,7 @@
     },
     "produits": {
       "title": "Produits",
-      "desc": "Waypoint360, notre plateforme SaaS pour opérateurs de drones — conçue, développée et opérée en interne.",
+      "desc": "Waypoint360 et Kom360, nos produits SaaS conçus, développés et opérés en interne. Et le vôtre, avec Product Builder.",
       "cta": "Découvrir nos produits"
     }
   },
@@ -516,24 +520,29 @@
     },
     "proof": {
       "title": "Jusqu'à la mise en œuvre",
-      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : Waypoint360, notre plateforme SaaS conçue, développée et opérée en interne, en est la démonstration.",
-      "link": "Voir Waypoint360"
+      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : Waypoint360 et Kom360, nos deux SaaS conçus, développés et opérés en interne, en sont la démonstration.",
+      "link": "Découvrir Product Builder"
     },
     "cta": {
       "title": "Parlons de votre contexte",
       "desc": "Une mission à cadrer, une architecture à poser, un projet à piloter ou à réaliser ? Décrivez-moi votre contexte — je vous réponds rapidement.",
       "btn": "Nous contacter"
+    },
+    "aiContext": {
+      "title": "Le contexte d'entreprise pour l'IA",
+      "desc": "Vos agents IA n'agissent juste que s'ils connaissent vos règles et vos décisions. Je conçois et gouverne ce contexte comme une brique d'architecture.",
+      "link": "Découvrir la démarche"
     }
   },
   "productsPage": {
     "meta": {
-      "title": "Produits — Waypoint360 | Meridian Synergy",
-      "description": "Waypoint360, la plateforme SaaS pour opérateurs de drones professionnels, éditée par Meridian Synergy : planification de missions, conformité DGAC, gestion de flotte et rapports d'intervention."
+      "title": "Produits : Waypoint360 et Kom360",
+      "description": "Les produits SaaS édités par Meridian Synergy : Waypoint360 pour les opérateurs de drones, Kom360 pour confier ses réseaux sociaux à l'IA de son choix."
     },
     "hero": {
-      "badge": "Waypoint360",
+      "badge": "Produits",
       "title": "Nos produits SaaS",
-      "desc": "Meridian Synergy conçoit et opère ses propres produits. Le premier, Waypoint360, adresse les opérateurs de drones professionnels."
+      "desc": "Meridian Synergy conçoit, développe et opère ses propres produits : Waypoint360 pour les opérateurs de drones, Kom360 pour le community management avec l'IA."
     },
     "intro": "Waypoint360 est notre plateforme SaaS pour les opérateurs de drones professionnels. Nous l'avons conçue, développée et nous l'opérons en interne — c'est la démonstration concrète de notre capacité à réaliser un produit, du cadrage jusqu'à la production.",
     "highlights": {
@@ -740,6 +749,288 @@
       "title": "Vous avez un projet drone ?",
       "desc": "Nos équipes étudient votre mission et vous proposent une intervention sur mesure.",
       "btn": "Prendre contact"
+    }
+  },
+  "productsHub": {
+    "w360": {
+      "tag": "Opérations de drones",
+      "desc": "La plateforme des télépilotes : conformité EASA, MANEX et SORA, flotte, équipe, missions et carnet de vol. Les clients y trouvent un télépilote professionnel.",
+      "status": "En production"
+    },
+    "kom360": {
+      "tag": "Réseaux sociaux et IA",
+      "desc": "La mémoire du community management, ouverte à l'IA de votre choix : cibles, règles par compte et journal de chaque geste, vérifiés par le serveur.",
+      "status": "Bêta payante"
+    },
+    "link": "Voir la fiche",
+    "builder": {
+      "title": "Votre produit est le prochain ?",
+      "desc": "Ces deux produits, nous les avons cadrés, construits et nous les exploitons. Nous pouvons faire de même avec le vôtre.",
+      "link": "Découvrir Product Builder"
+    }
+  },
+  "waypoint360Page": {
+    "meta": {
+      "title": "Waypoint360, plateforme des télépilotes",
+      "description": "Waypoint360, éditée par Meridian Synergy : conformité EASA, MANEX, SORA, gestion de flotte, missions et carnet de vol pour les télépilotes professionnels."
+    },
+    "hero": {
+      "badge": "Waypoint360",
+      "title": "La plateforme 360 des télépilotes de drones",
+      "desc": "Trouver un télépilote, gérer sa flotte, déclarer ses vols. Conçue, développée et opérée par Meridian Synergy."
+    },
+    "intro": "Waypoint360 est notre plateforme SaaS pour les opérateurs de drones. Nous l'avons conçue, développée et nous l'opérons en interne : c'est la démonstration concrète de notre capacité à réaliser un produit, du cadrage jusqu'à la production.",
+    "audiences": {
+      "title": "Pour qui",
+      "pros": {
+        "title": "Opérateurs professionnels",
+        "desc": "Conformité, flotte, équipe et missions au même endroit, du MANEX à l'analyse SORA."
+      },
+      "public": {
+        "title": "Services publics",
+        "desc": "SDIS, police, gendarmerie, sécurité civile : checklists métier, flotte et batteries, carnet de vols centralisé. Gratuit, après validation du compte."
+      },
+      "clients": {
+        "title": "Donneurs d'ordre",
+        "desc": "Trouver un télépilote professionnel pour une mission, gratuitement et sans engagement."
+      },
+      "hobby": {
+        "title": "Pilotes de loisir",
+        "desc": "Un carnet de vol tenu automatiquement à partir des journaux de vol (LOGs) DJI. Gratuit."
+      }
+    },
+    "features": {
+      "title": "Ce que fait la plateforme",
+      "f1": "MANEX sur le modèle de l'EASA et analyse SORA 2.5",
+      "f2": "Préparation du vol : zones, météo, connexion AlphaTango",
+      "f3": "Gestion de la flotte, des batteries et de l'équipe",
+      "f4": "Suivi des missions et documents réglementaires",
+      "f5": "Plan de vol vers DJI Pilot 2 et direct vidéo",
+      "f6": "Marketplace : des clients trouvent les opérateurs",
+      "f7": "Outils gratuits sans compte : « Puis-je faire voler mon drone ici ? », planificateur de mission",
+      "f8": "Waypoint360 Sync pour Windows, macOS et Linux"
+    },
+    "pricing": {
+      "title": "Prix",
+      "desc": "À partir de 5 € HT par mois et par utilisateur actif, puis des modules à la carte (MANEX, SORA, marketplace). Gratuit pour les clients, les services publics et les pilotes de loisir. Essai de 3 mois, sans carte bancaire.",
+      "link": "Voir la grille sur waypoint360.eu"
+    },
+    "ctaTrial": "Créer un compte",
+    "ctaSite": "Voir le site Waypoint360"
+  },
+  "kom360Page": {
+    "meta": {
+      "title": "Kom360, mémoire du community management",
+      "description": "Kom360, édité par Meridian Synergy : cibles, règles par compte et journal de chaque geste pour confier vos réseaux sociaux à l'IA de votre choix, sous contrôle."
+    },
+    "hero": {
+      "badge": "Kom360",
+      "title": "La mémoire du community management, ouverte à l'IA de votre choix",
+      "desc": "Kom360 garde vos cibles, vos règles par compte et le journal de chaque geste. Le jour où vous changez d'IA, vous ne perdez rien."
+    },
+    "intro": "Confier ses réseaux sociaux à une IA fait gagner du temps, à condition de ne pas perdre la main. Kom360 tient la mémoire et les règles hors de l'IA : votre IA s'y branche par MCP ou par API, demande la permission avant chaque geste, puis déclare ce qu'elle a fait.",
+    "pillars": {
+      "title": "Trois piliers",
+      "memory": {
+        "title": "Mémoire",
+        "desc": "Vos cibles, vos exclusions, vos règles par compte et l'historique de chaque geste, au même endroit, quelle que soit l'IA."
+      },
+      "recommendation": {
+        "title": "Recommandation",
+        "desc": "Avant chaque geste, le serveur vérifie vos plafonds, vos plages horaires et vos exclusions."
+      },
+      "measure": {
+        "title": "Mesure",
+        "desc": "Un journal qui ne se réécrit pas, des statistiques par compte et par post, les gestes rapprochés des abonnés gagnés."
+      }
+    },
+    "how": {
+      "title": "Comment ça marche",
+      "s1": {
+        "title": "Vous réglez",
+        "desc": "Cibles, exclusions, plafonds, plages horaires et validation, compte par compte."
+      },
+      "s2": {
+        "title": "Votre IA demande",
+        "desc": "Avant d'agir, elle réserve le geste auprès de Kom360."
+      },
+      "s3": {
+        "title": "Le serveur vérifie",
+        "desc": "Le geste respecte vos règles, ou il est refusé. Les posts attendent votre validation."
+      },
+      "s4": {
+        "title": "Le journal retient",
+        "desc": "Chaque geste est inscrit, en ajout seul. Un arrêt d'urgence reste à portée de clic."
+      }
+    },
+    "not": {
+      "title": "Ce que Kom360 ne fait pas",
+      "n1": "Il ne stocke aucun identifiant de réseau social.",
+      "n2": "Il n'embarque pas d'IA : vous gardez la vôtre et ses jetons.",
+      "n3": "Il ne propose aucune fonction pensée pour échapper à la détection des réseaux."
+    },
+    "pricing": {
+      "title": "Prix",
+      "desc": "À partir de 5 € HT par mois, selon le nombre d'organisations et de comptes sociaux. Membres et cibles illimités. Essai de 15 jours.",
+      "link": "Voir la grille sur kom360.com"
+    },
+    "status": "Kom360 est en bêta payante : n'est annoncé comme disponible que ce qui l'est.",
+    "ctaTrial": "Commencer l'essai",
+    "ctaSite": "Voir le site Kom360"
+  },
+  "productBuilderPage": {
+    "meta": {
+      "title": "Product Builder : construire votre SaaS",
+      "description": "Meridian Synergy conçoit, développe et exploite des produits SaaS, du cadrage à la production. Deux SaaS en ligne le prouvent : Waypoint360 et Kom360."
+    },
+    "hero": {
+      "badge": "SaaS & Product Builder",
+      "title": "De l'idée au SaaS en production",
+      "desc": "Nous construisons votre produit comme nous avons construit les nôtres : cadré, livré en continu, exploité."
+    },
+    "intro": "Un SaaS ne se résume pas à des écrans. Il faut des comptes et des droits, des données protégées, des versions publiées sans casse, des sauvegardes, une API. Nous avons fait ce chemin deux fois pour nos propres produits, et nous le refaisons pour le vôtre, avec la même équipe et les mêmes standards.",
+    "build": {
+      "title": "Ce que nous construisons",
+      "framing": {
+        "title": "Le cadrage produit",
+        "desc": "Le problème, les utilisateurs, le premier parcours qui compte, et ce qui ne sera pas fait."
+      },
+      "foundation": {
+        "title": "Le socle",
+        "desc": "Organisations, comptes, rôles et droits, données hébergées dans l'Union européenne, offres et abonnements."
+      },
+      "interface": {
+        "title": "L'interface",
+        "desc": "Un design system partagé, des pages accessibles, plusieurs langues dès le départ."
+      },
+      "open": {
+        "title": "Un produit ouvert",
+        "desc": "Une API publique documentée et un serveur MCP, pour que les outils et les IA de vos clients s'y branchent."
+      },
+      "delivery": {
+        "title": "La livraison continue",
+        "desc": "Des versions petites et fréquentes, des tests automatisés avant chaque publication, un historique des changements."
+      },
+      "run": {
+        "title": "L'exploitation",
+        "desc": "Hébergement, supervision, sauvegardes vérifiées, sécurité et conformité RGPD."
+      }
+    },
+    "steps": {
+      "title": "Notre façon de faire",
+      "s1": {
+        "title": "Cadrer",
+        "desc": "Quelques jours pour poser le problème, les utilisateurs, le périmètre du premier lot et l'architecture."
+      },
+      "s2": {
+        "title": "Prouver vite",
+        "desc": "Un premier parcours en ligne, utilisé par de vrais utilisateurs, plutôt qu'une maquette."
+      },
+      "s3": {
+        "title": "Livrer en continu",
+        "desc": "Chaque lot est testé, versionné et publié. Vous voyez le produit avancer chaque semaine."
+      },
+      "s4": {
+        "title": "Exploiter et transmettre",
+        "desc": "Documentation, sauvegardes et passation prévues dès le départ, pour que le produit vive après nous."
+      }
+    },
+    "ai": {
+      "badge": "Avec l'IA, sous contrôle",
+      "title": "Construire avec l'IA",
+      "desc": "Nous développons avec des assistants de code IA : ils écrivent vite et beaucoup. Les décisions d'architecture, la relecture et les tests restent les nôtres, et rien n'est publié sans passer une batterie de tests automatisés. C'est ce qui permet d'aller vite sans livrer fragile."
+    },
+    "proof": {
+      "title": "Deux SaaS en production",
+      "w360": "Opérations de drones. En production : conformité EASA, analyse SORA, gestion de flotte, marketplace et application de bureau, pour des opérateurs, des services publics et des pilotes de loisir.",
+      "kom360": "Réseaux sociaux et IA. En ligne, avec une API publique et un serveur MCP, pour les petites entreprises, les marques multi-pays et les agences.",
+      "asof": "Chiffres relevés sur nos dépôts de code au 11 décembre 2026.",
+      "link": "Voir la fiche"
+    },
+    "who": {
+      "title": "Pour qui",
+      "desc": "Des fondateurs qui veulent un produit en ligne plutôt qu'un prototype, des PME qui veulent faire d'un outil interne un produit, des experts métier qui ont une idée et cherchent qui la construira."
+    },
+    "cta": {
+      "title": "Parlons de votre produit",
+      "desc": "Une idée à cadrer, un prototype à transformer en produit, un SaaS à reprendre ? Décrivez-nous votre projet, nous vous répondons rapidement.",
+      "btn": "Nous contacter"
+    }
+  },
+  "enterpriseContextPage": {
+    "meta": {
+      "title": "Contexte d'entreprise pour l'IA",
+      "description": "Enterprise context for AI : cartographier, gouverner et servir le contexte de votre entreprise à vos agents IA, quel que soit le fournisseur. Conseil en architecture."
+    },
+    "hero": {
+      "badge": "Enterprise context for AI",
+      "title": "Le contexte d'entreprise pour l'IA",
+      "desc": "Un agent IA n'agit juste que s'il connaît vos règles, vos décisions et vos limites. Ce contexte se conçoit, se gouverne et se sert comme une brique d'architecture."
+    },
+    "intro": "Les agents IA arrivent dans les équipes. Ce qui les rend utiles ou dangereux tient moins au modèle qu'au contexte qu'on leur donne : qui sont vos clients, ce qui a été décidé, ce qui est interdit, qui valide quoi. Aujourd'hui, ce contexte est éparpillé, et chaque outil d'IA s'en refait une copie. Je l'aborde comme un sujet d'architecture d'entreprise.",
+    "problems": {
+      "title": "Trois défauts fréquents",
+      "scattered": {
+        "title": "Éparpillé",
+        "desc": "Le contexte vit dans des wikis, des tableurs, des messages et des têtes. Chaque agent en reçoit une version différente."
+      },
+      "stale": {
+        "title": "Périmé",
+        "desc": "Une mémoire qui grossit finit par mentir : faits dépassés, décisions annulées, hypothèses notées comme des constats."
+      },
+      "locked": {
+        "title": "Enfermé",
+        "desc": "Rangé chez un fournisseur d'IA, il est perdu le jour où vous en changez. Une DSI garde le choix de son cloud ; elle doit garder celui de son IA."
+      }
+    },
+    "approach": {
+      "title": "Ma démarche",
+      "s1": {
+        "title": "Ranger par capacités métier",
+        "desc": "Pas par organigramme : l'organigramme change, la capacité (« acquérir des clients », « facturer ») reste. C'est la carte des capacités de l'architecture d'entreprise, rendue vivante."
+      },
+      "s2": {
+        "title": "Séparer ce qui informe de ce qui s'applique",
+        "desc": "Le ton et les priorités restent du texte que l'agent interprète. Les droits, plafonds, exclusions et validations sont vérifiés par un serveur avant chaque action."
+      },
+      "s3": {
+        "title": "Gouverner",
+        "desc": "Un propriétaire par élément, une date de validité, un journal des corrections. Le contexte se tient à jour comme un référentiel, pas comme une note."
+      },
+      "s4": {
+        "title": "Servir toutes les IA",
+        "desc": "Par un standard ouvert (MCP) ou une API, pour que le contexte reste à vous, quel que soit l'agent ou le fournisseur."
+      }
+    },
+    "guard": {
+      "badge": "Une limite assumée",
+      "title": "Des décisions, pas des personnes",
+      "desc": "Une couche de contexte décrit des règles et des décisions, pas l'activité des salariés. Les systèmes d'IA destinés à suivre ou évaluer la performance et le comportement des travailleurs sont classés à haut risque par le règlement européen sur l'IA (annexe III). Je conçois le contexte pour rester de ce côté de la ligne."
+    },
+    "deliverables": {
+      "title": "Ce que vous obtenez",
+      "d1": "La carte de votre contexte, rangée par capacités métier, avec un propriétaire par élément",
+      "d2": "Les règles triées : celles qui informent l'agent, celles que le serveur doit appliquer",
+      "d3": "Le choix d'architecture : où vit le contexte, comment il est servi, comment il est mis à jour",
+      "d4": "Un pilote sur un cas d'usage réel, branché sur l'IA que vous utilisez déjà"
+    },
+    "proof": {
+      "title": "Déjà en production sur un métier",
+      "desc": "Kom360, notre SaaS, applique ce principe au community management : le contexte de marque y est servi à l'IA de votre choix, et vérifié par le serveur avant chaque geste.",
+      "link": "Voir Kom360"
+    },
+    "sources": {
+      "title": "Sources",
+      "alation": "Alation, « What Is an Enterprise Context Layer? », 4 août 2026",
+      "atlan": "Atlan, documentation « Context layer », sans date",
+      "mcp": "Model Context Protocol, « What is the Model Context Protocol (MCP)? »",
+      "aiact": "Règlement (UE) 2024/1689 sur l'intelligence artificielle, annexe III, point 4",
+      "asof": "Consultées le 11 décembre 2026."
+    },
+    "cta": {
+      "title": "Parlons de vos agents",
+      "desc": "Des agents IA en test, un contexte éparpillé, une question de gouvernance ? Décrivez-moi votre situation, je vous réponds rapidement.",
+      "btn": "Nous contacter"
     }
   }
 }
