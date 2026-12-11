@@ -11,7 +11,7 @@
     "dossiers": "Insights",
     "services": "Services",
     "drones": "Drones",
-    "products": "Products",
+    "products": "Our SaaS",
     "fleet": "Fleet",
     "about": "About",
     "contact": "Contact",
@@ -236,7 +236,7 @@
     },
     "proof": {
       "title": "All the way to implementation",
-      "desc": "Most consulting engagements stop at the master plan. We go all the way to a product in production: Waypoint360 and Kom360, our two SaaS products designed, developed and operated in-house, are the demonstration.",
+      "desc": "Most consulting engagements stop at the master plan. We go all the way to a product in production: our SaaS products Waypoint360 and Kom360, designed, developed and operated in-house, are the demonstration.",
       "link": "Discover Product Builder"
     },
     "cta": {
@@ -765,7 +765,7 @@
     "link": "See the product",
     "builder": {
       "title": "Is your product next?",
-      "desc": "We framed, built and operate both of these products. We can do the same with yours.",
+      "desc": "We framed, built and operate our SaaS products. We can do the same with yours.",
       "link": "Discover Product Builder"
     }
   },
@@ -881,14 +881,14 @@
   "productBuilderPage": {
     "meta": {
       "title": "Product Builder: build your SaaS",
-      "description": "Meridian Synergy designs, develops and operates SaaS products, from framing to production. Two live SaaS products prove it: Waypoint360 and Kom360."
+      "description": "Meridian Synergy designs, develops and operates SaaS products open to AI (API, MCP), from framing to production. Proof: Waypoint360 and Kom360."
     },
     "hero": {
       "badge": "SaaS & Product Builder",
       "title": "From idea to SaaS in production",
       "desc": "We build your product the way we built our own: framed, delivered continuously, operated."
     },
-    "intro": "A SaaS is more than screens. It needs accounts and permissions, protected data, releases that do not break, backups, an API. We have walked that road twice for our own products, and we walk it again for yours, with the same team and the same standards.",
+    "intro": "A successful SaaS is what your users see, and everything they don't: accounts and permissions, protected data, updates without downtime, backups. It is now also a product open to AI assistants: a documented API and an MCP server, so that Claude, ChatGPT or your customers' agents can connect. We build yours with the methods and standards of our own SaaS products in production.",
     "build": {
       "title": "What we build",
       "framing": {
@@ -904,8 +904,8 @@
         "desc": "A shared design system, accessible pages, several languages from day one."
       },
       "open": {
-        "title": "An open product",
-        "desc": "A documented public API and an MCP server, so your customers' tools and AI can connect."
+        "title": "A product open to AI",
+        "desc": "A documented public API and an MCP server: your customers connect their tools, their automations (n8n, Make) and their AI assistants."
       },
       "delivery": {
         "title": "Continuous delivery",
@@ -941,7 +941,7 @@
       "desc": "We develop with AI coding assistants: they write fast and a lot. Architecture decisions, review and tests stay ours, and nothing is released without passing a suite of automated tests. That is how we go fast without shipping fragile software."
     },
     "proof": {
-      "title": "Two SaaS products in production",
+      "title": "Our latest SaaS products in production",
       "w360": "Drone operations. In production: EASA compliance, SORA analysis, fleet management, a marketplace and a desktop app, for operators, public services and hobby pilots.",
       "kom360": "Social media and AI. Live, with a public API and an MCP server, for small businesses, multi-country brands and agencies.",
       "asof": "Figures taken from our code repositories on 11 December 2026.",

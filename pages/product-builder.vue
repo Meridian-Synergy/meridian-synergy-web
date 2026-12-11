@@ -13,6 +13,7 @@ useSchemaOrg([
   defineBreadcrumb({
     itemListElement: [
       { name: t('breadcrumb.home'), item: 'https://meridian-synergy.com' },
+      { name: t('nav.conseil'), item: 'https://meridian-synergy.com' + localePath('/conseil') },
       { name: t('nav.productBuilder') },
     ],
   }),
@@ -38,7 +39,11 @@ const proofs = [
 <template>
   <div>
     <MsPageHero
-      :crumbs="[{ label: t('breadcrumb.home'), href: localePath('/') }, { label: t('nav.productBuilder') }]"
+      :crumbs="[
+        { label: t('breadcrumb.home'), href: localePath('/') },
+        { label: t('nav.conseil'), href: localePath('/conseil') },
+        { label: t('nav.productBuilder') },
+      ]"
       :badge="t('productBuilderPage.hero.badge')"
       :title="t('productBuilderPage.hero.title')"
       :desc="t('productBuilderPage.hero.desc')"

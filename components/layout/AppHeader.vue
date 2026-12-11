@@ -21,6 +21,7 @@ const links: NavLink[] = [
     path: '/conseil',
     children: [
       { labelKey: 'nav.enterpriseContext', path: '/contexte-entreprise-ia' },
+      { labelKey: 'nav.productBuilder', path: '/product-builder' },
       { labelKey: 'nav.dossiers', path: '/dossiers' },
     ],
   },
@@ -39,7 +40,6 @@ const links: NavLink[] = [
     children: [
       { labelKey: 'nav.waypoint360',    path: '/produits/waypoint360' },
       { labelKey: 'nav.kom360',         path: '/produits/kom360' },
-      { labelKey: 'nav.productBuilder', path: '/product-builder' },
     ],
   },
   { labelKey: 'nav.about',    path: '/a-propos' },
