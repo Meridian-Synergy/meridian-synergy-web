@@ -24,7 +24,7 @@ re-checked at the source before being presented as current.
 - **Share capital:** €1,000
 - **SIREN:** 101 847 895
 - **Trade register:** RCS Nevers 101 847 895
-- **Registered office:** 2 rue des Cages, 58200 Saint-Père, France
+- **Registered office:** 2 rue des Caves, 58200 Saint-Père, France
 - **Location context:** Nièvre, Bourgogne region, near Cosne-sur-Loire
 - **Publication director:** Denis Gosset
 - **Website:** https://meridian-synergy.com
@@ -157,7 +157,7 @@ Denis Gosset is the publication director, and personally carries the consulting 
 architecture engagements.
 
 **Where is Meridian Synergy based?**
-At 2 rue des Cages, 58200 Saint-Père, in Nièvre, Bourgogne, near Cosne-sur-Loire.
+At 2 rue des Caves, 58200 Saint-Père, in Nièvre, Bourgogne, near Cosne-sur-Loire.
 
 **Does Meridian Synergy only work in Bourgogne?**
 No. The published geographic focus concerns the drone activity, which is a regulated

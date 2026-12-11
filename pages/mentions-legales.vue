@@ -31,7 +31,7 @@ useSeoMeta({
               <li><strong>Capital social :</strong> 1 000 €</li>
               <li><strong>SIREN :</strong> 101 847 895</li>
               <li><strong>RCS :</strong> Nevers 101 847 895</li>
-              <li><strong>Siège social :</strong> 2 rue des Cages, 58200 Saint-Père</li>
+              <li><strong>Siège social :</strong> 2 rue des Caves, 58200 Saint-Père</li>
               <li><strong>E-mail :</strong> <a href="mailto:contact@meridian-synergy.com">contact@meridian-synergy.com</a></li>
               <li><strong>Téléphone :</strong> 07 66 97 48 74</li>
             </ul>
