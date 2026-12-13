@@ -29,7 +29,7 @@ useHead({
       url: 'https://waypoint360.eu',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      publisher: { '@type': 'Organization', name: 'Meridian Synergy', url: 'https://meridian-synergy.com' },
+      publisher: { '@type': 'Organization', '@id': 'https://meridian-synergy.com/#organization', name: 'Meridian Synergy', url: 'https://meridian-synergy.com' },
       description: t('waypoint360Page.meta.description'),
       offers: { '@type': 'Offer', price: '5', priceCurrency: 'EUR' },
     }),

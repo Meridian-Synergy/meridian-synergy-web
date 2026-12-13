@@ -29,7 +29,7 @@ useHead({
       url: 'https://kom360.com',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      publisher: { '@type': 'Organization', name: 'Meridian Synergy', url: 'https://meridian-synergy.com' },
+      publisher: { '@type': 'Organization', '@id': 'https://meridian-synergy.com/#organization', name: 'Meridian Synergy', url: 'https://meridian-synergy.com' },
       description: t('kom360Page.meta.description'),
       offers: { '@type': 'Offer', price: '5', priceCurrency: 'EUR' },
     }),
