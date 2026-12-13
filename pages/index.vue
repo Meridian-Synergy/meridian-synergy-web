@@ -1,6 +1,8 @@
 <script setup lang="ts">
 const { t } = useI18n()
 
+const ORGANIZATION_ID = 'https://meridian-synergy.com/#organization'
+
 useSeoMeta({
   title:       t('home.meta.title'),
   description: t('home.meta.description'),
@@ -17,12 +19,15 @@ useHead({
       {
         '@context': 'https://schema.org',
         '@type': 'Organization',
+        // Stable node id: product pages and the product sites (waypoint360.eu,
+        // kom360.com) reference this exact entity as their publisher.
+        '@id': ORGANIZATION_ID,
         name: 'Meridian Synergy',
         url: 'https://meridian-synergy.com',
         logo: 'https://meridian-synergy.com/android-chrome-512x512.png',
         email: 'contact@meridian-synergy.com',
         telephone: '+33766974874',
-        description: 'Meridian Synergy : conseil et architecture d\'entreprise, opérateur drone certifié DGAC et éditeur de la plateforme SaaS Waypoint360. Du cadrage à la réalisation.',
+        description: 'Meridian Synergy : conseil et architecture d\'entreprise, opérateur drone certifié DGAC et éditeur des produits SaaS Waypoint360 et Kom360. Du cadrage à la réalisation.',
         // Stays exhaustive on purpose: `sameAs` confirms the entity's identity to
         // search engines and is not user-facing, so accounts hidden from the UI
         // (see lib/socials.ts) must remain listed here.
@@ -43,15 +48,31 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
         name: 'Waypoint360',
-        url: 'https://app.waypoint360.eu',
+        url: 'https://waypoint360.eu',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Web',
-        description: 'Plateforme SaaS pour opérateurs de drones professionnels. Génération de MANEX, analyse SORA, planification de missions et conformité DGAC en un seul outil.',
+        publisher: { '@id': ORGANIZATION_ID },
+        description: t('waypoint360Page.meta.description'),
         offers: {
           '@type': 'Offer',
           price: '5',
           priceCurrency: 'EUR',
           description: 'Essai gratuit disponible',
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: 'Kom360',
+        url: 'https://kom360.com',
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web',
+        publisher: { '@id': ORGANIZATION_ID },
+        description: t('kom360Page.meta.description'),
+        offers: {
+          '@type': 'Offer',
+          price: '5',
+          priceCurrency: 'EUR',
         },
       },
       {
