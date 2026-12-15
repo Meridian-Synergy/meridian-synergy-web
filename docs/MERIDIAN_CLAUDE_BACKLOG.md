@@ -28,6 +28,7 @@
 | ~~G1~~ | ~~Page fiche Google~~ — **LIVRÉE le 2026-08-22** | — | — | — |
 | T1 | Titre de marque doublé sur `/conseil` et `/services` | P2 | S | — |
 | T2 | Stubs de redirection — **services corrigés**, cas d'usage restants | ~~P2~~ **P1** | M | — |
+| NC1 | Contenu périmé après navigation par lien (Nuxt Content, cache du navigateur) | P1 | S | — |
 
 ---
 
@@ -95,3 +96,32 @@ règle « jamais de route publique retirée sans 301 » du `CLAUDE.md` : ces URL
 de contenu, ce sont des stubs nés d'un défaut de hreflang, et l'hébergement statique ne permet
 pas de garder la redirection sans reproduire l'exclusion du sitemap. Le suivi GSC étant
 abandonné, **cette bascule ne sera pas observée**.
+
+---
+
+### NC1 · Contenu périmé affiché après une navigation par lien (Nuxt Content, cache du navigateur) · web · P1 · S
+
+> Relevé le 2026-12-15 depuis Waypoint360, où le défaut a été vu en production et corrigé (web PR #965).
+> Ici, `@nuxt/content` est en **3.13.0** ; 9 fichiers interrogent le contenu (67 contenus). Site statique (GitHub Pages) : toute navigation passe par le navigateur ; vérifier d'abord que le patch s'applique à la 3.13.0.
+
+**Le défaut** (nuxt/content#3957, reproduit en amont sur la 3.17.0). Quand on arrive sur une page par un lien,
+la requête est faite par le navigateur, dans un SQLite local, et la collection est gardée dans `localStorage`.
+Le module écrit le numéro de version **avant** le contenu ; quand le quota (environ 5 millions de caractères
+par site dans Chrome) déborde, le numéro neuf reste collé à un **ancien** contenu, servi ensuite pour toujours.
+Symptôme chez Waypoint360 : cartes vides et titres d'octobre en décembre ; un F5 (rendu serveur) corrige.
+
+**Le correctif.** La PR amont #3958 (fusionnée le 2026-12-10, **non publiée** au 15/12 : la 3.17.0 a encore le
+défaut) écrit le contenu avant la version, rejette un cache dont la version écrite dans le contenu diffère
+(ce qui répare les caches déjà corrompus) et corrige la concurrence des requêtes. Waypoint360 l'a portée par
+`pnpm patch` : `waypoint360-web/patches/@nuxt__content@3.14.0.patch`, avec le test
+`e2e/cache-contenu-perime.spec.ts` (contenu d'une autre collection posé sous la version actuelle ; rouge sans le
+patch). pnpm 10 refuse l'installation si la version du module change (`ERR_PNPM_UNUSED_PATCH`) : le patch se
+retire alors.
+
+**À faire ici** : mesurer la taille des collections en cache après quelques pages (le risque grandit avec elle),
+appliquer le même patch si le fichier `dist/runtime/internal/database.client.js` est identique à celui de la
+3.14.0, sinon le porter ; ajouter le test. Ou attendre la version publiée qui contient #3958.
+
+⚠️ **Pour prouver le rouge**, forcer la reconstruction : un script de construction qui ne regarde que les
+fichiers du dépôt saute la construction quand seul `node_modules` change (vécu chez Waypoint360).
+
