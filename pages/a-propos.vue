@@ -96,6 +96,45 @@ const contactActions = computed(() => [
       </div>
     </section>
 
+    <!--
+      French Tech BFC membership. COLOUR community logo, unmodified file, because
+      the section background is light; 80 px high, above the charter's 15 mm
+      minimum, so the text inside the logo stays legible. The sentence states a
+      membership only, no "label" and no national programme.
+    -->
+    <section class="frenchtech-section" data-testid="about-frenchtech">
+      <div class="container frenchtech-inner">
+        <a
+          href="https://lafrenchtechbfc.fr/"
+          target="_blank"
+          rel="noopener"
+          class="frenchtech-logo"
+        >
+          <img
+            src="/partners/french-tech-bfc-couleur.png"
+            alt="La French Tech Bourgogne-Franche-Comté"
+            width="71"
+            height="80"
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
+        <div>
+          <h2 class="section-title frenchtech-title">{{ t('about.frenchTech.title') }}</h2>
+          <i18n-t keypath="about.frenchTech.body" tag="p" class="story-p" scope="global">
+            <template #community>
+              <a
+                href="https://lafrenchtechbfc.fr/"
+                target="_blank"
+                rel="noopener"
+                class="frenchtech-link"
+              >La French Tech Bourgogne-Franche-Comté</a>
+            </template>
+          </i18n-t>
+        </div>
+      </div>
+    </section>
+
     <!-- Values -->
     <section class="values-section">
       <div class="container">
@@ -183,6 +222,31 @@ const contactActions = computed(() => [
 
 .story-visual { display: flex; justify-content: center; align-items: center; }
 .story-visual svg { width: 100%; max-width: 200px; height: auto; }
+
+/* ── French Tech ── */
+.frenchtech-section { padding: 0 0 72px; background: var(--ms-color-white); }
+.frenchtech-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-top: 1px solid var(--ms-color-border);
+  padding-top: 48px;
+}
+.frenchtech-logo {
+  flex: none;
+  display: block;
+  padding: 4px;
+  line-height: 0;
+}
+.frenchtech-logo img { height: 80px; width: auto; }
+.frenchtech-title { margin-bottom: 8px; }
+.frenchtech-link {
+  font-weight: 600;
+  color: var(--ms-color-sky-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.frenchtech-link:hover { color: var(--ms-color-navy); }
 
 /* ── Values ── */
 .values-section { padding: 72px 0; background: var(--ms-color-bg); }

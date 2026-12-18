@@ -515,6 +515,10 @@
       "p1": "Meridian Synergy brings together three complementary trades around one conviction: thinking and delivering should not be separated. Consulting and enterprise architecture are its core: supporting organisations from framing to implementation, cross-functional or on a specific domain, up to interim management.",
       "p2": "To this expertise we add operational activity as a DGAC-certified drone operator and the publishing of our own SaaS products, starting with Waypoint360. Based near Cosne-sur-Loire, in Nièvre, we combine local roots with technical rigour serving local authorities, industrial companies and businesses."
     },
+    "frenchTech": {
+      "title": "Member of La French Tech",
+      "body": "Since December 2026, Meridian Synergy has been a member of {community}, the regional French Tech network."
+    },
     "values": {
       "title": "Our commitments",
       "v1": {
@@ -558,7 +562,8 @@
     "contact": "Contact",
     "cgu": "Terms of Use",
     "cgv": "Terms of Sale",
-    "pricing": "Pricing"
+    "pricing": "Pricing",
+    "frenchTechMember": "Member of La French Tech Bourgogne-Franche-Comté"
   },
   "tarifsPage": {
     "meta": {

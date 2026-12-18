@@ -198,6 +198,10 @@
       "p1": "Meridian Synergy réunit trois métiers complémentaires autour d'une conviction : penser et réaliser ne doivent pas être séparés. Le conseil et l'architecture d'entreprise en sont le cœur. Il s'agit d'accompagner les organisations du cadrage à la mise en œuvre, en transverse ou sur un domaine précis, jusqu'au management de transition.",
       "p2": "À cette expertise s'ajoutent une activité opérationnelle d'opérateur drone certifié DGAC et l'édition de nos propres produits SaaS, à commencer par Waypoint360. Basés sur le secteur de Cosne-sur-Loire, dans la Nièvre, nous conjuguons ancrage local et exigence technique au service de collectivités, d'industriels et d'entreprises."
     },
+    "frenchTech": {
+      "title": "Membre de la French Tech",
+      "body": "Depuis décembre 2026, Meridian Synergy est membre de {community}, le réseau régional de la French Tech."
+    },
     "values": {
       "title": "Nos engagements",
       "v1": {
@@ -274,7 +278,8 @@
     "contact": "Contact",
     "cgu": "CGU",
     "cgv": "CGV",
-    "pricing": "Tarifs"
+    "pricing": "Tarifs",
+    "frenchTechMember": "Membre de la French Tech Bourgogne-Franche-Comté"
   },
   "tarifsPage": {
     "meta": {
