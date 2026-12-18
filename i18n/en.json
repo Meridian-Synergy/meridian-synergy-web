@@ -517,7 +517,10 @@
     },
     "frenchTech": {
       "title": "Member of La French Tech",
-      "body": "Meridian Synergy is a member of {community}, the regional French Tech network."
+      "body": "Meridian Synergy is a member of {community}, the regional French Tech network.",
+      "products": "Our products Waypoint360 and Kom360 are designed and published in Nièvre, Bourgogne-Franche-Comté.",
+      "directory": "Our listing in the French Tech BFC directory",
+      "productsLink": "Discover our SaaS"
     },
     "values": {
       "title": "Our commitments",
