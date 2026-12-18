@@ -131,6 +131,17 @@ const contactActions = computed(() => [
               >La French Tech Bourgogne-Franche-Comté</a>
             </template>
           </i18n-t>
+          <p class="story-p">{{ t('about.frenchTech.products') }}</p>
+          <!-- The public directory listing proves the membership better than the logo alone. -->
+          <p class="frenchtech-links">
+            <a
+              href="https://annuaire.lafrenchtechbfc.fr/organisations/meridian-synergy"
+              target="_blank"
+              rel="noopener"
+              class="frenchtech-link"
+            >{{ t('about.frenchTech.directory') }}</a>
+            <NuxtLink :to="localePath('/produits')" class="frenchtech-link">{{ t('about.frenchTech.productsLink') }}</NuxtLink>
+          </p>
         </div>
       </div>
     </section>
@@ -247,6 +258,13 @@ const contactActions = computed(() => [
   text-underline-offset: 2px;
 }
 .frenchtech-link:hover { color: var(--ms-color-navy); }
+.frenchtech-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 0.9375rem;
+  margin: 0;
+}
 
 /* ── Values ── */
 .values-section { padding: 72px 0; background: var(--ms-color-bg); }

@@ -51,6 +51,14 @@ for (const [path, title] of [
     await expect(section.locator('h2')).toHaveText(title)
     await expect(section.locator(`p a[href="${COMMUNITY_URL}"]`)).toHaveText(LOGO_ALT)
     await expectCharterLogo(section, 'french-tech-bfc-couleur.png')
+
+    const directory = section.locator('a[href="https://annuaire.lafrenchtechbfc.fr/organisations/meridian-synergy"]')
+    await expect(directory).toHaveCount(1)
+    await expect(directory).toHaveAttribute('target', '_blank')
+    await expect(section.locator(`a[href^="${path.startsWith('/en/') ? '/en/products' : '/produits'}"]`)).toHaveCount(1)
+    await expect(section).toContainText('Nièvre')
+    // The town belongs to the legal notice only; the About page names the department.
+    await expect(section).not.toContainText('Saint-Père')
   })
 
   test(`About page does not scroll sideways at 390 px: ${path}`, async ({ page }) => {
