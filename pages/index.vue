@@ -37,6 +37,12 @@ useHead({
           'https://www.tiktok.com/@meridian.synergy',
           'https://www.youtube.com/@meridian.synergy',
         ],
+        // Membership since December 2026 (shown on /a-propos and in the footer).
+        memberOf: {
+          '@type': 'Organization',
+          name: 'La French Tech Bourgogne-Franche-Comté',
+          url: 'https://lafrenchtechbfc.fr/',
+        },
         contactPoint: {
           '@type': 'ContactPoint',
           telephone: '+33766974874',
