@@ -29,6 +29,7 @@
 | T1 | Titre de marque doublé sur `/conseil` et `/services` | P2 | S | — |
 | T2 | Stubs de redirection — **services corrigés**, cas d'usage restants | ~~P2~~ **P1** | M | — |
 | NC1 | Contenu périmé après navigation par lien (Nuxt Content, cache du navigateur) | P1 | S | — |
+| PB1 | Fiche produit ProductBuilder360 sous `/produits/`, liée au site productbuilder360.io | P1 | S | Mise en ligne de productbuilder360.io (lot W6) |
 
 ---
 
@@ -124,4 +125,17 @@ appliquer le même patch si le fichier `dist/runtime/internal/database.client.js
 
 ⚠️ **Pour prouver le rouge**, forcer la reconstruction : un script de construction qui ne regarde que les
 fichiers du dépôt saute la construction quand seul `node_modules` change (vécu chez Waypoint360).
+
+### PB1 · Fiche produit ProductBuilder360 sous `/produits/` · web · P1 · S
+
+**Pourquoi.** Le site public de ProductBuilder360 (dépôt `productbuilder360-web`, domaine
+`productbuilder360.io`) renvoie à son éditeur par le lien « Un produit Meridian Synergy ». Les
+fiches `/produits/kom360` et `/produits/waypoint360` existent ; il n'y a pas de fiche pour
+ProductBuilder360 (404 le 2026-12-24). En attendant, le lien vise la page de conseil
+`/product-builder/`. Rédigé depuis une session ProductBuilder360 (écriture bornée à ce backlog).
+
+**Done.** Une fiche `/produits/productbuilder360` (et ses traductions), au gabarit des deux
+autres, qui mène à `https://productbuilder360.io` ; la constante `PUBLISHER_PRODUCT_URL` de
+`productbuilder360-web/lib/publisher.ts` passe alors sur cette fiche. Bloqué par la mise en ligne
+de productbuilder360.io.
 
