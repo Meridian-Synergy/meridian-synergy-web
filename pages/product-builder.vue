@@ -103,6 +103,13 @@ const proofs = [
             </div>
           </MsCard>
         </div>
+
+        <div class="callout" data-section="tool">
+          <span class="callout-badge">{{ t('productBuilderPage.tool.badge') }}</span>
+          <h2 class="callout-title">{{ t('productBuilderPage.tool.title') }}</h2>
+          <p class="callout-text">{{ t('productBuilderPage.tool.desc') }}</p>
+          <NuxtLink :to="localePath('/produits/productbuilder360')" class="callout-link" data-product="pb360">{{ t('productBuilderPage.tool.link') }} →</NuxtLink>
+        </div>
       </div>
     </section>
 
@@ -156,6 +163,8 @@ const proofs = [
 .callout-badge { display: inline-block; font-family: var(--ms-font-condensed); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ms-color-navy); margin-bottom: 12px; }
 .callout-title { font-family: var(--ms-font-display); font-size: 1.375rem; font-weight: 800; color: var(--ms-color-navy); margin: 0 0 12px; letter-spacing: -0.02em; }
 .callout-text { font-size: 1rem; line-height: 1.7; color: var(--ms-color-muted-strong); margin: 0; }
+.callout-link { display: inline-block; margin-top: 14px; font-size: 0.9375rem; font-weight: 600; color: var(--ms-color-sky-dark); text-decoration: none; }
+.callout-link:hover { text-decoration: underline; }
 
 .proof { display: flex; flex-direction: column; gap: 10px; padding: 8px 4px; height: 100%; }
 .proof-name { font-family: var(--ms-font-display); font-size: 1.375rem; font-weight: 800; color: var(--ms-color-navy); margin: 0; }
