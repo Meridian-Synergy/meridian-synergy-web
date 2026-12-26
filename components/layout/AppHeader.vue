@@ -40,6 +40,7 @@ const links: NavLink[] = [
     children: [
       { labelKey: 'nav.waypoint360',    path: '/produits/waypoint360' },
       { labelKey: 'nav.kom360',         path: '/produits/kom360' },
+      { labelKey: 'nav.productbuilder360', path: '/produits/productbuilder360' },
     ],
   },
   { labelKey: 'nav.about',    path: '/a-propos' },

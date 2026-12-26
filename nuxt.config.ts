@@ -88,6 +88,8 @@ export default defineNuxtConfig({
       { loc: '/en/products/waypoint360/', priority: 0.8, changefreq: 'monthly' },
       { loc: '/produits/kom360/', priority: 0.8, changefreq: 'monthly' },
       { loc: '/en/products/kom360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/produits/productbuilder360/', priority: 0.8, changefreq: 'monthly' },
+      { loc: '/en/products/productbuilder360/', priority: 0.8, changefreq: 'monthly' },
       { loc: '/product-builder/', priority: 0.8, changefreq: 'monthly' },
       { loc: '/en/product-builder/', priority: 0.8, changefreq: 'monthly' },
       // Services hub
@@ -172,6 +174,7 @@ export default defineNuxtConfig({
         '/produits/', '/en/products/',
         '/produits/waypoint360/', '/en/products/waypoint360/',
         '/produits/kom360/', '/en/products/kom360/',
+        '/produits/productbuilder360/', '/en/products/productbuilder360/',
         '/product-builder/', '/en/product-builder/',
         '/contexte-entreprise-ia/', '/en/enterprise-context-ai/',
         '/services/', '/en/services/',
@@ -322,6 +325,7 @@ export default defineNuxtConfig({
       'produits/index': { fr: '/produits', en: '/products' },
       'produits/waypoint360': { fr: '/produits/waypoint360', en: '/products/waypoint360' },
       'produits/kom360': { fr: '/produits/kom360', en: '/products/kom360' },
+      'produits/productbuilder360': { fr: '/produits/productbuilder360', en: '/products/productbuilder360' },
       // Same English term in both locales: "Product Builder" is the market name
       'product-builder': { fr: '/product-builder', en: '/product-builder' },
       'contexte-entreprise-ia': { fr: '/contexte-entreprise-ia', en: '/enterprise-context-ai' },

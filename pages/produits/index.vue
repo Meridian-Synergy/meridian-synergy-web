@@ -18,10 +18,11 @@ useSchemaOrg([
   }),
 ])
 
-// Both products share one card layout; order is publication order.
+// All products share one card layout; order is publication order.
 const products = [
   { key: 'w360', name: 'Waypoint360', path: '/produits/waypoint360', badge: 'active' },
   { key: 'kom360', name: 'Kom360', path: '/produits/kom360', badge: 'pending' },
+  { key: 'pb360', name: 'ProductBuilder360', path: '/produits/productbuilder360', badge: 'pending' },
 ] as const
 </script>
 
@@ -67,7 +68,8 @@ const products = [
 
 .products { padding: 64px 0; background: var(--ms-color-white); }
 .products-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-@media (min-width: 768px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
+/* Three cards: one column until there is room for all three side by side. */
+@media (min-width: 1024px) { .products-grid { grid-template-columns: repeat(3, 1fr); } }
 
 .product { display: flex; flex-direction: column; gap: 12px; padding: 8px 4px; height: 100%; }
 .product-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }

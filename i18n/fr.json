@@ -23,7 +23,8 @@
     "waypoint360": "Waypoint360",
     "kom360": "Kom360",
     "productBuilder": "Product Builder",
-    "enterpriseContext": "Contexte d'entreprise pour l'IA"
+    "enterpriseContext": "Contexte d'entreprise pour l'IA",
+    "productbuilder360": "ProductBuilder360"
   },
   "dossiersPage": {
     "about": {
@@ -116,7 +117,7 @@
     },
     "produits": {
       "title": "Produits",
-      "desc": "Waypoint360 et Kom360, nos produits SaaS conçus, développés et opérés en interne. Et le vôtre, avec Product Builder.",
+      "desc": "Waypoint360, Kom360 et ProductBuilder360, nos produits SaaS conçus, développés et opérés en interne. Et le vôtre, avec Product Builder.",
       "cta": "Découvrir nos produits"
     }
   },
@@ -201,7 +202,7 @@
     "frenchTech": {
       "title": "Membre de la French Tech",
       "body": "Meridian Synergy est membre de {community}, le réseau régional de la French Tech.",
-      "products": "Nos produits Waypoint360 et Kom360 sont conçus et édités dans la Nièvre, en Bourgogne-Franche-Comté.",
+      "products": "Nos produits Waypoint360, Kom360 et ProductBuilder360 sont conçus et édités dans la Nièvre, en Bourgogne-Franche-Comté.",
       "directory": "Notre fiche dans l'annuaire French Tech BFC",
       "productsLink": "Découvrir nos SaaS"
     },
@@ -528,7 +529,7 @@
     },
     "proof": {
       "title": "Jusqu'à la mise en œuvre",
-      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : nos SaaS Waypoint360 et Kom360, conçus, développés et opérés en interne, en sont la démonstration.",
+      "desc": "La plupart des missions de conseil s'arrêtent au schéma directeur. Nous allons jusqu'au produit en production : nos SaaS Waypoint360 et Kom360, conçus, développés et opérés en interne, en sont la démonstration, et ProductBuilder360 en est l'outil.",
       "link": "Découvrir Product Builder"
     },
     "cta": {
@@ -544,13 +545,13 @@
   },
   "productsPage": {
     "meta": {
-      "title": "Produits : Waypoint360 et Kom360",
-      "description": "Les produits SaaS édités par Meridian Synergy : Waypoint360 pour les opérateurs de drones, Kom360 pour confier ses réseaux sociaux à l'IA de son choix."
+      "title": "Nos SaaS : drones, social, agents IA",
+      "description": "Les SaaS de Meridian Synergy : Waypoint360 pour les télépilotes, Kom360 pour les réseaux sociaux et l'IA, ProductBuilder360 pour les équipes et leurs agents IA."
     },
     "hero": {
       "badge": "Produits",
       "title": "Nos produits SaaS",
-      "desc": "Meridian Synergy conçoit, développe et opère ses propres produits : Waypoint360 pour les opérateurs de drones, Kom360 pour le community management avec l'IA."
+      "desc": "Meridian Synergy conçoit, développe et opère ses propres produits : Waypoint360 pour les opérateurs de drones, Kom360 pour le community management avec l'IA, ProductBuilder360 pour les équipes qui travaillent avec des agents IA."
     },
     "intro": "Waypoint360 est notre plateforme SaaS pour les opérateurs de drones professionnels. Nous l'avons conçue, développée et nous l'opérons en interne. C'est la démonstration concrète de notre capacité à réaliser un produit, du cadrage jusqu'à la production.",
     "highlights": {
@@ -772,9 +773,14 @@
     },
     "link": "Voir la fiche",
     "builder": {
-      "title": "Votre produit est le prochain ?",
-      "desc": "Nos SaaS, nous les avons cadrés, construits et nous les exploitons. Nous pouvons faire de même avec le vôtre.",
+      "title": "Product Builder, le savoir-faire derrière ces produits",
+      "desc": "Cadrer, construire, livrer et exploiter un produit : c'est notre pratique Product Builder. ProductBuilder360 en est la version outillée, celle avec laquelle nous pilotons Waypoint360 et Kom360. Nous pouvons faire de même avec le vôtre.",
       "link": "Découvrir Product Builder"
+    },
+    "pb360": {
+      "tag": "Équipes et agents IA",
+      "desc": "Le cockpit des équipes qui travaillent avec des agents IA : carte du SI, tickets, versions, environnements, incidents et règles, au même endroit pour les personnes et pour leurs agents.",
+      "status": "Bêta payante"
     }
   },
   "waypoint360Page": {
@@ -963,6 +969,12 @@
       "title": "Parlons de votre produit",
       "desc": "Une idée à cadrer, un prototype à transformer en produit, un SaaS à reprendre ? Décrivez-nous votre projet, nous vous répondons rapidement.",
       "btn": "Nous contacter"
+    },
+    "tool": {
+      "badge": "Notre méthode, outillée",
+      "title": "ProductBuilder360, le savoir-faire Product Builder en logiciel",
+      "desc": "Carte du SI, tickets partagés avec les agents, versions, environnements, incidents, référentiel de pratiques : ce que nous appliquons à chaque produit tient dans ProductBuilder360. C'est avec lui que nous pilotons Waypoint360 et Kom360. Il est ouvert en bêta aux équipes qui veulent travailler de la même façon, avec ou sans nous.",
+      "link": "Voir ProductBuilder360"
     }
   },
   "enterpriseContextPage": {
@@ -1040,5 +1052,82 @@
       "desc": "Des agents IA en test, un contexte éparpillé, une question de gouvernance ? Décrivez-moi votre situation, je vous réponds rapidement.",
       "btn": "Nous contacter"
     }
+  },
+  "productbuilder360Page": {
+    "meta": {
+      "title": "ProductBuilder360, cockpit des agents IA",
+      "description": "ProductBuilder360, édité par Meridian Synergy : carte du SI, tickets, versions, environnements et incidents pour les équipes qui travaillent avec des agents IA."
+    },
+    "hero": {
+      "badge": "ProductBuilder360",
+      "title": "Le cockpit des équipes qui travaillent avec des agents IA",
+      "desc": "Vos agents codent vite. ProductBuilder360 leur donne la carte du SI, les tickets, les versions, les environnements, les incidents et vos règles, et vous montre ce qu'ils font."
+    },
+    "intro": "Travailler à plusieurs, chacun avec son IA, ça part vite dans tous les sens : le contexte est éparpillé, on ne voit plus ce qui tourne, les leçons se perdent. ProductBuilder360 rassemble ce contexte au même endroit, pour l'équipe comme pour ses agents.",
+    "pillars": {
+      "title": "Trois piliers",
+      "context": {
+        "title": "Un seul contexte",
+        "desc": "Carte du SI, règles, tickets et versions au même endroit, lus par vos agents comme par l'équipe. Chaque agent part de ce qui est écrit, pas de zéro."
+      },
+      "visibility": {
+        "title": "Ce qui tourne, vraiment",
+        "desc": "Pour chaque composant et chaque environnement, la version déclarée et celle qu'une sonde constate. Un écart se voit avant l'incident."
+      },
+      "lessons": {
+        "title": "Des leçons qui restent",
+        "desc": "Un incident a sa chronologie et son postmortem, dont les actions deviennent des tickets. Vos agents lisent vos pratiques et peuvent proposer de les améliorer."
+      }
+    },
+    "features": {
+      "title": "Ce que fait l'application",
+      "f1": "Cartographie du SI : domaines, produits, composants et dépôts, proposée depuis GitHub",
+      "f2": "Tickets que personnes et agents créent, prennent et commentent",
+      "f3": "Versions et release notes : les PR fusionnées rangées sous leur tag",
+      "f4": "Environnements : version déclarée et version constatée par une sonde",
+      "f5": "Incidents et postmortems, dont les actions deviennent des tickets",
+      "f6": "Qualité lue dans GitHub, Supabase, SonarQube et vos CI",
+      "f7": "Référentiel de pratiques copié depuis Git, lu par vos agents",
+      "f8": "Serveur MCP et API REST en OpenAPI, avec des clés limitées à un périmètre et à des droits"
+    },
+    "how": {
+      "title": "Comment vos agents s'y branchent",
+      "s1": {
+        "title": "Vous reliez GitHub",
+        "desc": "La carte de vos produits se propose depuis vos dépôts, et vous la validez."
+      },
+      "s2": {
+        "title": "Vous donnez une clé",
+        "desc": "Chaque clé d'agent est limitée à des produits ou des composants choisis, et à des droits cochés."
+      },
+      "s3": {
+        "title": "L'agent lit, puis agit",
+        "desc": "Claude Code, Cursor, Codex ou n8n lisent le contexte par MCP ou par API, et n'écrivent que là où leur clé le permet."
+      },
+      "s4": {
+        "title": "L'équipe décide",
+        "desc": "Clore un incident, publier un postmortem, décider d'une proposition : réservé aux personnes."
+      }
+    },
+    "not": {
+      "title": "Ce que ProductBuilder360 ne fait pas",
+      "n1": "Il n'analyse rien lui-même : il lit ce que vos outils disent déjà et le range sous le bon produit.",
+      "n2": "Il ne remplace ni GitHub, ni votre CI, ni vos outils de qualité.",
+      "n3": "Il ne laisse aucun agent clore un incident ni décider d'une proposition."
+    },
+    "origin": {
+      "badge": "Product Builder",
+      "title": "Né de notre savoir-faire",
+      "desc": "ProductBuilder360 met en logiciel notre pratique Product Builder : les règles et les gestes avec lesquels nous cadrons, construisons et exploitons nos SaaS. C'est avec lui que nous pilotons Waypoint360 et Kom360. Vous pouvez l'utiliser seul, ou nous confier la construction de votre produit.",
+      "link": "Découvrir Product Builder"
+    },
+    "pricing": {
+      "title": "Prix",
+      "desc": "Bêta payante, au tarif de lancement fixé avec chaque équipe, par organisation et par mois. Tous vos membres et autant d'agents que nécessaire. Réservée aux professionnels.",
+      "link": "Voir les prix sur productbuilder360.io"
+    },
+    "status": "ProductBuilder360 est en bêta payante : n'est annoncé comme disponible que ce qui l'est.",
+    "ctaTrial": "Rejoindre la bêta",
+    "ctaSite": "Voir le site ProductBuilder360"
   }
 }
