@@ -43,34 +43,36 @@ const socialLinks: SocialLinkItem[] = [
         </nav>
       </div>
 
-      <!--
-        French Tech BFC membership. Usage charter v2.0: unmodified community file
-        (white version, the footer is navy), never the rooster alone, never the
-        national "La French Tech" logo, at least 15 mm high (about 57 CSS px);
-        rendered at 80 px so the text inside the logo stays legible. The caption
-        states a membership, not a label.
-      -->
-      <div class="footer-frenchtech" data-testid="footer-frenchtech">
-        <a
-          href="https://lafrenchtechbfc.fr/"
-          target="_blank"
-          rel="noopener"
-          class="footer-frenchtech-logo"
-        >
-          <img
-            src="/partners/french-tech-bfc-blanc.png"
-            alt="La French Tech Bourgogne-Franche-Comté"
-            width="71"
-            height="80"
-            loading="lazy"
-            decoding="async"
-          >
-        </a>
-        <p class="footer-frenchtech-caption">{{ t('footer.frenchTechMember') }}</p>
-      </div>
-
+      <!-- One bottom band: copyright on the left, French Tech membership on the right
+           (stacked on mobile, copyright last). -->
       <div class="footer-bottom">
         <p class="footer-copy">{{ t('footer.copyright', { year }) }}</p>
+
+        <!--
+          French Tech BFC membership. Usage charter v2.0: unmodified community file
+          (white version, the footer is navy), never the rooster alone, never the
+          national "La French Tech" logo, at least 15 mm high (about 57 CSS px);
+          rendered at 80 px so the text inside the logo stays legible. The caption
+          states a membership, not a label.
+        -->
+        <div class="footer-frenchtech" data-testid="footer-frenchtech">
+          <a
+            href="https://lafrenchtechbfc.fr/"
+            target="_blank"
+            rel="noopener"
+            class="footer-frenchtech-logo"
+          >
+            <img
+              src="/partners/french-tech-bfc-blanc.png"
+              alt="La French Tech Bourgogne-Franche-Comté"
+              width="71"
+              height="80"
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <p class="footer-frenchtech-caption">{{ t('footer.frenchTechMember') }}</p>
+        </div>
       </div>
     </div>
   </footer>
@@ -144,13 +146,32 @@ const socialLinks: SocialLinkItem[] = [
 }
 .footer-nav a:hover { color: var(--ms-color-white); }
 
-.footer-frenchtech {
+.footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.1);
   padding: 20px 0;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+}
+
+.footer-frenchtech {
   display: flex;
   align-items: center;
   gap: 16px;
   min-width: 0;
+}
+/* Desktop: caption on the left of the logo, pushed against it. */
+@media (min-width: 768px) {
+  .footer-frenchtech { flex-direction: row-reverse; text-align: right; }
 }
 /* Charter clear space: the logo touches neither the caption nor the rule.
    `flex: none` keeps it from shrinking on a narrow screen. */
@@ -169,11 +190,8 @@ const socialLinks: SocialLinkItem[] = [
   overflow-wrap: anywhere;
 }
 
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding: 16px 0;
-}
 .footer-copy {
+  margin: 0;
   font-family: var(--ms-font-condensed);
   font-size: 12px;
   letter-spacing: 0.03em;
