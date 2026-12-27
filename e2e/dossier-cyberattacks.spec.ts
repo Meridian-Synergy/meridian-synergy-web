@@ -1,0 +1,78 @@
+import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+
+// "Cyberattaques 2026" dossier: the map is a client-side canvas, so what search engines
+// and AI crawlers read is the table, the JSON-LD and the share tags of the static HTML.
+// Those are fetched raw here (no JavaScript), then the hydrated page is checked.
+const PATH = '/dossiers/cyberattaques-france-2026/'
+const CANONICAL = 'https://meridian-synergy.com/dossiers/cyberattaques-france-2026'
+
+test('the static HTML carries the whole victims table', async ({ request }) => {
+  const html = await (await request.get(PATH)).text()
+  const data = await (await request.get('/data/cyberattaques-france-2026.json')).json()
+  const rows = (html.match(/<tr[\s>]/g) ?? []).length
+  // One header row plus one row per victim of the published dataset.
+  expect(rows).toBe(data.items.length + 1)
+  expect(data.items.length).toBeGreaterThan(700)
+  expect(html).toContain('Almerys')
+})
+
+test('Article and Dataset JSON-LD are emitted, and the dataset is downloadable', async ({ request }) => {
+  const html = await (await request.get(PATH)).text()
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]!))
+  const types = blocks.flatMap(b => (b['@graph'] ?? [b]).map((n: { '@type': string }) => n['@type']))
+  expect(types).toContain('Article')
+  const dataset = blocks.find(b => b['@type'] === 'Dataset')
+  expect(dataset, 'Dataset JSON-LD').toBeTruthy()
+  expect(dataset.license).toBe('https://creativecommons.org/licenses/by/4.0/')
+  const url = new URL(dataset.distribution[0].contentUrl)
+  expect(url.origin).toBe('https://meridian-synergy.com')
+  expect((await request.get(url.pathname)).status()).toBe(200)
+})
+
+test('a French-only dossier never advertises a missing English page', async ({ page }) => {
+  await page.goto(PATH, { waitUntil: 'load' })
+  const hrefs = await page.locator('link[rel="alternate"][hreflang]').evaluateAll(
+    links => links.map(l => [l.getAttribute('hreflang'), l.getAttribute('href')]),
+  )
+  for (const [, href] of hrefs) expect(href?.replace(/\/$/, '')).toBe(CANONICAL)
+  expect(hrefs.map(([lang]) => lang)).toContain('en-US')
+})
+
+test('share tags describe a 1200 × 630 image that exists', async ({ page, request }) => {
+  await page.goto(PATH, { waitUntil: 'load' })
+  const meta = (p: string) => page.locator(`meta[property="${p}"]`).first().getAttribute('content')
+  expect(await meta('og:image:width')).toBe('1200')
+  expect(await meta('og:image:height')).toBe('630')
+  expect(await meta('og:locale')).toBe('fr_FR')
+  const image = new URL((await meta('og:image'))!)
+  expect((await request.get(image.pathname)).status()).toBe(200)
+})
+
+test('the hydrated map draws and the table paginates', async ({ page }) => {
+  const errors: string[] = []
+  page.on('pageerror', e => errors.push(e.message))
+  await page.addInitScript(() => {
+    localStorage.setItem('msy_consent', JSON.stringify({ analytics: false, expires: Date.now() + 10_000_000_000 }))
+  })
+  await page.goto(PATH, { waitUntil: 'load' })
+  const map = page.getByTestId('cyberattacks-map')
+  const canvas = map.locator('canvas')
+  await expect(canvas).toBeVisible()
+  const box = await canvas.boundingBox()
+  expect(box!.width).toBeGreaterThan(300)
+  expect(box!.height).toBeGreaterThan(300)
+  // Pagination starts once mounted: 50 rows + header.
+  await expect(map.locator('tbody tr')).toHaveCount(50)
+  await expect(map.getByText(/Page 1 sur 15/)).toBeVisible()
+  expect(errors).toEqual([])
+})
+
+test('the dossier is in the sitemap, on the hub, and lists its sources', async ({ page }) => {
+  const sitemap = readFileSync('.output/public/sitemap.xml', 'utf8')
+  expect(sitemap).toContain(`<loc>${CANONICAL}/</loc>`)
+  await page.goto('/dossiers/', { waitUntil: 'load' })
+  await expect(page.locator(`a[href^="/dossiers/cyberattaques-france-2026"]`).first()).toBeVisible()
+  await page.goto(PATH, { waitUntil: 'load' })
+  await expect(page.locator('.sources-list li')).toHaveCount(3)
+})

@@ -21,3 +21,5 @@ export type { MsContactAction, MsContactActionType } from 'meridian-synergy-ui/s
 export { default as MsContactChannel } from 'meridian-synergy-ui/src/components/MsContactChannel/MsContactChannel.vue'
 export type { MsContactChannelType }   from 'meridian-synergy-ui/src/components/MsContactChannel/MsContactChannel.vue'
 export { default as MsSocialCard     } from 'meridian-synergy-ui/src/components/MsSocialCard/MsSocialCard.vue'
+export { default as MsConstellation } from 'meridian-synergy-ui/src/components/MsConstellation/MsConstellation.vue'
+export type { ConstellationItem, ConstellationSource } from 'meridian-synergy-ui/src/components/MsConstellation/MsConstellation.vue'
