@@ -74,7 +74,7 @@ test('the dossier is in the sitemap, on the hub, and lists its sources', async (
   await page.goto('/dossiers/', { waitUntil: 'load' })
   await expect(page.locator(`a[href^="/dossiers/cyberattaques-france-2026"]`).first()).toBeVisible()
   await page.goto(PATH, { waitUntil: 'load' })
-  await expect(page.locator('.sources-list li')).toHaveCount(3)
+  await expect(page.locator('.sources-list li')).toHaveCount(10)
 })
 
 test('on a phone the map fits: no overflowing timeline, legend unaffected by article prose', async ({ browser }) => {
@@ -90,4 +90,32 @@ test('on a phone the map fits: no overflowing timeline, legend unaffected by art
   expect(scroll).toBeLessThanOrEqual(client)
   await expect(map.locator('.legend li').first()).toHaveCSS('font-size', '13px')
   await page.close()
+})
+
+test('the map opens full screen and closes again', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('msy_consent', JSON.stringify({ analytics: false, expires: Date.now() + 10_000_000_000 }))
+  })
+  await page.goto(PATH, { waitUntil: 'load' })
+  const map = page.getByTestId('cyberattacks-map')
+  // The button is in the static HTML but only works once hydrated: pagination to 50
+  // rows is the component's own "mounted" signal.
+  await expect(map.locator('tbody tr')).toHaveCount(50)
+  await map.getByRole('button', { name: 'Plein écran' }).click()
+  const exit = map.getByRole('button', { name: 'Quitter le plein écran' })
+  await expect(exit).toHaveAttribute('aria-pressed', 'true')
+  const box = await map.locator('canvas').boundingBox()
+  expect(box!.height).toBeGreaterThan(600)
+  await exit.click()
+  await expect(map.getByRole('button', { name: 'Plein écran' })).toHaveAttribute('aria-pressed', 'false')
+})
+
+test('the protection section is linked from the introduction and cites its sources', async ({ page }) => {
+  await page.goto(PATH, { waitUntil: 'load' })
+  await expect(page.locator('h2#se-protéger')).toHaveText('Se protéger')
+  await expect(page.locator('.prose p a[href^="#se-prot"]')).toHaveCount(1)
+  for (const host of ['messervices.cyber.gouv.fr', 'www.cybermalveillance.gouv.fr', 'www.ncsc.gov.uk', 'www.17cyber.gouv.fr']) {
+    await expect(page.locator(`.sources-list a[href*="${host}"]`).first()).toBeVisible()
+  }
+  await expect(page.locator('h1')).not.toContainText('liées à la France')
 })
