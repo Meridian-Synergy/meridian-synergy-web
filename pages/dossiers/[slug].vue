@@ -292,6 +292,18 @@ const relatedDossiers = computed(() => {
   line-height: 1.65;
   color: var(--ms-color-navy);
 }
+.prose :deep(ul) { list-style: disc; padding-left: 0.25em; }
+.prose :deep(ol) { list-style: decimal; padding-left: 0.25em; }
+.prose :deep(li::marker) { color: var(--ms-color-sky-dark); }
+/* In-text links (a dossier's own sources): visible as links, not as plain text. */
+.prose :deep(p a),
+.prose :deep(li a) {
+  color: var(--ms-color-sky-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose :deep(p a:hover),
+.prose :deep(li a:hover) { color: var(--ms-color-navy); }
 .prose :deep(strong) { font-weight: 700; color: var(--ms-color-navy); }
 .prose :deep(em) { font-style: italic; }
 
