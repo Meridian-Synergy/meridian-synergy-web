@@ -76,3 +76,18 @@ test('the dossier is in the sitemap, on the hub, and lists its sources', async (
   await page.goto(PATH, { waitUntil: 'load' })
   await expect(page.locator('.sources-list li')).toHaveCount(3)
 })
+
+test('on a phone the map fits: no overflowing timeline, legend unaffected by article prose', async ({ browser }) => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 } })
+  await page.addInitScript(() => {
+    localStorage.setItem('msy_consent', JSON.stringify({ analytics: false, expires: Date.now() + 10_000_000_000 }))
+  })
+  await page.goto(PATH, { waitUntil: 'load' })
+  const map = page.getByTestId('cyberattacks-map')
+  const timeline = map.locator('.timeline')
+  await expect(timeline).toBeVisible()
+  const [scroll, client] = await timeline.evaluate(el => [el.scrollWidth, el.clientWidth])
+  expect(scroll).toBeLessThanOrEqual(client)
+  await expect(map.locator('.legend li').first()).toHaveCSS('font-size', '13px')
+  await page.close()
+})
