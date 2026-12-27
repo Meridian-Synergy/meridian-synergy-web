@@ -30,6 +30,13 @@ useSeoMeta({
   ogDescription: () => page.value?.description ?? '',
   ogType: 'article',
   ogImage: () => (page.value?.image ? `${siteUrl}${page.value.image}` : `${siteUrl}/og-default.png`),
+  // Dossier share images are 1200 × 630, like og-default.png.
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
+  ogImageAlt: () => page.value?.title ?? '',
+  ogLocale: () => (locale.value === 'en' ? 'en_US' : 'fr_FR'),
+  articlePublishedTime: () => page.value?.publishedAt,
+  articleModifiedTime: () => page.value?.updatedAt,
   twitterCard: 'summary_large_image',
 })
 
@@ -62,9 +69,30 @@ useHead(computed(() => {
   if (page.value.image) schema.image = `${siteUrl}${page.value.image}`
   const sources = page.value.sources as { url: string }[] | undefined
   if (sources?.length) schema.citation = sources.map(s => s.url)
-  return {
-    script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(schema) }],
+  const scripts = [{ type: 'application/ld+json', innerHTML: JSON.stringify(schema) }]
+  // A dossier that publishes its data also describes it as a schema.org Dataset.
+  const dataset = page.value.dataset as {
+    name: string, description: string, contentUrl: string, temporalCoverage?: string,
+    spatialCoverage?: string, license?: string, isBasedOn?: string[],
+  } | undefined
+  if (dataset) {
+    const datasetSchema: Record<string, unknown> = {
+      '@context': 'https://schema.org',
+      '@type': 'Dataset',
+      name: dataset.name,
+      description: dataset.description,
+      url: canonicalUrl.value,
+      inLanguage: locale.value === 'en' ? 'en' : 'fr',
+      creator: { '@type': 'Organization', name: 'Meridian Synergy', url: siteUrl },
+      distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${siteUrl}${dataset.contentUrl}` }],
+    }
+    if (dataset.temporalCoverage) datasetSchema.temporalCoverage = dataset.temporalCoverage
+    if (dataset.spatialCoverage) datasetSchema.spatialCoverage = dataset.spatialCoverage
+    if (dataset.license) datasetSchema.license = dataset.license
+    if (dataset.isBasedOn?.length) datasetSchema.isBasedOn = dataset.isBasedOn
+    scripts.push({ type: 'application/ld+json', innerHTML: JSON.stringify(datasetSchema) })
   }
+  return { script: scripts }
 }))
 
 // Every dossier of every locale, in one query: it feeds both the sibling links and
@@ -100,6 +128,20 @@ const alternates = computed(() => {
   )
 })
 setI18nParams(alternates.value)
+
+// A dossier published in one language only (no counterpart sharing its translationKey):
+// left alone, i18n emits an alternate for the missing locale at /<locale>/<this slug>,
+// a URL that does not exist. Same remedy as /ai-instructions: replace the keyed tag and
+// point it at this page (dropping it makes the module re-emit its own).
+const HREFLANG: Record<string, string> = { fr: 'fr-FR', en: 'en-US' }
+const missingLocales = computed(() => Object.keys(HREFLANG).filter(code => !(code in alternates.value)))
+if (missingLocales.value.length) {
+  useHead({
+    link: missingLocales.value.map(code => ({
+      key: `i18n-alt-${HREFLANG[code]}`, rel: 'alternate', hreflang: HREFLANG[code], href: canonicalUrl.value,
+    })),
+  }, { tagPriority: 'high' })
+}
 
 const siblings = computed(() =>
   (catalogue.value ?? [])

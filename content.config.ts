@@ -33,6 +33,16 @@ export default defineContentConfig({
         seo: z.object({
           keywords: z.array(z.string()).optional(),
         }).optional(),
+        // Open dataset published with a dossier: emits a schema.org Dataset.
+        dataset: z.object({
+          name: z.string(),
+          description: z.string(),
+          contentUrl: z.string(),
+          temporalCoverage: z.string().optional(),
+          spatialCoverage: z.string().optional(),
+          license: z.string().optional(),
+          isBasedOn: z.array(z.string()).optional(),
+        }).optional(),
       }),
     }),
   },
