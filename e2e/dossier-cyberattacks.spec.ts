@@ -17,6 +17,29 @@ test('the static HTML carries the whole victims table', async ({ request }) => {
   expect(html).toContain('Almerys')
 })
 
+// The headline figures are typed in the prose and in the description: they must match
+// the published dataset, or an update of one silently contradicts the other.
+test('the figures quoted in the text match the dataset', async ({ page, request }) => {
+  type Item = { l: string, s: string, d: string }
+  const { items } = await (await request.get('/data/cyberattaques-france-2026.json')).json() as { items: Item[] }
+  const count = (f: (i: Item) => boolean) => items.filter(f).length
+  const state = count(i => i.s === 'etat')
+  await page.goto(PATH, { waitUntil: 'load' })
+  const description = await page.locator('meta[name="description"]').getAttribute('content')
+  expect(description).toContain(`${items.length} organisations`)
+  expect(description).toContain(`dont ${state} pour l'État`)
+  const prose = page.locator('.prose')
+  for (const figure of [
+    `${items.length} organisations`,
+    `${count(i => i.l === 'A')} confirmées par l'organisation`,
+    `${count(i => i.l === 'B')} rapportées par la presse`,
+    `${count(i => i.l === 'C')} seulement revendiquées`,
+    `L'État compte ${state} victimes, dont ${count(i => i.s === 'etat' && i.l === 'A')} confirmées`,
+    `le secteur public totalise ${count(i => i.s === 'etat' || i.s === 'collectivite')} victimes`,
+    `(${count(i => i.d.startsWith('2026-12'))} victimes)`,
+  ]) await expect(prose).toContainText(figure)
+})
+
 test('Article and Dataset JSON-LD are emitted, and the dataset is downloadable', async ({ request }) => {
   const html = await (await request.get(PATH)).text()
   const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]!))
@@ -64,7 +87,7 @@ test('the hydrated map draws and the table paginates', async ({ page }) => {
   expect(box!.height).toBeGreaterThan(300)
   // Pagination starts once mounted: 50 rows + header.
   await expect(map.locator('tbody tr')).toHaveCount(50)
-  await expect(map.getByText(/Page 1 sur 15/)).toBeVisible()
+  await expect(map.getByText(/Page 1 sur 16/)).toBeVisible()
   expect(errors).toEqual([])
 })
 
